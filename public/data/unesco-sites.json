@@ -1,0 +1,183 @@
+{
+  "metadata": {
+    "title": "Algerian World Heritage properties matched to catalogue records",
+    "checkedAt": "2026-12-04",
+    "source": "https://whc.unesco.org/en/statesparties/dz/",
+    "matchingPolicy": "One high-confidence catalogue record is flagged per official UNESCO property to avoid counting duplicate source records as separate UNESCO properties. Alternate name candidates remain unflagged for review.",
+    "catalogueFile": "heritage_sites.csv"
+  },
+  "sites": [
+    {
+      "whcId": "102",
+      "name": "Al Qal'a of Beni Hammad",
+      "yearInscribed": 1980,
+      "category": "Cultural",
+      "officialUrl": "https://whc.unesco.org/en/list/102/",
+      "matchedCatalogRecord": {
+        "recordId": "wikidata:Q500367",
+        "recordName": "Qal'at Bani Hammad",
+        "wilaya": "M'Sila",
+        "wilayaCode": "28",
+        "flagged": true,
+        "catalogueSource": "https://www.wikidata.org/wiki/Q500367"
+      },
+      "alternateCandidates": [
+        {
+          "recordId": "ministry:30-4",
+          "recordName": "Kalâa de Beni Hammad",
+          "wilaya": "M'Sila",
+          "wilayaCode": "28",
+          "flagged": false,
+          "catalogueSource": "https://www.m-culture.gov.dz/index.php/fr/liste-des-biens-culturels"
+        }
+      ],
+      "matchBasis": "Normalized name match; both records identify wilaya code 28 (M'Sila)."
+    },
+    {
+      "whcId": "191",
+      "name": "Djémila",
+      "yearInscribed": 1982,
+      "category": "Cultural",
+      "officialUrl": "https://whc.unesco.org/en/list/191/",
+      "matchedCatalogRecord": {
+        "recordId": "wikidata:Q457362",
+        "recordName": "Djemila",
+        "wilaya": "Sétif",
+        "wilayaCode": "19",
+        "flagged": true,
+        "catalogueSource": "https://whc.unesco.org/en/list/191"
+      },
+      "alternateCandidates": [],
+      "matchBasis": "Exact site-name match; wilaya code 19 (Sétif)."
+    },
+    {
+      "whcId": "565",
+      "name": "Kasbah of Algiers",
+      "yearInscribed": 1992,
+      "category": "Cultural",
+      "officialUrl": "https://whc.unesco.org/en/list/565/",
+      "matchedCatalogRecord": {
+        "recordId": "ministry:18-9",
+        "recordName": "Casbah (Forteresse, Citadelle d’Alger)",
+        "wilaya": "Alger",
+        "wilayaCode": "16",
+        "flagged": true,
+        "catalogueSource": "https://www.m-culture.gov.dz/index.php/fr/liste-des-biens-culturels"
+      },
+      "alternateCandidates": [
+        {
+          "recordId": "ministry:18-83",
+          "recordName": "Casbah d'Alger",
+          "wilaya": null,
+          "wilayaCode": null,
+          "flagged": false,
+          "catalogueSource": "https://www.m-culture.gov.dz/index.php/fr/liste-des-biens-culturels"
+        },
+        {
+          "recordId": "osm:way/1291554593",
+          "recordName": "UNESCO World Heritage Site *Kasbah of Algiers*",
+          "wilaya": "Alger",
+          "wilayaCode": "16",
+          "flagged": false,
+          "catalogueSource": "https://www.openstreetmap.org/way/1291554593"
+        }
+      ],
+      "matchBasis": "Name identifies the Algiers citadel; wilaya code 16 (Alger)."
+    },
+    {
+      "whcId": "188",
+      "name": "M'Zab Valley",
+      "yearInscribed": 1982,
+      "category": "Cultural",
+      "officialUrl": "https://whc.unesco.org/en/list/188/",
+      "matchedCatalogRecord": {
+        "recordId": "wikidata:Q724484",
+        "recordName": "M'zab",
+        "wilaya": "Ghardaïa",
+        "wilayaCode": "47",
+        "flagged": true,
+        "catalogueSource": "https://www.wikidata.org/wiki/Q724484"
+      },
+      "alternateCandidates": [
+        {
+          "recordId": "ministry:49-9",
+          "recordName": "Vallée du M’Zab",
+          "wilaya": null,
+          "wilayaCode": null,
+          "flagged": false,
+          "catalogueSource": "https://www.m-culture.gov.dz/index.php/fr/liste-des-biens-culturels"
+        }
+      ],
+      "matchBasis": "Normalized M'Zab name match; wilaya code 47 (Ghardaïa)."
+    },
+    {
+      "whcId": "194",
+      "name": "Timgad",
+      "yearInscribed": 1982,
+      "category": "Cultural",
+      "officialUrl": "https://whc.unesco.org/en/list/194/",
+      "matchedCatalogRecord": {
+        "recordId": "wikidata:Q459629",
+        "recordName": "Timgad",
+        "wilaya": "Batna",
+        "wilayaCode": "05",
+        "flagged": true,
+        "catalogueSource": "https://www.wikidata.org/wiki/Q459629"
+      },
+      "alternateCandidates": [],
+      "matchBasis": "Exact site-name match; wilaya code 05 (Batna)."
+    },
+    {
+      "whcId": "193",
+      "name": "Tipasa",
+      "yearInscribed": 1982,
+      "category": "Cultural",
+      "officialUrl": "https://whc.unesco.org/en/list/193/",
+      "matchedCatalogRecord": {
+        "recordId": "ministry:44-34",
+        "recordName": "Site de Tipasa",
+        "wilaya": null,
+        "wilayaCode": null,
+        "flagged": true,
+        "catalogueSource": "https://www.m-culture.gov.dz/index.php/fr/liste-des-biens-culturels"
+      },
+      "alternateCandidates": [
+        {
+          "recordId": "wikidata:Q3529269",
+          "recordName": "Tipasa",
+          "wilaya": null,
+          "wilayaCode": null,
+          "flagged": false,
+          "catalogueSource": "https://www.wikidata.org/wiki/Q3529269"
+        }
+      ],
+      "matchBasis": "Exact site-name match; this catalogue row has no wilaya code."
+    },
+    {
+      "whcId": "179",
+      "name": "Tassili n'Ajjer",
+      "yearInscribed": 1982,
+      "category": "Mixed",
+      "officialUrl": "https://whc.unesco.org/en/list/179/",
+      "matchedCatalogRecord": {
+        "recordId": "wikidata:Q190048",
+        "recordName": "Tassili n'Ajjer",
+        "wilaya": "Djanet",
+        "wilayaCode": "56",
+        "flagged": true,
+        "catalogueSource": "https://www.wikidata.org/wiki/Q190048"
+      },
+      "alternateCandidates": [
+        {
+          "recordId": "ministry:35-9",
+          "recordName": "Tassili N’Ajjer (Parc culturel et naturel)",
+          "wilaya": null,
+          "wilayaCode": null,
+          "flagged": false,
+          "catalogueSource": "https://www.m-culture.gov.dz/index.php/fr/liste-des-biens-culturels"
+        }
+      ],
+      "matchBasis": "Exact site-name match; wilaya code 56 (Djanet)."
+    }
+  ]
+}

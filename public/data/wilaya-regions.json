@@ -1,0 +1,716 @@
+{
+  "metadata": {
+    "title": "Story-region and code mapping for Algeria’s 69 wilayas",
+    "storyRegions": [
+      "north-coast",
+      "highlands",
+      "east",
+      "west",
+      "sahara"
+    ],
+    "classificationNote": "Five project-defined visual groupings, not official administrative regions.",
+    "method": "Retain the source Sahara and High Plateaus groups; source North wilayas marked coastal become north-coast. Split remaining North wilayas by approximate wilaya-capital longitude at 3.0°E (west < 3.0, east >= 3.0).",
+    "codeJoinNote": "Join heritage_sites.csv wilaya_code using catalogueCode. Join GeoJSON properties.code using officialCode. The catalogue uses a different code assignment for several newer wilayas; do not join these fields directly.",
+    "source": "https://raw.githubusercontent.com/Mohamed-gp/algeria_69_wilayas/168514d11b44fdc1adcd821361139380fa4c798e/main.json",
+    "sourceLicense": "MIT",
+    "counts": {
+      "sahara": 20,
+      "north-coast": 14,
+      "highlands": 24,
+      "west": 6,
+      "east": 5
+    }
+  },
+  "wilayas": [
+    {
+      "officialCode": 1,
+      "catalogueCode": "01",
+      "catalogueName": "Adrar",
+      "officialName": "Adrar",
+      "storyRegion": "sahara",
+      "sourceRegion": "Sahara",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 2,
+      "catalogueCode": "02",
+      "catalogueName": "Chlef",
+      "officialName": "Chlef",
+      "storyRegion": "north-coast",
+      "sourceRegion": "North",
+      "coastal": true,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 3,
+      "catalogueCode": "03",
+      "catalogueName": "Laghouat",
+      "officialName": "Laghouat",
+      "storyRegion": "highlands",
+      "sourceRegion": "High Plateaus",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 4,
+      "catalogueCode": "04",
+      "catalogueName": "Oum El Bouaghi",
+      "officialName": "Oum El Bouaghi",
+      "storyRegion": "highlands",
+      "sourceRegion": "High Plateaus",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 5,
+      "catalogueCode": "05",
+      "catalogueName": "Batna",
+      "officialName": "Batna",
+      "storyRegion": "highlands",
+      "sourceRegion": "High Plateaus",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 6,
+      "catalogueCode": "06",
+      "catalogueName": "Bejaïa",
+      "officialName": "Béjaïa",
+      "storyRegion": "north-coast",
+      "sourceRegion": "North",
+      "coastal": true,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 7,
+      "catalogueCode": "07",
+      "catalogueName": "Biskra",
+      "officialName": "Biskra",
+      "storyRegion": "sahara",
+      "sourceRegion": "Sahara",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 8,
+      "catalogueCode": "08",
+      "catalogueName": "Béchar",
+      "officialName": "Béchar",
+      "storyRegion": "sahara",
+      "sourceRegion": "Sahara",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 9,
+      "catalogueCode": "09",
+      "catalogueName": "Blida",
+      "officialName": "Blida",
+      "storyRegion": "west",
+      "sourceRegion": "North",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 10,
+      "catalogueCode": "10",
+      "catalogueName": "Bouira",
+      "officialName": "Bouira",
+      "storyRegion": "east",
+      "sourceRegion": "North",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 11,
+      "catalogueCode": "11",
+      "catalogueName": "Tamanghasset",
+      "officialName": "Tamanrasset",
+      "storyRegion": "sahara",
+      "sourceRegion": "Sahara",
+      "coastal": false,
+      "nameMatch": "explicit-alias"
+    },
+    {
+      "officialCode": 12,
+      "catalogueCode": "12",
+      "catalogueName": "Tebessa",
+      "officialName": "Tébessa",
+      "storyRegion": "highlands",
+      "sourceRegion": "High Plateaus",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 13,
+      "catalogueCode": "13",
+      "catalogueName": "Tlemcen",
+      "officialName": "Tlemcen",
+      "storyRegion": "north-coast",
+      "sourceRegion": "North",
+      "coastal": true,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 14,
+      "catalogueCode": "14",
+      "catalogueName": "Tiaret",
+      "officialName": "Tiaret",
+      "storyRegion": "highlands",
+      "sourceRegion": "High Plateaus",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 15,
+      "catalogueCode": "15",
+      "catalogueName": "Tizi Ouzou",
+      "officialName": "Tizi Ouzou",
+      "storyRegion": "north-coast",
+      "sourceRegion": "North",
+      "coastal": true,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 16,
+      "catalogueCode": "16",
+      "catalogueName": "Alger",
+      "officialName": "Algiers",
+      "storyRegion": "north-coast",
+      "sourceRegion": "North",
+      "coastal": true,
+      "nameMatch": "explicit-alias"
+    },
+    {
+      "officialCode": 17,
+      "catalogueCode": "17",
+      "catalogueName": "Djelfa",
+      "officialName": "Djelfa",
+      "storyRegion": "highlands",
+      "sourceRegion": "High Plateaus",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 18,
+      "catalogueCode": "18",
+      "catalogueName": "Jijel",
+      "officialName": "Jijel",
+      "storyRegion": "north-coast",
+      "sourceRegion": "North",
+      "coastal": true,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 19,
+      "catalogueCode": "19",
+      "catalogueName": "Sétif",
+      "officialName": "Sétif",
+      "storyRegion": "highlands",
+      "sourceRegion": "High Plateaus",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 20,
+      "catalogueCode": "20",
+      "catalogueName": "Saïda",
+      "officialName": "Saïda",
+      "storyRegion": "highlands",
+      "sourceRegion": "High Plateaus",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 21,
+      "catalogueCode": "21",
+      "catalogueName": "Skikda",
+      "officialName": "Skikda",
+      "storyRegion": "north-coast",
+      "sourceRegion": "North",
+      "coastal": true,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 22,
+      "catalogueCode": "22",
+      "catalogueName": "Sidi Bel Abbès",
+      "officialName": "Sidi Bel Abbès",
+      "storyRegion": "west",
+      "sourceRegion": "North",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 23,
+      "catalogueCode": "23",
+      "catalogueName": "Annaba",
+      "officialName": "Annaba",
+      "storyRegion": "north-coast",
+      "sourceRegion": "North",
+      "coastal": true,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 24,
+      "catalogueCode": "24",
+      "catalogueName": "Guelma",
+      "officialName": "Guelma",
+      "storyRegion": "east",
+      "sourceRegion": "North",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 25,
+      "catalogueCode": "25",
+      "catalogueName": "Constantine",
+      "officialName": "Constantine",
+      "storyRegion": "east",
+      "sourceRegion": "North",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 26,
+      "catalogueCode": "26",
+      "catalogueName": "Médéa",
+      "officialName": "Médéa",
+      "storyRegion": "west",
+      "sourceRegion": "North",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 27,
+      "catalogueCode": "27",
+      "catalogueName": "Mostaganem",
+      "officialName": "Mostaganem",
+      "storyRegion": "north-coast",
+      "sourceRegion": "North",
+      "coastal": true,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 28,
+      "catalogueCode": "28",
+      "catalogueName": "M'Sila",
+      "officialName": "M'Sila",
+      "storyRegion": "highlands",
+      "sourceRegion": "High Plateaus",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 29,
+      "catalogueCode": "29",
+      "catalogueName": "Mascara",
+      "officialName": "Mascara",
+      "storyRegion": "west",
+      "sourceRegion": "North",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 30,
+      "catalogueCode": "30",
+      "catalogueName": "Ouargla",
+      "officialName": "Ouargla",
+      "storyRegion": "sahara",
+      "sourceRegion": "Sahara",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 31,
+      "catalogueCode": "31",
+      "catalogueName": "Oran",
+      "officialName": "Oran",
+      "storyRegion": "north-coast",
+      "sourceRegion": "North",
+      "coastal": true,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 32,
+      "catalogueCode": "32",
+      "catalogueName": "El Bayadh",
+      "officialName": "El Bayadh",
+      "storyRegion": "highlands",
+      "sourceRegion": "High Plateaus",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 33,
+      "catalogueCode": "33",
+      "catalogueName": "Illizi",
+      "officialName": "Illizi",
+      "storyRegion": "sahara",
+      "sourceRegion": "Sahara",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 34,
+      "catalogueCode": "34",
+      "catalogueName": "Bordj Bou Arréridj",
+      "officialName": "Bordj Bou Arréridj",
+      "storyRegion": "highlands",
+      "sourceRegion": "High Plateaus",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 35,
+      "catalogueCode": "35",
+      "catalogueName": "Boumerdes",
+      "officialName": "Boumerdès",
+      "storyRegion": "north-coast",
+      "sourceRegion": "North",
+      "coastal": true,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 36,
+      "catalogueCode": "36",
+      "catalogueName": "El Tarf",
+      "officialName": "El Tarf",
+      "storyRegion": "north-coast",
+      "sourceRegion": "North",
+      "coastal": true,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 37,
+      "catalogueCode": "37",
+      "catalogueName": "Tindouf",
+      "officialName": "Tindouf",
+      "storyRegion": "sahara",
+      "sourceRegion": "Sahara",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 38,
+      "catalogueCode": "38",
+      "catalogueName": "Tissemsilt",
+      "officialName": "Tissemsilt",
+      "storyRegion": "highlands",
+      "sourceRegion": "High Plateaus",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 39,
+      "catalogueCode": "39",
+      "catalogueName": "El Oued",
+      "officialName": "El Oued",
+      "storyRegion": "sahara",
+      "sourceRegion": "Sahara",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 40,
+      "catalogueCode": "40",
+      "catalogueName": "Khenchela",
+      "officialName": "Khenchela",
+      "storyRegion": "highlands",
+      "sourceRegion": "High Plateaus",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 41,
+      "catalogueCode": "41",
+      "catalogueName": "Souk Ahras",
+      "officialName": "Souk Ahras",
+      "storyRegion": "east",
+      "sourceRegion": "North",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 42,
+      "catalogueCode": "42",
+      "catalogueName": "Tipaza",
+      "officialName": "Tipaza",
+      "storyRegion": "north-coast",
+      "sourceRegion": "North",
+      "coastal": true,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 43,
+      "catalogueCode": "43",
+      "catalogueName": "Mila",
+      "officialName": "Mila",
+      "storyRegion": "east",
+      "sourceRegion": "North",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 44,
+      "catalogueCode": "44",
+      "catalogueName": "Aïn Defla",
+      "officialName": "Aïn Defla",
+      "storyRegion": "west",
+      "sourceRegion": "North",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 45,
+      "catalogueCode": "45",
+      "catalogueName": "Naama",
+      "officialName": "Naâma",
+      "storyRegion": "highlands",
+      "sourceRegion": "High Plateaus",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 46,
+      "catalogueCode": "46",
+      "catalogueName": "Aïn Temouchent",
+      "officialName": "Aïn Témouchent",
+      "storyRegion": "north-coast",
+      "sourceRegion": "North",
+      "coastal": true,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 47,
+      "catalogueCode": "47",
+      "catalogueName": "Ghardaïa",
+      "officialName": "Ghardaïa",
+      "storyRegion": "sahara",
+      "sourceRegion": "Sahara",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 48,
+      "catalogueCode": "48",
+      "catalogueName": "Relizane",
+      "officialName": "Relizane",
+      "storyRegion": "west",
+      "sourceRegion": "North",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 49,
+      "catalogueCode": "49",
+      "catalogueName": "Timimoun",
+      "officialName": "Timimoun",
+      "storyRegion": "sahara",
+      "sourceRegion": "Sahara",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 50,
+      "catalogueCode": "50",
+      "catalogueName": "Bordj Badji Mokhtar",
+      "officialName": "Bordj Badji Mokhtar",
+      "storyRegion": "sahara",
+      "sourceRegion": "Sahara",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 51,
+      "catalogueCode": "51",
+      "catalogueName": "Ouled Djellal",
+      "officialName": "Ouled Djellal",
+      "storyRegion": "sahara",
+      "sourceRegion": "Sahara",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 52,
+      "catalogueCode": "52",
+      "catalogueName": "Béni Abbès",
+      "officialName": "Béni Abbès",
+      "storyRegion": "sahara",
+      "sourceRegion": "Sahara",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 53,
+      "catalogueCode": "53",
+      "catalogueName": "In Salah",
+      "officialName": "In Salah",
+      "storyRegion": "sahara",
+      "sourceRegion": "Sahara",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 54,
+      "catalogueCode": "54",
+      "catalogueName": "In Guezzam",
+      "officialName": "In Guezzam",
+      "storyRegion": "sahara",
+      "sourceRegion": "Sahara",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 55,
+      "catalogueCode": "55",
+      "catalogueName": "Touggourt",
+      "officialName": "Touggourt",
+      "storyRegion": "sahara",
+      "sourceRegion": "Sahara",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 56,
+      "catalogueCode": "56",
+      "catalogueName": "Djanet",
+      "officialName": "Djanet",
+      "storyRegion": "sahara",
+      "sourceRegion": "Sahara",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 57,
+      "catalogueCode": "57",
+      "catalogueName": "El M'Ghaier",
+      "officialName": "El M'Ghair",
+      "storyRegion": "sahara",
+      "sourceRegion": "Sahara",
+      "coastal": false,
+      "nameMatch": "explicit-alias"
+    },
+    {
+      "officialCode": 58,
+      "catalogueCode": "58",
+      "catalogueName": "El Meniaa",
+      "officialName": "El Menia",
+      "storyRegion": "sahara",
+      "sourceRegion": "Sahara",
+      "coastal": false,
+      "nameMatch": "explicit-alias"
+    },
+    {
+      "officialCode": 59,
+      "catalogueCode": "59",
+      "catalogueName": "Aflou",
+      "officialName": "Aflou",
+      "storyRegion": "highlands",
+      "sourceRegion": "High Plateaus",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 60,
+      "catalogueCode": "69",
+      "catalogueName": "El Abiodh Sidi Cheikh",
+      "officialName": "El Abiodh Sidi Cheikh",
+      "storyRegion": "sahara",
+      "sourceRegion": "Sahara",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 61,
+      "catalogueCode": "63",
+      "catalogueName": "El Aricha",
+      "officialName": "El Aricha",
+      "storyRegion": "highlands",
+      "sourceRegion": "High Plateaus",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 62,
+      "catalogueCode": "61",
+      "catalogueName": "El Kantara",
+      "officialName": "El Kantara",
+      "storyRegion": "highlands",
+      "sourceRegion": "High Plateaus",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 63,
+      "catalogueCode": "60",
+      "catalogueName": "Barika",
+      "officialName": "Barika",
+      "storyRegion": "highlands",
+      "sourceRegion": "High Plateaus",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 64,
+      "catalogueCode": "68",
+      "catalogueName": "Bou Saâda",
+      "officialName": "Bou Saâda",
+      "storyRegion": "highlands",
+      "sourceRegion": "High Plateaus",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 65,
+      "catalogueCode": "62",
+      "catalogueName": "Bir El Ater",
+      "officialName": "Bir El Ater",
+      "storyRegion": "highlands",
+      "sourceRegion": "High Plateaus",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 66,
+      "catalogueCode": "67",
+      "catalogueName": "Ksar El Boukhari",
+      "officialName": "Ksar El Boukhari",
+      "storyRegion": "highlands",
+      "sourceRegion": "High Plateaus",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 67,
+      "catalogueCode": "64",
+      "catalogueName": "Ksar Chellala",
+      "officialName": "Ksar Chellala",
+      "storyRegion": "highlands",
+      "sourceRegion": "High Plateaus",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    },
+    {
+      "officialCode": 68,
+      "catalogueCode": "65",
+      "catalogueName": "Aïn Ouessara",
+      "officialName": "Aïn Oussera",
+      "storyRegion": "highlands",
+      "sourceRegion": "High Plateaus",
+      "coastal": false,
+      "nameMatch": "explicit-alias"
+    },
+    {
+      "officialCode": 69,
+      "catalogueCode": "66",
+      "catalogueName": "Messaad",
+      "officialName": "Messaad",
+      "storyRegion": "highlands",
+      "sourceRegion": "High Plateaus",
+      "coastal": false,
+      "nameMatch": "normalized-name"
+    }
+  ]
+}
