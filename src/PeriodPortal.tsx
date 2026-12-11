@@ -7,6 +7,7 @@ type Period = {
   title: string;
   copy: string;
   color: string;
+  image: string;
 };
 
 function formatCount(value: number) {
@@ -135,6 +136,7 @@ function PeriodPortal({
                 data-period={period.id.toLowerCase()}
                 className={`period-portal-card ${activeIndex === index ? "is-active" : ""}`}
                 aria-label={`${period.id}: ${period.range}`}
+                style={{ backgroundImage: `url("${period.image}")` }}
               >
                 <div className="period-portal-story">
                   <p className="period-portal-eyebrow" style={{ color: period.color }}>
@@ -154,7 +156,7 @@ function PeriodPortal({
                   className="period-portal-visual"
                   role="img"
                   style={{
-                    background: `radial-gradient(ellipse at 68% 32%, ${period.color}35, transparent 53%), linear-gradient(145deg, #173b37, #102f2c)`,
+                    background: `radial-gradient(ellipse at 68% 32%, ${period.color}35, transparent 53%), linear-gradient(145deg, rgba(23,59,55,.72), rgba(16,47,44,.82)), url("${period.image}") center / cover no-repeat`,
                   }}
                   aria-label={`${share.toFixed(1)} percent of records with a named period`}
                 >
@@ -214,3 +216,5 @@ function PeriodPortal({
 }
 
 export default PeriodPortal;
+
+

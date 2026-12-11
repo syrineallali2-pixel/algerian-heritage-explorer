@@ -1,0 +1,1230 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-23T19:48:01Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 4936142135,
+      "lat": 26.3194273,
+      "lon": 4.5148095,
+      "timestamp": "2023-07-15T10:03:03Z",
+      "version": 6,
+      "changeset": 138537992,
+      "user": "ChillyDL",
+      "uid": 10627331,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4936142156,
+      "lat": 26.3185282,
+      "lon": 4.5146687,
+      "timestamp": "2023-07-15T10:03:03Z",
+      "version": 6,
+      "changeset": 138537992,
+      "user": "ChillyDL",
+      "uid": 10627331,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4936201728,
+      "lat": 25.7203932,
+      "lon": 4.0329319,
+      "timestamp": "2023-07-15T10:03:03Z",
+      "version": 7,
+      "changeset": 138537992,
+      "user": "ChillyDL",
+      "uid": 10627331,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "tumulus": "keyhole_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6606891220,
+      "lat": 23.6460648,
+      "lon": 9.3340015,
+      "timestamp": "2023-07-15T10:03:03Z",
+      "version": 7,
+      "changeset": 138537992,
+      "user": "ChillyDL",
+      "uid": 10627331,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6887222906,
+      "lat": 25.3940361,
+      "lon": 6.7518926,
+      "timestamp": "2024-10-24T19:33:45Z",
+      "version": 10,
+      "changeset": 158310927,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6956048343,
+      "lat": 24.5793279,
+      "lon": 10.1882288,
+      "timestamp": "2023-07-15T10:03:05Z",
+      "version": 8,
+      "changeset": 138537992,
+      "user": "ChillyDL",
+      "uid": 10627331,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "prehistoric",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6956048549,
+      "lat": 24.5847196,
+      "lon": 10.1913683,
+      "timestamp": "2023-07-15T10:03:05Z",
+      "version": 8,
+      "changeset": 138537992,
+      "user": "ChillyDL",
+      "uid": 10627331,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "prehistoric",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6964932040,
+      "lat": 26.2496604,
+      "lon": 6.8769801,
+      "timestamp": "2024-10-24T19:33:45Z",
+      "version": 7,
+      "changeset": 158310927,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7059931839,
+      "lat": 25.9129678,
+      "lon": 7.6924494,
+      "timestamp": "2024-11-24T17:08:53Z",
+      "version": 7,
+      "changeset": 159542215,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7070478833,
+      "lat": 25.7172191,
+      "lon": 6.9868863,
+      "timestamp": "2024-11-24T17:08:53Z",
+      "version": 8,
+      "changeset": 159542215,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7077804990,
+      "lat": 25.5828546,
+      "lon": 7.5103569,
+      "timestamp": "2024-11-24T17:08:54Z",
+      "version": 9,
+      "changeset": 159542215,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7086684837,
+      "lat": 27.6278328,
+      "lon": 3.4300397,
+      "timestamp": "2023-07-15T10:03:09Z",
+      "version": 5,
+      "changeset": 138537992,
+      "user": "ChillyDL",
+      "uid": 10627331,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "prehistoric",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7086684872,
+      "lat": 27.4990061,
+      "lon": 3.3593179,
+      "timestamp": "2023-07-15T10:03:09Z",
+      "version": 5,
+      "changeset": 138537992,
+      "user": "ChillyDL",
+      "uid": 10627331,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "prehistoric",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7086735794,
+      "lat": 27.454916,
+      "lon": 3.1968357,
+      "timestamp": "2023-07-15T10:03:09Z",
+      "version": 5,
+      "changeset": 138537992,
+      "user": "ChillyDL",
+      "uid": 10627331,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "prehistoric",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7120308014,
+      "lat": 20.3821093,
+      "lon": 5.7091543,
+      "timestamp": "2023-07-15T10:03:10Z",
+      "version": 5,
+      "changeset": 138537992,
+      "user": "ChillyDL",
+      "uid": 10627331,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "prehistoric",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7124562578,
+      "lat": 24.3572025,
+      "lon": 6.9056619,
+      "timestamp": "2024-10-24T19:33:45Z",
+      "version": 7,
+      "changeset": 158310927,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7179873074,
+      "lat": 24.7365173,
+      "lon": 10.1608917,
+      "timestamp": "2023-07-15T10:03:13Z",
+      "version": 6,
+      "changeset": 138537992,
+      "user": "ChillyDL",
+      "uid": 10627331,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "prehistoric",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7258057348,
+      "lat": 25.6567374,
+      "lon": 8.9913788,
+      "timestamp": "2023-07-15T10:03:14Z",
+      "version": 6,
+      "changeset": 138537992,
+      "user": "ChillyDL",
+      "uid": 10627331,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "prehistoric",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7258072653,
+      "lat": 25.7593752,
+      "lon": 8.9301574,
+      "timestamp": "2023-07-15T10:03:14Z",
+      "version": 6,
+      "changeset": 138537992,
+      "user": "ChillyDL",
+      "uid": 10627331,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "prehistoric",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7259071112,
+      "lat": 25.4313284,
+      "lon": 9.9133734,
+      "timestamp": "2023-07-15T10:03:14Z",
+      "version": 6,
+      "changeset": 138537992,
+      "user": "ChillyDL",
+      "uid": 10627331,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "prehistoric",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7387389546,
+      "lat": 24.9582446,
+      "lon": 7.2902521,
+      "timestamp": "2024-11-24T17:08:55Z",
+      "version": 6,
+      "changeset": 159542215,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7472346025,
+      "lat": 25.2587177,
+      "lon": 6.5195864,
+      "timestamp": "2024-10-24T19:33:45Z",
+      "version": 6,
+      "changeset": 158310927,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7504558476,
+      "lat": 25.8432297,
+      "lon": 6.8900666,
+      "timestamp": "2024-10-24T19:33:45Z",
+      "version": 6,
+      "changeset": 158310927,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7527462230,
+      "lat": 26.3439556,
+      "lon": 7.3268965,
+      "timestamp": "2024-11-24T17:08:55Z",
+      "version": 6,
+      "changeset": 159542215,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7728244277,
+      "lat": 26.4365568,
+      "lon": 7.1709176,
+      "timestamp": "2024-11-24T17:08:58Z",
+      "version": 5,
+      "changeset": 159542215,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7733411046,
+      "lat": 25.5081484,
+      "lon": 7.6831798,
+      "timestamp": "2024-11-24T17:08:58Z",
+      "version": 5,
+      "changeset": 159542215,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7756104096,
+      "lat": 25.3302916,
+      "lon": 8.7303554,
+      "timestamp": "2023-07-15T10:03:23Z",
+      "version": 4,
+      "changeset": 138538005,
+      "user": "ChillyDL",
+      "uid": 10627331,
+      "tags": {
+        "access": "yes",
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7761098125,
+      "lat": 25.1800188,
+      "lon": 8.4859528,
+      "timestamp": "2023-07-15T10:03:23Z",
+      "version": 4,
+      "changeset": 138538005,
+      "user": "ChillyDL",
+      "uid": 10627331,
+      "tags": {
+        "access": "yes",
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7813762929,
+      "lat": 23.8501999,
+      "lon": 5.9274621,
+      "timestamp": "2024-11-24T17:08:59Z",
+      "version": 5,
+      "changeset": 159542215,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7832026324,
+      "lat": 24.992884,
+      "lon": 6.3141165,
+      "timestamp": "2024-10-24T19:33:45Z",
+      "version": 6,
+      "changeset": 158310927,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7832027661,
+      "lat": 24.9895,
+      "lon": 6.3123972,
+      "timestamp": "2024-11-24T17:08:59Z",
+      "version": 5,
+      "changeset": 159542215,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7832027847,
+      "lat": 24.9909054,
+      "lon": 6.3156764,
+      "timestamp": "2024-11-24T17:08:59Z",
+      "version": 5,
+      "changeset": 159542215,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7832037287,
+      "lat": 24.9916058,
+      "lon": 6.3171774,
+      "timestamp": "2024-11-24T17:08:59Z",
+      "version": 5,
+      "changeset": 159542215,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7832037289,
+      "lat": 24.9933497,
+      "lon": 6.3149563,
+      "timestamp": "2024-11-24T17:08:59Z",
+      "version": 5,
+      "changeset": 159542215,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7836942071,
+      "lat": 25.2630573,
+      "lon": 8.3498959,
+      "timestamp": "2024-11-24T17:08:59Z",
+      "version": 6,
+      "changeset": 159542215,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic",
+        "tumulus": "keyhole_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7939297762,
+      "lat": 24.5441734,
+      "lon": 9.9847564,
+      "timestamp": "2023-07-15T10:03:25Z",
+      "version": 6,
+      "changeset": 138538005,
+      "user": "ChillyDL",
+      "uid": 10627331,
+      "tags": {
+        "access": "yes",
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8013330741,
+      "lat": 23.8555018,
+      "lon": 6.9564727,
+      "timestamp": "2023-07-15T10:03:26Z",
+      "version": 5,
+      "changeset": 138538005,
+      "user": "ChillyDL",
+      "uid": 10627331,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "prehistoric",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8021964965,
+      "lat": 23.8186687,
+      "lon": 7.0723119,
+      "timestamp": "2023-07-15T10:03:26Z",
+      "version": 5,
+      "changeset": 138538005,
+      "user": "ChillyDL",
+      "uid": 10627331,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "prehistoric",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8021975555,
+      "lat": 23.9126799,
+      "lon": 6.8634725,
+      "timestamp": "2023-07-15T10:03:26Z",
+      "version": 5,
+      "changeset": 138538005,
+      "user": "ChillyDL",
+      "uid": 10627331,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "prehistoric",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8205655734,
+      "lat": 23.9578656,
+      "lon": 7.8141385,
+      "timestamp": "2023-07-15T10:03:28Z",
+      "version": 4,
+      "changeset": 138538005,
+      "user": "ChillyDL",
+      "uid": 10627331,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "prehistoric",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8225489051,
+      "lat": 23.3110968,
+      "lon": 8.1201088,
+      "timestamp": "2023-07-15T10:03:30Z",
+      "version": 4,
+      "changeset": 138538016,
+      "user": "ChillyDL",
+      "uid": 10627331,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "prehistoric",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8838403522,
+      "lat": 25.1838008,
+      "lon": 8.8551227,
+      "timestamp": "2023-07-15T10:03:32Z",
+      "version": 4,
+      "changeset": 138538016,
+      "user": "ChillyDL",
+      "uid": 10627331,
+      "tags": {
+        "access": "yes",
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8838419564,
+      "lat": 25.1933006,
+      "lon": 8.8634554,
+      "timestamp": "2023-07-15T10:03:32Z",
+      "version": 4,
+      "changeset": 138538016,
+      "user": "ChillyDL",
+      "uid": 10627331,
+      "tags": {
+        "access": "yes",
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic",
+        "tumulus": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8866087485,
+      "lat": 25.5356619,
+      "lon": 9.0084738,
+      "timestamp": "2025-02-13T13:19:04Z",
+      "version": 6,
+      "changeset": 162466570,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8869512063,
+      "lat": 25.356477,
+      "lon": 9.1080825,
+      "timestamp": "2023-07-15T10:03:33Z",
+      "version": 4,
+      "changeset": 138538016,
+      "user": "ChillyDL",
+      "uid": 10627331,
+      "tags": {
+        "access": "yes",
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8906674208,
+      "lat": 25.203776,
+      "lon": 8.8624047,
+      "timestamp": "2023-07-15T10:03:34Z",
+      "version": 4,
+      "changeset": 138538016,
+      "user": "ChillyDL",
+      "uid": 10627331,
+      "tags": {
+        "access": "yes",
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9026947932,
+      "lat": 24.8366194,
+      "lon": 9.2868778,
+      "timestamp": "2023-07-15T10:03:37Z",
+      "version": 4,
+      "changeset": 138538016,
+      "user": "ChillyDL",
+      "uid": 10627331,
+      "tags": {
+        "access": "yes",
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9051038674,
+      "lat": 25.1331885,
+      "lon": 8.7276353,
+      "timestamp": "2023-07-15T10:03:37Z",
+      "version": 4,
+      "changeset": 138538016,
+      "user": "ChillyDL",
+      "uid": 10627331,
+      "tags": {
+        "access": "yes",
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9407517321,
+      "lat": 25.6156459,
+      "lon": 8.8524866,
+      "timestamp": "2025-02-13T13:19:04Z",
+      "version": 5,
+      "changeset": 162466570,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic",
+        "tumulus": "keyhole_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9476828638,
+      "lat": 25.7159526,
+      "lon": 6.9897148,
+      "timestamp": "2024-11-24T17:09:00Z",
+      "version": 5,
+      "changeset": 159542215,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9569234212,
+      "lat": 25.8440073,
+      "lon": 6.8047877,
+      "timestamp": "2024-11-24T17:09:01Z",
+      "version": 5,
+      "changeset": 159542215,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9586382362,
+      "lat": 25.6543991,
+      "lon": 8.6213324,
+      "timestamp": "2023-07-15T10:03:42Z",
+      "version": 4,
+      "changeset": 138538016,
+      "user": "ChillyDL",
+      "uid": 10627331,
+      "tags": {
+        "access": "yes",
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic",
+        "tumulus": "mound"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12324541295,
+      "lat": 26.1639315,
+      "lon": 5.6284828,
+      "timestamp": "2024-11-08T21:12:41Z",
+      "version": 1,
+      "changeset": 158911835,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12415852495,
+      "lat": 26.5724174,
+      "lon": 5.5024552,
+      "timestamp": "2024-12-12T12:20:12Z",
+      "version": 1,
+      "changeset": 160205745,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12417134243,
+      "lat": 26.2212925,
+      "lon": 4.4086987,
+      "timestamp": "2024-12-12T20:17:47Z",
+      "version": 1,
+      "changeset": 160222299,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12427598307,
+      "lat": 26.5803922,
+      "lon": 5.3456748,
+      "timestamp": "2024-12-17T22:02:15Z",
+      "version": 1,
+      "changeset": 160324377,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12434281633,
+      "lat": 26.4729548,
+      "lon": 5.5471918,
+      "timestamp": "2024-12-19T19:54:07Z",
+      "version": 1,
+      "changeset": 160408559,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12486971306,
+      "lat": 25.9877737,
+      "lon": 7.5326031,
+      "timestamp": "2025-01-09T17:54:53Z",
+      "version": 1,
+      "changeset": 161179573,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12588703210,
+      "lat": 26.2207487,
+      "lon": 8.7033874,
+      "timestamp": "2025-02-14T23:31:24Z",
+      "version": 1,
+      "changeset": 162521969,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "prehistoric",
+        "source": "bing",
+        "tumulus": "keyhole_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12616750694,
+      "lat": 25.7551526,
+      "lon": 8.4035969,
+      "timestamp": "2025-02-24T22:12:48Z",
+      "version": 1,
+      "changeset": 162910642,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "prehistoric",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12628654846,
+      "lat": 25.067393,
+      "lon": 8.8789339,
+      "timestamp": "2025-03-01T16:17:08Z",
+      "version": 1,
+      "changeset": 163094181,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "access": "yes",
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic",
+        "source": "bing",
+        "tumulus": "keyhole_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13106657946,
+      "lat": 20.3221246,
+      "lon": 6.7847148,
+      "timestamp": "2025-08-29T16:40:08Z",
+      "version": 1,
+      "changeset": 171193853,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13106733937,
+      "lat": 20.3152289,
+      "lon": 6.7695563,
+      "timestamp": "2025-08-29T16:40:08Z",
+      "version": 1,
+      "changeset": 171193853,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13106733949,
+      "lat": 20.3258723,
+      "lon": 6.731379,
+      "timestamp": "2025-08-29T16:40:08Z",
+      "version": 1,
+      "changeset": 171193853,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13243085675,
+      "lat": 26.5368915,
+      "lon": 4.6242303,
+      "timestamp": "2025-10-19T10:55:42Z",
+      "version": 1,
+      "changeset": 173485342,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13271405503,
+      "lat": 25.9599378,
+      "lon": 4.0342703,
+      "timestamp": "2025-10-31T00:15:34Z",
+      "version": 1,
+      "changeset": 173999543,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13305094993,
+      "lat": 29.8786716,
+      "lon": -3.6423272,
+      "timestamp": "2025-11-14T17:59:20Z",
+      "version": 1,
+      "changeset": 174659624,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13313162996,
+      "lat": 28.7982386,
+      "lon": -2.3159319,
+      "timestamp": "2025-11-18T09:13:41Z",
+      "version": 1,
+      "changeset": 174808356,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13409082153,
+      "lat": 24.5026452,
+      "lon": 9.5098901,
+      "timestamp": "2025-12-26T17:32:49Z",
+      "version": 1,
+      "changeset": 176450784,
+      "user": "dromedar61",
+      "uid": 542047,
+      "tags": {
+        "access": "yes",
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic",
+        "source": "bing",
+        "tumulus": "round_tomb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14348474441,
+      "lat": 23.8503238,
+      "lon": 10.5263679,
+      "timestamp": "2026-11-04T09:02:26Z",
+      "version": 1,
+      "changeset": 191452201,
+      "user": "egmont",
+      "uid": 387761,
+      "tags": {
+        "access": "yes",
+        "archaeological_site": "tumulus",
+        "historic": "archaeological_site",
+        "historic:civilization": "neolithic"
+      }
+    }
+  ]
+}

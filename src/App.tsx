@@ -20,6 +20,10 @@ import PeriodPortal from "./PeriodPortal";
 import RegionalJourney from "./RegionalJourney";
 import SpatialMorph from "./SpatialMorph";
 import WilayaCategoryViz from "./WilayaCategoryViz";
+import HeritageGallery from "./HeritageGallery";
+import ScrollEffects from "./ScrollEffects";
+import FoodGallery from "./FoodGallery";
+import ClothingPage from "./ClothingPage";
 
 type Site = {
   id: string;
@@ -66,6 +70,7 @@ const CATEGORY_OPTIONS = Object.entries(CATEGORY_META).map(([key, meta]) => ({
 const PERIODS = [
   {
     id: "Prehistoric",
+    image: "/gallery/Time%20leaves%20layers/optimized/first-traces.webp",
     color: "#e7aa4d",
     range: "Before 3,000 BCE",
     title: "First traces",
@@ -73,6 +78,7 @@ const PERIODS = [
   },
   {
     id: "Ancient",
+    image: "/gallery/Time%20leaves%20layers/optimized/crossroads-of-empires.webp",
     color: "#4eb7a5",
     range: "3,000 BCE — 7th c.",
     title: "Crossroads of empires",
@@ -80,6 +86,7 @@ const PERIODS = [
   },
   {
     id: "Medieval",
+    image: "/gallery/Time%20leaves%20layers/optimized/cities-of-knowledge.webp",
     color: "#9477d6",
     range: "7th — 16th c.",
     title: "Cities of knowledge",
@@ -87,6 +94,7 @@ const PERIODS = [
   },
   {
     id: "Modern",
+    image: "/gallery/Time%20leaves%20layers/optimized/memory-and-nation.webp",
     color: "#ef6b52",
     range: "16th c. — today",
     title: "Memory & nation",
@@ -172,8 +180,6 @@ export default function App() {
   const [query, setQuery] = useState("");
   const [searchOpen, setSearchOpen] = useState(false);
   const [dataError, setDataError] = useState<string | null>(null);
-  const [scrollProgress, setScrollProgress] = useState(0);
-  const [cursor, setCursor] = useState({ x: 0, y: 0 });
 
   useEffect(() => {
     const controller = new AbortController();
@@ -195,16 +201,6 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    const updateProgress = () => {
-      const distance = document.documentElement.scrollHeight - window.innerHeight;
-      setScrollProgress(distance > 0 ? window.scrollY / distance : 0);
-    };
-    const updateCursor = (event: MouseEvent) => {
-      setCursor({
-        x: (event.clientX / window.innerWidth - 0.5) * 2,
-        y: (event.clientY / window.innerHeight - 0.5) * 2,
-      });
-    };
     const observer = new IntersectionObserver(
       (entries) =>
         entries.forEach(
@@ -213,14 +209,7 @@ export default function App() {
       { threshold: 0.14 },
     );
     document.querySelectorAll(".reveal").forEach((element) => observer.observe(element));
-    window.addEventListener("scroll", updateProgress, { passive: true });
-    window.addEventListener("mousemove", updateCursor, { passive: true });
-    updateProgress();
-    return () => {
-      observer.disconnect();
-      window.removeEventListener("scroll", updateProgress);
-      window.removeEventListener("mousemove", updateCursor);
-    };
+    return () => observer.disconnect();
   }, []);
 
   const wilayas = useMemo(
@@ -311,12 +300,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-[#f4f0e8] text-[#193c38] selection:bg-[#e8a94c] selection:text-[#173b37]">
-      <div className="scroll-progress" style={{ transform: `scaleX(${scrollProgress})` }} />
-      <div
-        className="cursor-glow"
-        style={{ transform: `translate3d(${cursor.x * 28}px, ${cursor.y * 28}px, 0)` }}
-        aria-hidden="true"
-      />
+      <ScrollEffects />
 
       <header className="fixed inset-x-0 top-0 z-40 border-b border-white/10 bg-[#143934]/90 text-white backdrop-blur-xl">
         <div className="mx-auto flex h-[72px] max-w-[1440px] items-center justify-between px-5 lg:px-10">
@@ -332,6 +316,12 @@ export default function App() {
             </span>
           </a>
           <nav className="hidden items-center gap-8 text-xs uppercase tracking-[.16em] text-white/65 md:flex">
+            <a className="nav-link" href="#gallery">
+              Gallery
+            </a>
+            <a className="nav-link" href="#clothing">
+              Clothing
+            </a>
             <a className="nav-link" href="#explore">
               Explore
             </a>
@@ -388,134 +378,58 @@ export default function App() {
           dataReady={Boolean(data)}
           dataError={dataError}
         />
+        <HeritageGallery />
 
         <section
           id="home"
-          className="hero-grid relative flex min-h-[780px] items-end overflow-hidden bg-[#143934] pt-24 text-white"
+          className="food-hero relative flex min-h-[calc(100svh-72px)] items-center overflow-hidden bg-[#143934] pt-[72px] text-white"
+          style={{
+            backgroundImage:
+              "linear-gradient(90deg, rgba(10, 34, 30, .94) 0%, rgba(10, 34, 30, .78) 43%, rgba(10, 34, 30, .22) 100%), url('/gallery/food_pic/food_background.jpg')",
+            backgroundSize: "cover",
+            backgroundPosition: "center",
+          }}
         >
-          <div className="absolute inset-0 opacity-35">
-            <div className="hero-orbit hero-orbit--one" />
-            <div className="hero-orbit hero-orbit--two" />
-            <div className="hero-star star-1" />
-            <div className="hero-star star-2" />
-            <div className="hero-star star-3" />
-          </div>
-          <div className="mx-auto grid w-full max-w-[1440px] items-end gap-12 px-5 pb-16 lg:grid-cols-[1.08fr_.92fr] lg:px-10 lg:pb-20">
-            <div className="relative z-10 max-w-3xl">
+          <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0a221e]/35 via-transparent to-[#0a221e]/10" />
+          <div className="relative z-10 mx-auto grid w-full max-w-[1440px] gap-12 px-5 py-24 lg:grid-cols-[1.08fr_.92fr] lg:px-10 lg:py-28">
+            <div className="max-w-3xl">
               <div className="mb-7 flex items-center gap-3 text-[11px] uppercase tracking-[.32em] text-[#e7aa4d]">
-                <span className="h-px w-12 bg-[#e7aa4d]" /> Interactive data story · 2025
+                <span className="h-px w-12 bg-[#e7aa4d]" /> A taste of Algeria · Food &amp; tradition
               </div>
-              <h1 className="font-serif text-[clamp(4.1rem,9vw,8.8rem)] leading-[.78] tracking-[-.06em]">
+              <h1 className="font-serif text-[clamp(3.7rem,8vw,7.6rem)] leading-[.84] tracking-[-.06em]">
                 Algeria,
                 <br />
-                <em className="font-light text-[#e7aa4d]">layer by layer.</em>
+                <em className="font-light text-[#e7aa4d]">served with stories.</em>
               </h1>
-              <p className="mt-8 max-w-xl text-base leading-7 text-white/66 md:text-lg">
-                From Saharan rock art to Mediterranean citadels, explore the places where geography,
-                memory and culture meet.
+              <p className="mt-8 max-w-xl text-base leading-7 text-white/75 md:text-lg">
+                Gather around fragrant couscous, warming chorba, crisp bourek and honeyed sweets.
+                From the coast to the Sahara, discover the flavors and traditions that make an Algerian table feel like home.
               </p>
               <div className="mt-9 flex flex-wrap items-center gap-5">
                 <a
-                  href="#explore"
+                  href="#food-gallery"
                   className="group flex items-center gap-4 rounded-full bg-[#e7aa4d] px-6 py-3.5 text-sm font-semibold text-[#173b37] transition hover:bg-[#f2c176]"
                 >
-                  Begin the journey{" "}
+                  Explore food{" "}
                   <span className="transition group-hover:translate-x-1">
                     <Icon name="arrow" size={17} />
                   </span>
                 </a>
-                <span className="text-xs text-white/45">
-                  {format(total)} cultural records · 69 wilayas
-                </span>
+                <span className="text-xs text-white/60">Recipes, regions and stories to share</span>
               </div>
             </div>
-            <div className="relative hidden h-[590px] lg:block">
-              <div
-                className="algeria-hero"
-                aria-hidden="true"
-                style={{ transform: `translate3d(${cursor.x * -13}px, ${cursor.y * -11}px, 0)` }}
-              >
-                <svg viewBox="0 0 560 650" className="h-full w-full">
-                  <defs>
-                    <linearGradient id="land" x1="0" y1="0" x2="1" y2="1">
-                      <stop stopColor="#24544d" />
-                      <stop offset="1" stopColor="#0d2f2b" />
-                    </linearGradient>
-                    <filter id="glow">
-                      <feGaussianBlur stdDeviation="4" result="blur" />
-                      <feMerge>
-                        <feMergeNode in="blur" />
-                        <feMergeNode in="SourceGraphic" />
-                      </feMerge>
-                    </filter>
-                  </defs>
-                  <path
-                    d="M129.7 405.3 40 344.8 40.1 307.6 64.7 289.2 71 289.4 75.7 286 84.1 287.7 92.7 284.6 108 283.3 108.8 285.7 113.1 285.7 121.5 273.7 140.2 259.6 157.1 254.3 156.7 251 159.2 247.8 155.1 242 152.5 242.2 153.1 237.8 156.4 236.4 156.7 229.6 176.1 225.7 173.5 219 174.8 218.2 183.3 216.8 213.7 217.9 214 216.4 211.4 215.8 212.9 210.8 217.8 207.2 208.7 200.6 205.6 195.6 207 192.3 202.9 187.6 204.2 179.2 201.2 175.3 203 165.3 199.7 157.6 202.2 154.8 198.3 151.7 200.7 147.8 190.8 140.9 190.1 138.7 200.9 137.6 211.7 131.4 217.8 123 223.2 120.6 227.2 121.9 230.7 117.5 239.9 120 249.8 109.2 273.1 100.2 296.5 97.7 302.3 98.9 310 93.2 314.8 95 316.8 93.1 322.7 94.1 331.8 90.4 353.1 91 365.1 97.6 375.1 92.6 385.8 90.8 390.9 85.7 403.3 91.1 409.9 89.1 409.7 85.8 423.1 88.4 422.5 91.1 425.6 92.2 433.2 89.3 441.8 89.8 442.7 92.5 437.4 93.9 437.8 97.1 431.7 100.7 436.1 103.2 433.4 119.2 435.6 126.8 434.6 132.4 437.8 134.6 434.7 139.2 433.2 150.3 423.8 156.5 422.3 161 416.5 164.9 415.7 170.2 421.4 187.7 429.8 191.4 434.3 198.2 435.5 206.3 452 218.4 463.1 267 457.7 270 466.5 283.4 470.2 296.1 469.1 318.8 472.7 330.5 467.8 344.6 472.1 356.1 471.8 361.5 470.4 365.4 462.2 369.4 459.8 374.3 474.4 396.4 475 408.9 478.7 411.7 479.9 415.8 483.8 419.1 490.5 416.9 510.1 423.7 520 444.3 415.7 514.2 376.5 551.7 319.3 564.3 314 560 317.6 553.4 316.2 541.9 297.6 535.7 293 530 289.9 531.6 283.1 529.2 278.1 521.4 268.6 517.7 268.5 508.1Z"
-                    fill="url(#land)"
-                    stroke="#e7aa4d"
-                    strokeOpacity=".65"
-                    strokeWidth="1.5"
-                  />
-                  {[
-                    ["175", "94"],
-                    ["276", "101"],
-                    ["365", "110"],
-                    ["137", "146"],
-                    ["235", "162"],
-                    ["330", "155"],
-                    ["402", "179"],
-                    ["159", "226"],
-                    ["263", "244"],
-                    ["364", "231"],
-                    ["198", "323"],
-                    ["313", "316"],
-                    ["386", "354"],
-                    ["228", "420"],
-                    ["335", "453"],
-                    ["275", "535"],
-                  ].map(([x, y], i) => (
-                    <g key={i}>
-                      <circle
-                        cx={x}
-                        cy={y}
-                        r={i % 3 === 0 ? 5 : 3}
-                        fill="#e7aa4d"
-                        filter="url(#glow)"
-                      />
-                      <circle
-                        cx={x}
-                        cy={y}
-                        r="13"
-                        fill="none"
-                        stroke="#e7aa4d"
-                        opacity=".18"
-                        className="map-pulse"
-                        style={{ animationDelay: `${i * 0.17}s` }}
-                      />
-                    </g>
-                  ))}
-                  <path d="M102 82Q260 45 444 90" stroke="#fff" opacity=".12" fill="none" />
-                  <path
-                    d="M75 180Q280 130 447 208M75 300Q280 250 426 330M118 430Q270 390 397 456"
-                    stroke="#fff"
-                    opacity=".07"
-                    fill="none"
-                    strokeDasharray="4 8"
-                  />
-                </svg>
-              </div>
-              <div className="float-note float-note--one">
-                <small>COAST</small>
-                <strong>Mediterranean layers</strong>
-              </div>
-              <div className="float-note float-note--two">
-                <small>SAHARA</small>
-                <strong>Ancient traces</strong>
+            <div className="hidden items-end justify-end lg:flex">
+              <div className="rounded-2xl border border-white/20 bg-[#0a221e]/45 px-6 py-5 text-right shadow-xl backdrop-blur-sm">
+                <p className="text-[9px] uppercase tracking-[.28em] text-[#e7aa4d]">From place to plate</p>
+                <p className="mt-2 font-serif text-2xl text-white">A country of many tables</p>
               </div>
             </div>
           </div>
           <div className="absolute bottom-0 left-0 h-1 w-full bg-gradient-to-r from-[#e7aa4d] via-[#eb7459] to-[#4eb7a5]" />
         </section>
+
+        <FoodGallery />
+        <ClothingPage />
 
         <section className="border-b border-[#193c38]/10 bg-[#efe8da]">
           <div className="mx-auto grid max-w-[1440px] grid-cols-2 divide-x divide-[#193c38]/10 px-5 md:grid-cols-4 lg:px-10">
@@ -539,7 +453,7 @@ export default function App() {
           </div>
         </section>
 
-        <section id="explore" className="px-5 py-24 lg:px-10 lg:py-32">
+        <section id="explore" className="scroll-mt-[72px] px-5 py-24 lg:px-10 lg:py-32">
           <div className="mx-auto max-w-[1440px]">
             <div className="reveal reveal-up mb-12 flex flex-col justify-between gap-7 lg:flex-row lg:items-end">
               <div>
@@ -1217,3 +1131,6 @@ function HeritageTooltip({
     </div>
   );
 }
+
+
+

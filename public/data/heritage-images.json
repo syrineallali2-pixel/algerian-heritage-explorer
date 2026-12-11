@@ -1,0 +1,78 @@
+{
+  "source": "Wikidata P18 from public/data/raw/wikidata/wikidata_heritage.csv",
+  "licenseNote": "Images remain on Wikimedia Commons; each file keeps its original license.",
+  "slides": [
+    {
+      "id": "wikidata:Q500367",
+      "pic": "pic 1",
+      "title": "Qal'at Bani Hammad",
+      "description": "fortified palatine city in Algeria",
+      "image": "/gallery/photos/Q500367.webp",
+      "image_source": "https://commons.wikimedia.org/wiki/Special:FilePath/28-2%20Kal%C3%A2a%20de%20Beni%20Hammad%20%283%29.jpg?width=1000",
+      "source": "http://www.wikidata.org/entity/Q500367"
+    },
+    {
+      "id": "wikidata:Q459629",
+      "pic": "pic 2",
+      "title": "Timgad",
+      "description": "Roman ruins in Algeria",
+      "image": "/gallery/photos/Q459629.webp",
+      "image_source": "https://commons.wikimedia.org/wiki/Special:FilePath/Timgad%2C%20Algeria%20-%20panoramio%20%2830%29.jpg?width=1000",
+      "source": "http://www.wikidata.org/entity/Q459629"
+    },
+    {
+      "id": "wikidata:Q3324913",
+      "pic": "pic 3",
+      "title": "Sidi Bel Hasan Mosque",
+      "description": "building in Algeria",
+      "image": "/gallery/photos/Q3324913.webp",
+      "image_source": "https://commons.wikimedia.org/wiki/Special:FilePath/Mosquee%20Abi%20El%20Hassen%20Tlemcen.jpg?width=1000",
+      "source": "http://www.wikidata.org/entity/Q3324913"
+    },
+    {
+      "id": "wikidata:Q457362",
+      "pic": "pic 4",
+      "title": "Djemila",
+      "description": "archaeological site of ancient Cuicul in Algeria",
+      "image": "/gallery/photos/Q457362.webp",
+      "image_source": "https://commons.wikimedia.org/wiki/Special:FilePath/Roman%20Ruins%20of%20Djemila%20in%20S%C3%A9tif%2C%20Algeria.jpg?width=1000",
+      "source": "http://www.wikidata.org/entity/Q457362"
+    },
+    {
+      "id": "wikidata:Q3330723",
+      "pic": "pic 5",
+      "title": "Museum of Antiquities",
+      "description": "museum of Archaeology and Art, Algiers, Algeria",
+      "image": "/gallery/photos/Q3330723.webp",
+      "image_source": "https://commons.wikimedia.org/wiki/Special:FilePath/Mus%C3%A9e%20national%20des%20antiquit%C3%A9s%20et%20des%20arts%20islamiques%2C%20Alger.jpg?width=1000",
+      "source": "http://www.wikidata.org/entity/Q3330723"
+    },
+    {
+      "id": "wikidata:Q190048",
+      "pic": "pic 6",
+      "title": "Tassili n'Ajjer",
+      "description": "Sandstone massif in Algeria’s central Sahara Desert",
+      "image": "/gallery/photos/Q190048.webp",
+      "image_source": "https://commons.wikimedia.org/wiki/Special:FilePath/Tassili%20Desert%20Algeria.jpg?width=1000",
+      "source": "http://www.wikidata.org/entity/Q190048"
+    },
+    {
+      "id": "wikidata:Q3529269",
+      "pic": "pic 7",
+      "title": "Tipasa",
+      "description": "World Heritage Site",
+      "image": "/gallery/photos/Q3529269.webp",
+      "image_source": "https://commons.wikimedia.org/wiki/Special:FilePath/View%20of%20Tipasa%2001.jpg?width=1000",
+      "source": "http://www.wikidata.org/entity/Q3529269"
+    },
+    {
+      "id": "wikidata:Q663776",
+      "pic": "pic 8",
+      "title": "Museum of Modern Art of Algiers",
+      "description": "museum",
+      "image": "/gallery/photos/Q663776.webp",
+      "image_source": "https://commons.wikimedia.org/wiki/Special:FilePath/Mus%C3%A9e%20d%27art%20moderne%20d%27Alger.jpg?width=1000",
+      "source": "http://www.wikidata.org/entity/Q663776"
+    }
+  ]
+}
