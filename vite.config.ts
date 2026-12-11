@@ -5,6 +5,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 
 import siteConfiguration from './.figma/make/site.json'
+import atharChatApi from './server/vite-plugin'
 
 
 // Vite config — https://vitejs.dev/config/
@@ -20,6 +21,7 @@ export default defineConfig(({ mode }) => {
     },
     plugins: [
 react(),
+      atharChatApi(mode),
       tailwindcss(),
       figmaSiteConfiguration(siteConfiguration),
       figmaPublicDirSync(),

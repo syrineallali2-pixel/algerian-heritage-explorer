@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import {
   Area,
   AreaChart,
@@ -24,6 +24,7 @@ import HeritageGallery from "./HeritageGallery";
 import ScrollEffects from "./ScrollEffects";
 import FoodGallery from "./FoodGallery";
 import ClothingPage from "./ClothingPage";
+import AlgeriaChatbot from "./AlgeriaChatbot";
 
 type Site = {
   id: string;
@@ -292,6 +293,28 @@ export default function App() {
   const maxWilaya = Math.max(1, ...wilayaCounts.map((item) => item[1]));
   const total = data?.summary.records ?? 2456;
 
+  const selectChatHeritage = useCallback((id: string) => {
+    const site = data?.sites.find((item) => item.id === id);
+    if (!site) return;
+    setCategory("all");
+    setPeriod("all");
+    setWilaya(site.wilaya === "Unassigned" ? "all" : site.wilaya);
+    setSelected(site);
+    document.getElementById("explore")?.scrollIntoView({
+      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+      block: "start",
+    });
+  }, [data]);
+
+  const selectChatWilaya = useCallback((name: string) => {
+    setWilaya(name);
+    setCategory("all");
+    setPeriod("all");
+    document.getElementById("explore")?.scrollIntoView({
+      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+      block: "start",
+    });
+  }, []);
   const resetFilters = () => {
     setCategory("all");
     setWilaya("all");
@@ -946,6 +969,11 @@ export default function App() {
         </div>
       </footer>
 
+      <AlgeriaChatbot
+        wilayas={wilayas}
+        onSelectHeritage={selectChatHeritage}
+        onSelectWilaya={selectChatWilaya}
+      />
       {selected && (
         <div
           className="fixed inset-0 z-50 flex items-end justify-end bg-[#08201d]/50 p-4 backdrop-blur-sm md:p-8"

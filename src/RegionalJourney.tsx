@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
 type Site = {
   id: string;
@@ -400,14 +400,25 @@ export default function RegionalJourney({
     return `matrix(${zoom}, 0, 0, ${zoom}, ${translateX}, ${translateY})`;
   }, [mapData, activeRegion, frameSize]);
 
-  const selectRegion = (region: RegionId) => {
+  const selectRegion = useCallback((region: RegionId) => {
     setActiveRegion(region);
     const step = stepRefs.current.find((item) => item?.getAttribute("data-region") === region);
     step?.scrollIntoView({
       behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
       block: "center",
     });
-  };
+  }, []);
+
+  useEffect(() => {
+    const handleRegionSelection = (event: Event) => {
+      const regionId = (event as CustomEvent<{ regionId?: string }>).detail?.regionId;
+      if (["north-coast", "highlands", "east", "west", "sahara"].includes(regionId || "")) {
+        selectRegion(regionId as RegionId);
+      }
+    };
+    window.addEventListener("athar:select-region", handleRegionSelection);
+    return () => window.removeEventListener("athar:select-region", handleRegionSelection);
+  }, [selectRegion]);
 
   return (
     <section

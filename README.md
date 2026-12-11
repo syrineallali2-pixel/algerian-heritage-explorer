@@ -137,3 +137,9 @@ Keep the slides visual: use screenshots from the live project, short labels, and
 - Repeat the key limitation: catalogue coverage, coordinates, and historical dates are incomplete; no visitor or population measures are included.
 - Suggest next steps: improve coordinate and date coverage, review name/code matches, and add verified visitor data if a reliable source becomes available.
 - End with the live project URL and GitHub repository link.
+
+## Ask Algeria chatbot
+
+The floating Ask Algeria assistant tries Gemini 3.8 Flash first, then Gemini 3.6 Flash and Gemini 3.5 Flash-Lite if a model is unavailable. It uses Google Search grounding when enabled for the API project; if grounding is unavailable, the assistant explains that it could not check live sources. The API key stays on the Node server and is never included in the browser bundle. Conversation history stays in the current browser tab and is sent as context for follow-up questions. Local heritage records connect answers to site photos, wilaya map filters, and the atlas's five project-defined story regions.
+
+Run locally by setting GEMINI_API_KEY in the root .env file and starting Vite with pnpm dev (or npm run dev). For production, run npm run build followed by npm start. Deploy with Node 22, use npm run build as the build command and npm start as the start command, and set GEMINI_API_KEY in the hosting provider's secret environment variables. Gemini usage and Google Search grounding follow the Google AI Studio project's quota and billing settings.
