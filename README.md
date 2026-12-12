@@ -140,6 +140,13 @@ Keep the slides visual: use screenshots from the live project, short labels, and
 
 ## Ask Algeria chatbot
 
-The floating Ask Algeria assistant tries Gemini 3.8 Flash first, then Gemini 3.6 Flash and Gemini 3.5 Flash-Lite if a model is unavailable. It uses Google Search grounding when enabled for the API project; if grounding is unavailable, the assistant explains that it could not check live sources. The API key stays on the Node server and is never included in the browser bundle. Conversation history stays in the current browser tab and is sent as context for follow-up questions. Local heritage records connect answers to site photos, wilaya map filters, and the atlas's five project-defined story regions.
+The floating Ask Algeria assistant uses Gemini 3.6 Flash with minimal thinking by default, then tries one configurable fallback only when the primary model is unavailable. Ordinary heritage questions do not start Google Search; live grounding is reserved for current or changing facts. Quota errors are returned without cycling through more models. The API key stays on the Node server. Conversation history remains in the current browser tab and a limited recent excerpt is sent for follow-ups. Local heritage records connect answers to site photos, wilaya filters, and the atlas's five project-defined story regions. Image searches run separately from text generation.
 
-Run locally by setting GEMINI_API_KEY in the root .env file and starting Vite with pnpm dev (or npm run dev). For production, run npm run build followed by npm start. Deploy with Node 22, use npm run build as the build command and npm start as the start command, and set GEMINI_API_KEY in the hosting provider's secret environment variables. Gemini usage and Google Search grounding follow the Google AI Studio project's quota and billing settings.
+Run locally by setting `GEMINI_API_KEY` in the root `.env` file and starting Vite with `pnpm dev` (or `npm run dev`). The primary model can be changed with `GEMINI_MODEL`; `GEMINI_FALLBACK_MODEL` sets the single fallback. Defaults are:
+
+```dotenv
+GEMINI_MODEL=gemini-3.6-flash
+GEMINI_FALLBACK_MODEL=gemini-3.8-flash
+```
+
+For production, run `npm run build` followed by `npm start`. Deploy with Node 22, use `npm run build` as the build command and `npm start` as the start command, and set the API key and optional model variables in the hosting provider's secret environment variables. Server logs include request timings and selected model without prompts or private conversation data. In development, the browser console reports displayed-token and image-search timings. Gemini usage and Google Search grounding follow the Google AI Studio project's quota and billing settings.

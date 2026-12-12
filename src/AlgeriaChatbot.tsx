@@ -4,7 +4,7 @@ type Source = { url: string; title: string; institution: string; consultedDate: 
 type ChatImage = { imageUrl: string; sourceUrl: string; title: string; creator: string; license: string; sourceName: string; topic: string };
 type Heritage = { id: string; name: string; category: string; wilaya: string; period: string; image: string; imageAlt: string; regionId: string | null; regionName: string | null; unescoName: string | null; unescoYearInscribed: number | null };
 type Region = { id: string; name: string };
-type Message = { id: string; role: "user" | "assistant"; text: string; sources?: Source[]; images?: ChatImage[]; imageSearchRequested?: boolean; imageSearchQuery?: string; imageLoading?: boolean; heritageResults?: Heritage[]; wilayaLinks?: Array<{ name: string }>; regionLinks?: Region[]; searchUnavailable?: boolean; modelUsed?: string; fallbackUsed?: boolean };
+type Message = { id: string; role: "user" | "assistant"; text: string; sources?: Source[]; images?: ChatImage[]; imageSearchRequested?: boolean; imageSearchQuery?: string; imageLoading?: boolean; heritageResults?: Heritage[]; wilayaLinks?: Array<{ name: string }>; regionLinks?: Region[]; searchUnavailable?: boolean; modelUsed?: string; fallbackUsed?: boolean; fallbackAttempts?: number; searchUsed?: boolean; performance?: Record<string, unknown> };
 
 const STORAGE_KEY = "athar-algeria-chat-session-v1";
 const imageCache = new Map<string, { images: ChatImage[]; expiresAt: number }>();
@@ -41,14 +41,17 @@ function inline(text: string) {
 function normalizeTopic(value: string) {
   return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[*_`#]/g, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim().toLowerCase();
 }
+function imageTopicKey(value: string) {
+  return normalizeTopic(cleanTopic(value)).replace(/^(?:the|a|an|algerian|traditional)\s+/, "");
+}
 function cleanTopic(value: string) {
   return value.replace(/^\s*\d+\\?[.)]\s*/, "").replace(/\([^)]*\)/g, "").replace(/[*_`]/g, "").replace(/\s+/g, " ").trim();
 }
 function imagesForTopic(images: ChatImage[], topic: string) {
-  const key = normalizeTopic(cleanTopic(topic));
+  const key = imageTopicKey(topic);
   if (!key) return [];
   return images.filter((image) => {
-    const imageKey = normalizeTopic(image.topic || "");
+    const imageKey = imageTopicKey(image.topic || "");
     return imageKey && (imageKey === key || imageKey.includes(key) || key.includes(imageKey));
   });
 }
@@ -192,7 +195,7 @@ function plainMarkdown(text: string, imageSearchRequested = false) {
   }).join("\n").replace(/\n{3,}/g, "\n\n").trim();
 }
 function extractImageTopics(text: string) {
-  const ignored = new Set(["women s traditional attire", "men s traditional clothing", "historical street attire", "traditional clothing", "algerian traditional clothing", "traditional algerian clothing", "women s clothing", "men s clothing", "women s traditional outfits", "men s traditional outfits", "traditional algerian food", "algerian traditional food", "algerian food", "algerian cuisine", "les tenues traditionnelles kabyles", "tenues traditionnelles kabyles", "vetements traditionnels kabyles", "les vetements traditionnels kabyles"]);
+  const ignored = new Set(["women s traditional attire", "men s traditional clothing", "historical street attire", "traditional clothing", "clothing", "attire", "food", "cuisine", "traditional food", "traditional cuisine", "women s clothing", "men s clothing", "women s traditional outfits", "men s traditional outfits", "les tenues traditionnelles kabyles", "tenues traditionnelles kabyles", "vetements traditionnels kabyles", "les vetements traditionnels kabyles"]);
   const ignoredLabels = new Set(["region", "style", "significance", "description", "location", "materials"]);
   const topics: string[] = [];
   for (const line of text.replace(/\r/g, "").split("\n")) {
@@ -201,10 +204,10 @@ function extractImageTopics(text: string) {
     const raw = heading?.[1] || (list ? parseListEntry(list[1], "•", []).topic : "");
     if (!raw) continue;
     const topic = cleanTopic(raw.replace(/^\*\*(.+?)\*\*.*$/, "$1"));
-    const key = normalizeTopic(topic);
-    if (topic.length < 4 || ignored.has(key) || ignoredLabels.has(key.replace(/\s+$/, "")) || topics.some((value) => normalizeTopic(value) === key)) continue;
+    const key = imageTopicKey(topic);
+    if (topic.length < 4 || ignored.has(key) || ignoredLabels.has(key) || topics.some((value) => imageTopicKey(value) === key)) continue;
     topics.push(topic);
-    if (topics.length >= 10) break;
+    if (topics.length >= 6) break;
   }
   return topics;
 }
@@ -294,7 +297,7 @@ async function searchOpenverseImages(query: string, topic: string): Promise<Chat
   return images;
 }
 function imageSearchVariants(topic: string) {
-  const key = normalizeTopic(topic);
+  const key = imageTopicKey(topic);
   if (/burnous|bernous/.test(key)) return { queries: ["Burnous kabyle Algeria", "Algerian burnous"], terms: ["burnous", "bernous", "kabyle"] };
   if (/fouta|lfuta/.test(key)) return { queries: ["Fouta kabyle Algerie", "Kabyle fouta Algeria"], terms: ["fouta", "lfuta", "kabyle", "kabylie"] };
   if (/amendil/.test(key)) return { queries: ["Femme kabyle costume", "Kabyle woman traditional dress Algeria"], terms: ["amendil", "kabyle", "kabylie", "headscarf", "foulard"] };
@@ -305,24 +308,36 @@ function imageSearchVariants(topic: string) {
 async function searchExternalImages(answer: string, baseQuery: string): Promise<ChatImage[]> {
   const topics = extractImageTopics(answer);
   const generic = new Set(["algeria", "algerian", "traditional", "clothing", "costume", "attire", "garment", "garments", "dress", "robe", "food", "dish", "dishes", "cuisine", "image", "images", "picture", "pictures", "women", "woman", "men", "street", "historical", "style", "tenue", "tenues", "vetement", "vetements"]);
-  const searches = (topics.length ? topics : [baseQuery]).slice(0, 8).map(async (topic) => {
-    const { queries, terms: aliases } = topics.length ? imageSearchVariants(topic) : { queries: [baseQuery], terms: [] as string[] };
-    const topicTerms = [...new Set([...normalizeTopic(topic).split(" "), ...aliases])].filter((term) => term.length >= 4 && !generic.has(term));
-    const relevant = (images: ChatImage[]) => images.filter((image) => {
-      const searchable = normalizeTopic(`${image.title} ${image.creator}`);
-      return topicTerms.length === 0 || topicTerms.some((term) => searchable.includes(term));
-    });
-    for (const query of queries) {
-      const commons = await searchCommonsImages(query, topic).then(relevant).catch(() => []);
-      if (commons.length) return commons.slice(0, 1);
+  const searches = (topics.length ? topics : [baseQuery]).slice(0, 6);
+  const results: ChatImage[][] = Array.from({ length: searches.length }, () => []);
+  let nextIndex = 0;
+  const worker = async () => {
+    while (nextIndex < searches.length) {
+      const index = nextIndex++;
+      const topic = searches[index];
+      const { queries, terms: aliases } = topics.length ? imageSearchVariants(topic) : { queries: [baseQuery], terms: [] as string[] };
+      const topicTerms = [...new Set([...normalizeTopic(topic).split(" "), ...aliases])].filter((term) => term.length >= 4 && !generic.has(term));
+      const relevant = (images: ChatImage[]) => images.filter((image) => {
+        const searchable = normalizeTopic(`${image.title} ${image.creator}`);
+        return topicTerms.length === 0 || topicTerms.some((term) => searchable.includes(term));
+      });
+      for (const query of [...new Set(queries)]) {
+        const commons = await searchCommonsImages(query, topic).then(relevant).catch(() => []);
+        if (commons.length) { results[index] = commons.slice(0, 1); break; }
+      }
+      if (!results[index].length) for (const query of queries) {
+        const openverse = await searchOpenverseImages(query, topic).then(relevant).catch(() => []);
+        if (openverse.length) { results[index] = openverse.slice(0, 1); break; }
+      }
     }
-    for (const query of queries) {
-      const openverse = await searchOpenverseImages(query, topic).then(relevant).catch(() => []);
-      if (openverse.length) return openverse.slice(0, 1);
-    }
-    return [];
-  });
-  return (await Promise.all(searches)).flat().slice(0, 8);
+  };
+  await Promise.all(Array.from({ length: Math.min(3, searches.length) }, () => worker()));
+  const unique = new Set<string>();
+  return results.flat().filter((image) => {
+    if (unique.has(image.imageUrl)) return false;
+    unique.add(image.imageUrl);
+    return true;
+  }).slice(0, 8);
 }
 
 function ChatMessage({ item, last, busy, copied, onCopy, onRetry, onHeritage, onWilaya }: {
@@ -333,7 +348,7 @@ function ChatMessage({ item, last, busy, copied, onCopy, onRetry, onHeritage, on
   return <article className="flex items-start gap-2.5">
     <span className="mt-1 grid h-7 w-7 shrink-0 place-items-center rounded-full bg-[#173b37] text-[#efb454]">{icon("spark", 14)}</span>
     <div className="min-w-0 max-w-[88%] flex-1 pt-0.5">
-      {item.text ? <div className="text-[13px] text-[#23423d]/90">{markdown(item.text, item.images || [], Boolean(item.imageSearchRequested))}</div> : busy && <p className="animate-pulse py-2 text-xs text-[#193c38]/45">Thinking and checking sources…</p>}
+      {item.text ? <div className="text-[13px] text-[#23423d]/90">{markdown(item.text, item.images || [], Boolean(item.imageSearchRequested))}</div> : busy && <p className="animate-pulse py-2 text-xs text-[#193c38]/45">Generating your answer…</p>}
       {item.imageSearchRequested && !item.images?.length && (busy || item.imageLoading) && <p className="mt-3 animate-pulse rounded-lg bg-[#193c38]/5 px-3 py-2 text-[10px] leading-4 text-[#193c38]/55">Searching external images…</p>}
       {item.imageSearchRequested && !item.images?.length && !busy && !item.imageLoading && <p className="mt-3 rounded-lg bg-[#193c38]/5 px-3 py-2 text-[10px] leading-4 text-[#193c38]/55">No external images were available for this reply.</p>}
       {!!item.heritageResults?.length && <div className="mt-4 space-y-2.5">
@@ -352,7 +367,7 @@ function ChatMessage({ item, last, busy, copied, onCopy, onRetry, onHeritage, on
       </div>}
       {!!item.wilayaLinks?.length && <div className="mt-3 flex flex-wrap gap-1.5" aria-label="Wilayas mentioned in this answer">{item.wilayaLinks.map((x) => <button key={x.name} type="button" onClick={() => onWilaya(x.name)} className="rounded-full border border-[#193c38]/15 px-2.5 py-1 text-[10px] text-[#193c38]/75 hover:bg-white">{x.name} · open map</button>)}</div>}
       {!!item.regionLinks?.length && <div className="mt-2 flex flex-wrap gap-1.5" aria-label="Regions mentioned in this answer">{item.regionLinks.map((x) => <button key={x.id} type="button" onClick={() => window.dispatchEvent(new CustomEvent("athar:select-region", { detail: { regionId: x.id } }))} className="rounded-full border border-[#b86248]/20 bg-[#b86248]/5 px-2.5 py-1 text-[10px] text-[#8f503c] hover:bg-[#b86248]/10">Open {x.name} story</button>)}</div>}
-      {item.fallbackUsed && <p className="mt-3 rounded-lg bg-[#193c38]/5 px-3 py-2 text-[10px] leading-4 text-[#193c38]/65">The primary model was unavailable; this reply used {item.modelUsed === "gemini-3.6-flash" ? "Gemini 3.6 Flash" : "Gemini 3.5 Flash-Lite"}.</p>}{item.searchUnavailable && <p className="mt-3 rounded-lg bg-[#e7aa4d]/15 px-3 py-2 text-[10px] leading-4 text-[#76511e]">Live web search was unavailable for this reply. Please verify recent details with an official source.</p>}{!!item.sources?.length && <div className="mt-4"><p className="mb-2 text-[9px] font-semibold uppercase tracking-[.18em] text-[#193c38]/45">Sources consulted</p><div className="grid gap-2">{item.sources.map((s) => <a key={s.url} href={s.url} target="_blank" rel="noreferrer" className="block rounded-xl border border-[#193c38]/10 bg-white/75 px-3 py-2.5 hover:border-[#b86248]/35 hover:bg-white"><span className="block text-[9px] font-semibold uppercase tracking-[.12em] text-[#a7553e]">{s.institution}</span><span className="mt-0.5 block line-clamp-2 text-[11px] font-medium leading-4 text-[#193c38]">{s.title}</span><span className="mt-1 block text-[9px] text-[#193c38]/45">Consulted {formatDate(s.consultedDate)}</span></a>)}</div></div>}
+      {item.fallbackUsed && <p className="mt-3 rounded-lg bg-[#193c38]/5 px-3 py-2 text-[10px] leading-4 text-[#193c38]/65">The primary model was unavailable; this reply used {item.modelUsed === "gemini-3.8-flash" ? "Gemini 3.8 Flash" : item.modelUsed === "gemini-3.6-flash" ? "Gemini 3.6 Flash" : item.modelUsed === "gemini-3.5-flash-lite" ? "Gemini 3.5 Flash-Lite" : item.modelUsed || "the configured fallback model"}.</p>}{item.searchUnavailable && <p className="mt-3 rounded-lg bg-[#e7aa4d]/15 px-3 py-2 text-[10px] leading-4 text-[#76511e]">Live web search was unavailable for this reply. Please verify recent details with an official source.</p>}{!!item.sources?.length && <div className="mt-4"><p className="mb-2 text-[9px] font-semibold uppercase tracking-[.18em] text-[#193c38]/45">Sources consulted</p><div className="grid gap-2">{item.sources.map((s) => <a key={s.url} href={s.url} target="_blank" rel="noreferrer" className="block rounded-xl border border-[#193c38]/10 bg-white/75 px-3 py-2.5 hover:border-[#b86248]/35 hover:bg-white"><span className="block text-[9px] font-semibold uppercase tracking-[.12em] text-[#a7553e]">{s.institution}</span><span className="mt-0.5 block line-clamp-2 text-[11px] font-medium leading-4 text-[#193c38]">{s.title}</span><span className="mt-1 block text-[9px] text-[#193c38]/45">Consulted {formatDate(s.consultedDate)}</span></a>)}</div></div>}
       {item.text && !busy && <div className="mt-2 flex items-center gap-2 text-[#193c38]/45"><button type="button" onClick={onCopy} className="inline-flex items-center gap-1 rounded-md px-1.5 py-1 text-[10px] hover:bg-white" aria-label="Copy answer">{icon("copy", 12)} {copied ? "Copied" : "Copy"}</button>{last && <button type="button" onClick={onRetry} className="inline-flex items-center gap-1 rounded-md px-1.5 py-1 text-[10px] hover:bg-white" aria-label="Regenerate answer">{icon("repeat", 12)} Regenerate</button>}</div>}
     </div>
   </article>;
@@ -382,7 +397,7 @@ function AlgeriaChatbot({ wilayas, onSelectHeritage, onSelectWilaya }: { wilayas
   }, [open, messages]);
   useEffect(() => () => aborter.current?.abort(), []);
   useEffect(() => {
-    if (!open) return;
+    if (!open || busy) return;
     for (let index = 0; index < messages.length; index += 1) {
       const item = messages[index];
       const previousQuestion = messages.slice(0, index).reverse().find((message) => message.role === "user")?.text || "";
@@ -390,40 +405,55 @@ function AlgeriaChatbot({ wilayas, onSelectHeritage, onSelectWilaya }: { wilayas
       if (item.role !== "assistant" || !query || item.images?.length || imageSearches.current.has(item.id)) continue;
       imageSearches.current.add(item.id);
       setMessages((all) => all.map((message) => message.id === item.id ? { ...message, imageLoading: true, imageSearchRequested: true, imageSearchQuery: query } : message));
+      const imageSearchStartedAt = performance.now();
       void searchExternalImages(item.text, query).then((images) => {
+        if (import.meta.env.DEV) console.info("[athar-chat-images] " + JSON.stringify({ durationMs: Math.round((performance.now() - imageSearchStartedAt) * 10) / 10, resultCount: images.length }));
         setMessages((all) => all.map((message) => message.id === item.id ? { ...message, imageLoading: false, images } : message));
-      }).catch(() => { setMessages((all) => all.map((message) => message.id === item.id ? { ...message, imageLoading: false } : message)); });
+      }).catch(() => {
+        if (import.meta.env.DEV) console.info("[athar-chat-images] " + JSON.stringify({ durationMs: Math.round((performance.now() - imageSearchStartedAt) * 10) / 10, resultCount: 0, failed: true }));
+        setMessages((all) => all.map((message) => message.id === item.id ? { ...message, imageLoading: false } : message));
+      });
     }
-  }, [open, messages]);
+  }, [open, messages, busy]);
 
   const ask = useCallback(async (question: string, history: Message[], kept: Message[]) => {
     if (!question.trim() || busy) return;
     const requestAborter = new AbortController();
     aborter.current = requestAborter;
     const answerId = id();
+    const requestId = answerId.slice(0, 24);
+    const requestStartedAt = performance.now();
     setBusy(true); setError(null); setInput("");
     setMessages([...kept, { id: answerId, role: "assistant", text: "" }]);
     let answer = "";
+    let firstTokenReceivedAt: number | null = null;
+    let firstTokenDisplayedAt: number | null = null;
+    let completedAt: number | null = null;
     let metadata: Partial<Message> = {};
     let answerFrame: number | null = null;
+    let streamReader: ReadableStreamDefaultReader<Uint8Array> | null = null;
     const queueAnswerRender = () => {
       if (answerFrame !== null) return;
       answerFrame = requestAnimationFrame(() => {
         answerFrame = null;
         setMessages((all) => all.map((m) => m.id === answerId ? { ...m, text: answer } : m));
+        if (firstTokenDisplayedAt === null && firstTokenReceivedAt !== null) {
+          requestAnimationFrame(() => { firstTokenDisplayedAt ??= performance.now(); });
+        }
       });
     };
     try {
-      const response = await fetch("/api/chat", { method: "POST", headers: { "Content-Type": "application/json", Accept: "text/event-stream" }, body: JSON.stringify({ message: question.trim(), history: history.slice(-8).map(({ role, text }) => ({ role, text })) }), signal: requestAborter.signal });
+      const response = await fetch("/api/chat", { method: "POST", headers: { "Content-Type": "application/json", Accept: "text/event-stream" }, body: JSON.stringify({ clientRequestId: requestId, message: question.trim(), history: history.slice(-8).map(({ role, text }) => ({ role, text })) }), signal: requestAborter.signal });
       if (!response.ok) { const value = await response.json().catch(() => ({})); throw new Error(value.error || "The chat service could not answer this message."); }
       if (!response.body) throw new Error("This browser could not open the answer stream.");
-      const reader = response.body.getReader(); const decoder = new TextDecoder();
+      streamReader = response.body.getReader(); const decoder = new TextDecoder();
       let buffer = ""; let eventName = ""; let data: string[] = [];
       const block = () => {
         if (!data.length) { eventName = ""; return; }
         const raw = data.join("\n"); data = [];
         const value = JSON.parse(raw);
         if (eventName === "token" && typeof value.text === "string") {
+          if (firstTokenReceivedAt === null) firstTokenReceivedAt = performance.now();
           answer += value.text;
           queueAnswerRender();
         } else if (eventName === "done") {
@@ -440,7 +470,7 @@ function AlgeriaChatbot({ wilayas, onSelectHeritage, onSelectWilaya }: { wilayas
         else if (value.startsWith("data:")) data.push(value.slice(5).trimStart());
       };
       while (true) {
-        const { value, done } = await reader.read();
+        const { value, done } = await streamReader.read();
         buffer += decoder.decode(value || new Uint8Array(), { stream: !done });
         let i = buffer.indexOf("\n");
         while (i >= 0) { line(buffer.slice(0, i).replace(/\r$/, "")); buffer = buffer.slice(i + 1); i = buffer.indexOf("\n"); }
@@ -448,27 +478,50 @@ function AlgeriaChatbot({ wilayas, onSelectHeritage, onSelectWilaya }: { wilayas
       }
       if (buffer) line(buffer.replace(/\r$/, ""));
       line("");
+      completedAt = performance.now();
       if (answerFrame !== null) { cancelAnimationFrame(answerFrame); answerFrame = null; }
       const imageQuery = (metadata.imageSearchRequested && metadata.imageSearchQuery ? metadata.imageSearchQuery : inferImageQuery(question)) || "";
       const wantsImages = Boolean(imageQuery);
       const finalMetadata = wantsImages ? { ...metadata, imageSearchRequested: true, imageSearchQuery: imageQuery, images: [], imageLoading: true } : metadata;
       setMessages((all) => all.map((m) => m.id === answerId ? { ...m, text: answer, ...finalMetadata } : m));
+      requestAnimationFrame(() => requestAnimationFrame(() => {
+        firstTokenDisplayedAt ??= firstTokenReceivedAt;
+        if (import.meta.env.DEV) console.info("[athar-chat-performance] " + JSON.stringify({
+          requestId,
+          totalResponseDurationMs: Math.round(((completedAt ?? performance.now()) - requestStartedAt) * 10) / 10,
+          timeToFirstReceivedTokenMs: firstTokenReceivedAt == null ? null : Math.round((firstTokenReceivedAt - requestStartedAt) * 10) / 10,
+          timeToFirstDisplayedTokenMs: firstTokenDisplayedAt == null ? null : Math.round((firstTokenDisplayedAt - requestStartedAt) * 10) / 10,
+          selectedGeminiModel: metadata.modelUsed || null,
+          googleSearchGroundingUsed: Boolean(metadata.searchUsed),
+          fallbackAttempts: metadata.fallbackAttempts ?? (metadata.fallbackUsed ? 1 : 0),
+          serverTimeToFirstGeminiByteMs: metadata.performance?.timeToFirstGeminiResponseByteMs ?? null,
+          serverTimeToFirstTokenMs: metadata.performance?.timeToFirstServerTokenMs ?? null,
+          serverTotalRequestDurationMs: metadata.performance?.totalRequestDurationMs ?? null,
+          serverGenerationDurationMs: metadata.performance?.generationDurationMs ?? null,
+          localDataLoadMs: metadata.performance?.localDataLoadMs ?? null,
+          localRetrievalMs: metadata.performance?.localRetrievalMs ?? null,
+        }));
+      }));
       if (wantsImages) {
         imageSearches.current.add(answerId);
+        const imageSearchStartedAt = performance.now();
         void searchExternalImages(answer, imageQuery).then((images) => {
+          if (import.meta.env.DEV) console.info("[athar-chat-images] " + JSON.stringify({ durationMs: Math.round((performance.now() - imageSearchStartedAt) * 10) / 10, resultCount: images.length }));
           setMessages((all) => all.map((m) => m.id === answerId ? { ...m, imageLoading: false, images } : m));
         }).catch(() => {
+          if (import.meta.env.DEV) console.info("[athar-chat-images] " + JSON.stringify({ durationMs: Math.round((performance.now() - imageSearchStartedAt) * 10) / 10, resultCount: 0, failed: true }));
           setMessages((all) => all.map((m) => m.id === answerId ? { ...m, imageLoading: false, images: [] } : m));
         });
       }
     } catch (e) {
       if (answerFrame !== null) { cancelAnimationFrame(answerFrame); answerFrame = null; }
-      if (e instanceof DOMException && e.name === "AbortError") return;
+      if (e instanceof DOMException && e.name === "AbortError") { void streamReader?.cancel().catch(() => {}); return; }
       const message = e instanceof Error ? e.message : "The chat service could not answer this message.";
       setError(message);
       setMessages((all) => all.map((m) => m.id === answerId ? { ...m, text: answer || "I couldn't complete that answer. " + message } : m));
     } finally {
       if (answerFrame !== null) cancelAnimationFrame(answerFrame);
+      if (requestAborter.signal.aborted) void streamReader?.cancel().catch(() => {});
       aborter.current = null; setBusy(false);
     }
   }, [busy]);

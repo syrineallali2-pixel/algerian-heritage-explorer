@@ -4,5 +4,5 @@ export function handleChatRequest(
   request: IncomingMessage,
   response: ServerResponse,
   apiKey?: string,
-  model?: string,
+  modelSettings?: { primaryModel?: string; fallbackModel?: string },
 ): Promise<void>;
