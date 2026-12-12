@@ -1,6 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { handleChatClientMetrics, handleChatRequest } from "../server/chat-api.mjs";
+import chatRoute from "../api/chat.mjs";
+import metricsRoute from "../api/chat/metrics.mjs";
 
 function request(body) {
   return {
@@ -137,4 +139,60 @@ test("client timing endpoint logs only allow-listed timing fields", async (t) =>
   assert.equal(res.statusCode, 204);
   assert.doesNotMatch(log.join(" "), /private prompt|secret/);
   assert.match(log.join(" "), /timeToFirstDisplayedTokenMs/);
+});
+
+test("Vercel metrics route accepts valid reports and rejects invalid payloads and methods", async () => {
+  const valid = response();
+  await metricsRoute({ method: "POST", body: { event: "chat_render", requestId: "vercel-test", outcome: "success" } }, valid);
+  assert.equal(valid.statusCode, 204);
+  const invalid = response();
+  await metricsRoute({ method: "POST", body: { event: "unknown", requestId: "vercel-test" } }, invalid);
+  assert.equal(invalid.statusCode, 400);
+  const method = response();
+  await metricsRoute({ method: "GET" }, method);
+  assert.equal(method.statusCode, 405);
+});
+
+test("Vercel chat route accepts parsed JSON and streams status, token, and done", async (t) => {
+  const originalFetch = globalThis.fetch;
+  const originalLog = console.info;
+  const originalKey = process.env.GEMINI_API_KEY;
+  const res = response();
+  console.info = () => {};
+  process.env.GEMINI_API_KEY = "test-key";
+  globalThis.fetch = async () => new Response('data: {"candidates":[{"content":{"parts":[{"text":"Streamed answer."}]},"finishReason":"STOP"}]}\n\n', { headers: { "Content-Type": "text/event-stream" } });
+  t.after(() => { globalThis.fetch = originalFetch; console.info = originalLog; if (originalKey === undefined) delete process.env.GEMINI_API_KEY; else process.env.GEMINI_API_KEY = originalKey; });
+  await chatRoute({ method: "POST", body: { clientRequestId: "vercel-parsed", message: "Hello", history: [] } }, res);
+  assert.equal(res.statusCode, 200);
+  assert.match(res.headers["Content-Type"], /text\/event-stream/);
+  assert.match(res.chunks.join(""), /event: status/);
+  assert.match(res.chunks.join(""), /event: token/);
+  assert.match(res.chunks.join(""), /event: done/);
+});
+
+test("Vercel chat route streams provider errors and rejects unsupported methods", async (t) => {
+  const originalFetch = globalThis.fetch;
+  const originalLog = console.info;
+  const originalKey = process.env.GEMINI_API_KEY;
+  console.info = () => {};
+  process.env.GEMINI_API_KEY = "test-key";
+  globalThis.fetch = async () => new Response('{"error":{"message":"temporary provider error"}}', { status: 503 });
+  t.after(() => { globalThis.fetch = originalFetch; console.info = originalLog; if (originalKey === undefined) delete process.env.GEMINI_API_KEY; else process.env.GEMINI_API_KEY = originalKey; });
+  const failed = response();
+  await chatRoute({ method: "POST", body: { message: "Hello", history: [] } }, failed);
+  assert.equal(failed.statusCode, 200);
+  assert.match(failed.chunks.join(""), /event: error/);
+  const method = response();
+  await chatRoute({ method: "GET" }, method);
+  assert.equal(method.statusCode, 405);
+});
+
+test("required runtime JSON files exist at the function's resolved project root", async () => {
+  const fs = await import("node:fs/promises");
+  const path = await import("node:path");
+  const { fileURLToPath } = await import("node:url");
+  const root = path.resolve(path.dirname(fileURLToPath(new URL("../server/chat-api.mjs", import.meta.url))), "..");
+  for (const file of ["heritage.json", "heritage-images.json", "wilaya-regions.json", "unesco-sites.json", "heritage-image-index.json"]) {
+    await fs.access(path.join(root, "public", "data", file));
+  }
 });
