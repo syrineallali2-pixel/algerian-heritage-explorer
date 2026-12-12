@@ -2,9 +2,9 @@ import { memo, useCallback, useEffect, useRef, useState, type ReactNode } from "
 
 type Source = { url: string; title: string; institution: string; consultedDate: string };
 type ChatImage = { imageUrl: string; sourceUrl: string; title: string; creator: string; license: string; sourceName: string; topic: string };
-type Heritage = { id: string; name: string; category: string; wilaya: string; period: string; image: string; imageAlt: string; regionId: string | null; regionName: string | null; unescoName: string | null; unescoYearInscribed: number | null };
+type Heritage = { id: string; name: string; category: string; wilaya: string; period: string; image: string; imageAlt: string; imageSourceUrl?: string | null; imageCreator?: string; imageLicense?: string; regionId: string | null; regionName: string | null; unescoName: string | null; unescoYearInscribed: number | null };
 type Region = { id: string; name: string };
-type Message = { id: string; role: "user" | "assistant"; text: string; sources?: Source[]; images?: ChatImage[]; imageSearchRequested?: boolean; imageSearchQuery?: string; imageLoading?: boolean; heritageResults?: Heritage[]; wilayaLinks?: Array<{ name: string }>; regionLinks?: Region[]; searchUnavailable?: boolean; modelUsed?: string; fallbackUsed?: boolean; fallbackAttempts?: number; searchUsed?: boolean; performance?: Record<string, unknown> };
+type Message = { id: string; role: "user" | "assistant"; text: string; status?: string; sources?: Source[]; images?: ChatImage[]; imageSearchRequested?: boolean; imageSearchQuery?: string; imageLoading?: boolean; heritageResults?: Heritage[]; wilayaLinks?: Array<{ name: string }>; regionLinks?: Region[]; searchUnavailable?: boolean; modelUsed?: string; fallbackUsed?: boolean; fallbackAttempts?: number; searchUsed?: boolean; performance?: Record<string, unknown> };
 
 const STORAGE_KEY = "athar-algeria-chat-session-v1";
 const imageCache = new Map<string, { images: ChatImage[]; expiresAt: number }>();
@@ -19,6 +19,9 @@ const regions: Region[] = [
   { id: "east", name: "East" }, { id: "west", name: "West" }, { id: "sahara", name: "Sahara" },
 ];
 const id = () => Math.random().toString(36).slice(2) + Date.now().toString(36);
+function reportClientChatMetrics(value: Record<string, string | number | boolean | null>) {
+  void fetch("/api/chat/metrics", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(value), keepalive: true }).catch(() => {});
+}
 function loadSession(): Message[] {
   try {
     const saved = JSON.parse(window.sessionStorage.getItem(STORAGE_KEY) || "{}");
@@ -348,7 +351,7 @@ function ChatMessage({ item, last, busy, copied, onCopy, onRetry, onHeritage, on
   return <article className="flex items-start gap-2.5">
     <span className="mt-1 grid h-7 w-7 shrink-0 place-items-center rounded-full bg-[#173b37] text-[#efb454]">{icon("spark", 14)}</span>
     <div className="min-w-0 max-w-[88%] flex-1 pt-0.5">
-      {item.text ? <div className="text-[13px] text-[#23423d]/90">{markdown(item.text, item.images || [], Boolean(item.imageSearchRequested))}</div> : busy && <p className="animate-pulse py-2 text-xs text-[#193c38]/45">Generating your answer…</p>}
+      {item.text ? <div className="text-[13px] text-[#23423d]/90">{markdown(item.text, item.images || [], Boolean(item.imageSearchRequested))}</div> : busy && <p className="animate-pulse py-2 text-xs text-[#193c38]/45">{item.status || "Connecting to Gemini…"}</p>}
       {item.imageSearchRequested && !item.images?.length && (busy || item.imageLoading) && <p className="mt-3 animate-pulse rounded-lg bg-[#193c38]/5 px-3 py-2 text-[10px] leading-4 text-[#193c38]/55">Searching external images…</p>}
       {item.imageSearchRequested && !item.images?.length && !busy && !item.imageLoading && <p className="mt-3 rounded-lg bg-[#193c38]/5 px-3 py-2 text-[10px] leading-4 text-[#193c38]/55">No external images were available for this reply.</p>}
       {!!item.heritageResults?.length && <div className="mt-4 space-y-2.5">
@@ -363,6 +366,7 @@ function ChatMessage({ item, last, busy, copied, onCopy, onRetry, onHeritage, on
             {site.wilaya !== "Unassigned" && <button type="button" onClick={() => onWilaya(site.wilaya)} className="rounded-full bg-[#193c38]/5 px-2.5 py-1 text-[9px] text-[#193c38]/70 hover:bg-[#193c38]/10">Wilaya · {site.wilaya}</button>}
             {site.regionId && <button type="button" onClick={() => { window.dispatchEvent(new CustomEvent("athar:select-region", { detail: { regionId: site.regionId } })); }} className="rounded-full bg-[#e7aa4d]/15 px-2.5 py-1 text-[9px] text-[#80551d] hover:bg-[#e7aa4d]/25">Story region · {site.regionName}</button>}
           </div>
+          {site.imageSourceUrl && <a href={site.imageSourceUrl} target="_blank" rel="noreferrer" className="block px-3 pb-2 text-[9px] text-[#193c38]/45 hover:text-[#a7553e]">{site.imageCreator || "Image source"}{site.imageLicense ? ` · ${site.imageLicense}` : ""} · Image source ↗</a>}
         </div>)}
       </div>}
       {!!item.wilayaLinks?.length && <div className="mt-3 flex flex-wrap gap-1.5" aria-label="Wilayas mentioned in this answer">{item.wilayaLinks.map((x) => <button key={x.name} type="button" onClick={() => onWilaya(x.name)} className="rounded-full border border-[#193c38]/15 px-2.5 py-1 text-[10px] text-[#193c38]/75 hover:bg-white">{x.name} · open map</button>)}</div>}
@@ -407,9 +411,11 @@ function AlgeriaChatbot({ wilayas, onSelectHeritage, onSelectWilaya }: { wilayas
       setMessages((all) => all.map((message) => message.id === item.id ? { ...message, imageLoading: true, imageSearchRequested: true, imageSearchQuery: query } : message));
       const imageSearchStartedAt = performance.now();
       void searchExternalImages(item.text, query).then((images) => {
+        reportClientChatMetrics({ event: "image_search", requestId: item.id.slice(0, 64), durationMs: Math.round((performance.now() - imageSearchStartedAt) * 10) / 10, resultCount: images.length, failed: false });
         if (import.meta.env.DEV) console.info("[athar-chat-images] " + JSON.stringify({ durationMs: Math.round((performance.now() - imageSearchStartedAt) * 10) / 10, resultCount: images.length }));
         setMessages((all) => all.map((message) => message.id === item.id ? { ...message, imageLoading: false, images } : message));
       }).catch(() => {
+        reportClientChatMetrics({ event: "image_search", requestId: item.id.slice(0, 64), durationMs: Math.round((performance.now() - imageSearchStartedAt) * 10) / 10, resultCount: 0, failed: true });
         if (import.meta.env.DEV) console.info("[athar-chat-images] " + JSON.stringify({ durationMs: Math.round((performance.now() - imageSearchStartedAt) * 10) / 10, resultCount: 0, failed: true }));
         setMessages((all) => all.map((message) => message.id === item.id ? { ...message, imageLoading: false } : message));
       });
@@ -428,6 +434,7 @@ function AlgeriaChatbot({ wilayas, onSelectHeritage, onSelectWilaya }: { wilayas
     let answer = "";
     let firstTokenReceivedAt: number | null = null;
     let firstTokenDisplayedAt: number | null = null;
+    let responseHeadersAt: number | null = null;
     let completedAt: number | null = null;
     let metadata: Partial<Message> = {};
     let answerFrame: number | null = null;
@@ -444,6 +451,7 @@ function AlgeriaChatbot({ wilayas, onSelectHeritage, onSelectWilaya }: { wilayas
     };
     try {
       const response = await fetch("/api/chat", { method: "POST", headers: { "Content-Type": "application/json", Accept: "text/event-stream" }, body: JSON.stringify({ clientRequestId: requestId, message: question.trim(), history: history.slice(-8).map(({ role, text }) => ({ role, text })) }), signal: requestAborter.signal });
+      responseHeadersAt = performance.now();
       if (!response.ok) { const value = await response.json().catch(() => ({})); throw new Error(value.error || "The chat service could not answer this message."); }
       if (!response.body) throw new Error("This browser could not open the answer stream.");
       streamReader = response.body.getReader(); const decoder = new TextDecoder();
@@ -459,7 +467,9 @@ function AlgeriaChatbot({ wilayas, onSelectHeritage, onSelectWilaya }: { wilayas
         } else if (eventName === "done") {
           metadata = value;
           if ((value.imageSearchRequested && value.imageSearchQuery) || inferImageQuery(question)) imageSearches.current.add(answerId);
-          setMessages((all) => all.map((m) => m.id === answerId ? { ...m, ...value, images: [] } : m));
+          setMessages((all) => all.map((m) => m.id === answerId ? { ...m, ...value, status: "Finishing your answer…", images: [] } : m));
+        } else if (eventName === "status" && typeof value.message === "string") {
+          setMessages((all) => all.map((m) => m.id === answerId ? { ...m, status: value.message } : m));
         }
         else if (eventName === "error") throw new Error(value.message || "The response was interrupted.");
         eventName = "";
@@ -486,6 +496,13 @@ function AlgeriaChatbot({ wilayas, onSelectHeritage, onSelectWilaya }: { wilayas
       setMessages((all) => all.map((m) => m.id === answerId ? { ...m, text: answer, ...finalMetadata } : m));
       requestAnimationFrame(() => requestAnimationFrame(() => {
         firstTokenDisplayedAt ??= firstTokenReceivedAt;
+        reportClientChatMetrics({
+          event: "chat_render", requestId, outcome: "success",
+          timeToResponseHeadersMs: responseHeadersAt == null ? null : Math.round((responseHeadersAt - requestStartedAt) * 10) / 10,
+          timeToFirstReceivedTokenMs: firstTokenReceivedAt == null ? null : Math.round((firstTokenReceivedAt - requestStartedAt) * 10) / 10,
+          timeToFirstDisplayedTokenMs: firstTokenDisplayedAt == null ? null : Math.round((firstTokenDisplayedAt - requestStartedAt) * 10) / 10,
+          totalResponseDurationMs: Math.round(((completedAt ?? performance.now()) - requestStartedAt) * 10) / 10,
+        });
         if (import.meta.env.DEV) console.info("[athar-chat-performance] " + JSON.stringify({
           requestId,
           totalResponseDurationMs: Math.round(((completedAt ?? performance.now()) - requestStartedAt) * 10) / 10,
@@ -506,9 +523,11 @@ function AlgeriaChatbot({ wilayas, onSelectHeritage, onSelectWilaya }: { wilayas
         imageSearches.current.add(answerId);
         const imageSearchStartedAt = performance.now();
         void searchExternalImages(answer, imageQuery).then((images) => {
+          reportClientChatMetrics({ event: "image_search", requestId, durationMs: Math.round((performance.now() - imageSearchStartedAt) * 10) / 10, resultCount: images.length, failed: false });
           if (import.meta.env.DEV) console.info("[athar-chat-images] " + JSON.stringify({ durationMs: Math.round((performance.now() - imageSearchStartedAt) * 10) / 10, resultCount: images.length }));
           setMessages((all) => all.map((m) => m.id === answerId ? { ...m, imageLoading: false, images } : m));
         }).catch(() => {
+          reportClientChatMetrics({ event: "image_search", requestId, durationMs: Math.round((performance.now() - imageSearchStartedAt) * 10) / 10, resultCount: 0, failed: true });
           if (import.meta.env.DEV) console.info("[athar-chat-images] " + JSON.stringify({ durationMs: Math.round((performance.now() - imageSearchStartedAt) * 10) / 10, resultCount: 0, failed: true }));
           setMessages((all) => all.map((m) => m.id === answerId ? { ...m, imageLoading: false, images: [] } : m));
         });
@@ -517,6 +536,13 @@ function AlgeriaChatbot({ wilayas, onSelectHeritage, onSelectWilaya }: { wilayas
       if (answerFrame !== null) { cancelAnimationFrame(answerFrame); answerFrame = null; }
       if (e instanceof DOMException && e.name === "AbortError") { void streamReader?.cancel().catch(() => {}); return; }
       const message = e instanceof Error ? e.message : "The chat service could not answer this message.";
+      reportClientChatMetrics({
+        event: "chat_render", requestId, outcome: requestAborter.signal.aborted ? "aborted" : "error",
+        timeToResponseHeadersMs: responseHeadersAt == null ? null : Math.round((responseHeadersAt - requestStartedAt) * 10) / 10,
+        timeToFirstReceivedTokenMs: firstTokenReceivedAt == null ? null : Math.round((firstTokenReceivedAt - requestStartedAt) * 10) / 10,
+        timeToFirstDisplayedTokenMs: firstTokenDisplayedAt == null ? null : Math.round((firstTokenDisplayedAt - requestStartedAt) * 10) / 10,
+        totalResponseDurationMs: Math.round((performance.now() - requestStartedAt) * 10) / 10,
+      });
       setError(message);
       setMessages((all) => all.map((m) => m.id === answerId ? { ...m, text: answer || "I couldn't complete that answer. " + message } : m));
     } finally {

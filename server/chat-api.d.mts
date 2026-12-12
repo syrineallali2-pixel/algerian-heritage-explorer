@@ -6,3 +6,8 @@ export function handleChatRequest(
   apiKey?: string,
   modelSettings?: { primaryModel?: string; fallbackModel?: string },
 ): Promise<void>;
+
+export function handleChatClientMetrics(
+  request: IncomingMessage,
+  response: ServerResponse,
+): Promise<void>;

@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import http from "node:http";
 import { fileURLToPath } from "node:url";
-import { handleChatRequest } from "./server/chat-api.mjs";
+import { handleChatClientMetrics, handleChatRequest } from "./server/chat-api.mjs";
 
 const root = path.dirname(fileURLToPath(import.meta.url));
 const dist = path.resolve(root, "dist");
@@ -21,6 +21,12 @@ try {
 const mime = { ".css": "text/css; charset=utf-8", ".html": "text/html; charset=utf-8", ".ico": "image/x-icon", ".jpeg": "image/jpeg", ".jpg": "image/jpeg", ".js": "text/javascript; charset=utf-8", ".json": "application/json; charset=utf-8", ".png": "image/png", ".svg": "image/svg+xml", ".webp": "image/webp", ".woff": "font/woff", ".woff2": "font/woff2" };
 http.createServer((req, res) => {
   const route = new URL(req.url || "/", "http://localhost").pathname;
+  if (route === "/api/chat/metrics") {
+    void handleChatClientMetrics(req, res).catch(() => {
+      if (!res.headersSent && !res.destroyed) { res.statusCode = 500; res.setHeader("Cache-Control", "no-store"); res.end(); }
+    });
+    return;
+  }
   if (route === "/api/chat") {
     void handleChatRequest(req, res).catch(() => {
       if (!res.headersSent && !res.destroyed) { res.statusCode = 500; res.setHeader("Content-Type", "application/json; charset=utf-8"); res.end(JSON.stringify({ error: "The chat service encountered an internal error." })); }

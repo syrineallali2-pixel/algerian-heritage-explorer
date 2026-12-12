@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "test": "node --experimental-strip-types --test tests/heritage-map-name.test.ts",
+    "test": "node --experimental-strip-types --test tests/heritage-map-name.test.ts tests/chat-latency.test.mjs",
+    "benchmark:chat": "node scripts/chat-benchmark.mjs",
     "preview": "vite preview",
     "start": "node server.mjs",
     "format": "oxfmt"

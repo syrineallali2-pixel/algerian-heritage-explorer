@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import { handleChatRequest } from "./chat-api.mjs";
+import { handleChatClientMetrics, handleChatRequest } from "./chat-api.mjs";
 import type { Plugin } from "vite";
 
 export default function atharChatApi(_mode: string): Plugin {
@@ -31,7 +31,14 @@ export default function atharChatApi(_mode: string): Plugin {
     name: "athar-gemini-chat-api",
     configureServer(server) {
       server.middlewares.use((req, res, next) => {
-        if (new URL(req.url || "/", "http://localhost").pathname !== "/api/chat") { next(); return; }
+        const route = new URL(req.url || "/", "http://localhost").pathname;
+        if (route === "/api/chat/metrics") {
+          void handleChatClientMetrics(req, res).catch(() => {
+            if (!res.headersSent && !res.destroyed) { res.statusCode = 500; res.setHeader("Cache-Control", "no-store"); res.end(); }
+          });
+          return;
+        }
+        if (route !== "/api/chat") { next(); return; }
         const config = readChatConfig();
         void handleChatRequest(req, res, config.apiKey, config).catch(() => {
           if (!res.headersSent && !res.destroyed) {
