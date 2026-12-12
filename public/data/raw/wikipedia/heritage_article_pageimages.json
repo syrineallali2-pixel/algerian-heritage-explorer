@@ -1,0 +1,1585 @@
+{
+  "retrievedAt": "2026-12-12T16:17:30.4295921Z",
+  "source": "Wikipedia pageimages for exact OSM wikipedia tags",
+  "targets": [
+    {
+      "id": "osm:relation/415866",
+      "name": "Central Post Office of Algiers",
+      "wilaya": "Alger",
+      "lat": 36.773079,
+      "lon": 3.0595769,
+      "lang": "fr",
+      "title": "Grande Poste d'Alger"
+    },
+    {
+      "id": "osm:relation/14581869",
+      "name": "Great mosque",
+      "wilaya": "Tlemcen",
+      "lat": 34.8837264,
+      "lon": -1.3104274,
+      "lang": "fr",
+      "title": "Grande Mosquée de Tlemcen"
+    },
+    {
+      "id": "osm:relation/15441899",
+      "name": "Ksar Draa",
+      "wilaya": "Timimoun",
+      "lat": 29.5347801,
+      "lon": 0.1832851,
+      "lang": "en",
+      "title": "Ksar Draa"
+    },
+    {
+      "id": "osm:relation/16270848",
+      "name": "The New Mosque",
+      "wilaya": "Alger",
+      "lat": 36.7849421,
+      "lon": 3.0630483,
+      "lang": "fr",
+      "title": "Jamaa al-Jdid"
+    },
+    {
+      "id": "osm:relation/17800447",
+      "name": "Dar Aziza",
+      "wilaya": "Alger",
+      "lat": 36.7850495,
+      "lon": 3.0614402,
+      "lang": "fr",
+      "title": "Dar Aziza"
+    },
+    {
+      "id": "osm:relation/17865775",
+      "name": "Unnamed heritage site",
+      "wilaya": "Oran",
+      "lat": 35.7097513,
+      "lon": -0.6635317,
+      "lang": "fr",
+      "title": "Chapelle de Santa Cruz"
+    },
+    {
+      "id": "osm:relation/17972296",
+      "name": "Moulay Hassen Fort",
+      "wilaya": "Alger",
+      "lat": 36.7736868,
+      "lon": 3.045979,
+      "lang": "fr",
+      "title": "Fort l'Empereur"
+    },
+    {
+      "id": "osm:way/90639349",
+      "name": "Ruines de la mosquée de Mansourah",
+      "wilaya": "Tlemcen",
+      "lat": 34.8708131,
+      "lon": -1.3385844,
+      "lang": "en",
+      "title": "Mansourah Mosque"
+    },
+    {
+      "id": "osm:way/100273033",
+      "name": "El-Mechouar Palace",
+      "wilaya": "Tlemcen",
+      "lat": 34.8809396,
+      "lon": -1.3088585,
+      "lang": "fr",
+      "title": "Palais El Mechouar"
+    },
+    {
+      "id": "osm:way/209622856",
+      "name": "Unnamed heritage site",
+      "wilaya": "Sétif",
+      "lat": 36.320462,
+      "lon": 5.735567,
+      "lang": "en",
+      "title": "Arch of Caracalla (Djémila)"
+    },
+    {
+      "id": "osm:way/263223866",
+      "name": "Serkadji Prison",
+      "wilaya": "Alger",
+      "lat": 36.7862627,
+      "lon": 3.0561027,
+      "lang": "fr",
+      "title": "Prison de Serkadji"
+    },
+    {
+      "id": "osm:way/264333156",
+      "name": "National Museum of Fine Arts of Algiers",
+      "wilaya": "Alger",
+      "lat": 36.7461058,
+      "lon": 3.0723125,
+      "lang": "en",
+      "title": "National Museum of Fine Arts of Algiers"
+    },
+    {
+      "id": "osm:way/266446803",
+      "name": "إيمدغاسن",
+      "wilaya": "Batna",
+      "lat": 35.7070701,
+      "lon": 6.4346439,
+      "lang": "fr",
+      "title": "Medracen"
+    },
+    {
+      "id": "osm:way/267210976",
+      "name": "Ketchaoua Mosque",
+      "wilaya": "Alger",
+      "lat": 36.7850969,
+      "lon": 3.0607521,
+      "lang": "fr",
+      "title": "Mosquée Ketchaoua"
+    },
+    {
+      "id": "osm:way/273183546",
+      "name": "Unnamed heritage site",
+      "wilaya": "Alger",
+      "lat": 36.7475746,
+      "lon": 3.064764,
+      "lang": "en",
+      "title": "Villa Susini"
+    },
+    {
+      "id": "osm:way/273321488",
+      "name": "Villa Abdelatif",
+      "wilaya": "Alger",
+      "lat": 36.7447485,
+      "lon": 3.0731079,
+      "lang": "fr",
+      "title": "Villa Abd-el-Tif"
+    },
+    {
+      "id": "osm:way/299069052",
+      "name": "برج تامنفوست",
+      "wilaya": "Alger",
+      "lat": 36.807387,
+      "lon": 3.2307785,
+      "lang": "fr",
+      "title": "Bordj de Tamentfoust"
+    },
+    {
+      "id": "osm:way/309222600",
+      "name": "Yemma Gouraya",
+      "wilaya": "Bejaïa",
+      "lat": 36.7707745,
+      "lon": 5.0812886,
+      "lang": "fr",
+      "title": "Yemma Gouraya"
+    },
+    {
+      "id": "osm:way/315219717",
+      "name": "Mausolée Khaled Ben Sinan",
+      "wilaya": "Ouled Djellal",
+      "lat": 34.3861185,
+      "lon": 5.0107636,
+      "lang": "ar",
+      "title": "خالد بن سنان بن غيث"
+    },
+    {
+      "id": "osm:way/318626658",
+      "name": "Mausolée de Cédias",
+      "wilaya": "Khenchela",
+      "lat": 35.3222656,
+      "lon": 7.2349306,
+      "lang": "ar",
+      "title": "قصر الجازية"
+    },
+    {
+      "id": "osm:way/327665926",
+      "name": "Porte Sarasine",
+      "wilaya": "Bejaïa",
+      "lat": 36.7533417,
+      "lon": 5.0874479,
+      "lang": "fr",
+      "title": "Porte dorée (Béjaïa)"
+    },
+    {
+      "id": "osm:way/327666118",
+      "name": "Casbah of Bejaia",
+      "wilaya": "Bejaïa",
+      "lat": 36.7513238,
+      "lon": 5.0838949,
+      "lang": "fr",
+      "title": "Casbah de Béjaïa"
+    },
+    {
+      "id": "osm:way/356635599",
+      "name": "Unnamed heritage site",
+      "wilaya": "Guelma",
+      "lat": 36.4672154,
+      "lon": 7.4301906,
+      "lang": "it",
+      "title": "Teatro romano di Guelma"
+    },
+    {
+      "id": "osm:way/367499544",
+      "name": "Sidi Lakhdar Ben Khlouf",
+      "wilaya": "Mostaganem",
+      "lat": 36.1438081,
+      "lon": 0.4604624,
+      "lang": "fr",
+      "title": "Sidi Lakhdar Ben Khlouf"
+    },
+    {
+      "id": "osm:way/368988404",
+      "name": "Mosquée Abdellah Ben Salem",
+      "wilaya": "Oran",
+      "lat": 35.7000227,
+      "lon": -0.6500006,
+      "lang": "ar",
+      "title": "مسجد عبد الله بن سلام"
+    },
+    {
+      "id": "osm:way/368993774",
+      "name": "Palais du Bey",
+      "wilaya": "Oran",
+      "lat": 35.7057262,
+      "lon": -0.6493408,
+      "lang": "fr",
+      "title": "Palais du Bey (Oran)"
+    },
+    {
+      "id": "osm:way/370342095",
+      "name": "Martyrs Memorial",
+      "wilaya": "Alger",
+      "lat": 36.7457045,
+      "lon": 3.0697322,
+      "lang": "fr",
+      "title": "Mémorial du martyr (Alger)"
+    },
+    {
+      "id": "osm:way/385862082",
+      "name": "اطلال المدينة الاثرية آشير",
+      "wilaya": "Ksar El Boukhari",
+      "lat": 35.9450356,
+      "lon": 3.2848055,
+      "lang": "fr",
+      "title": "Achir"
+    },
+    {
+      "id": "osm:way/474802378",
+      "name": "نصب تذكاري لإندلاع ثورة أول نوفمبر",
+      "wilaya": "Batna",
+      "lat": 35.1546118,
+      "lon": 6.2450322,
+      "lang": "fr",
+      "title": "Guerre d'Algérie"
+    },
+    {
+      "id": "osm:way/504811761",
+      "name": "Unnamed heritage site",
+      "wilaya": "Adrar",
+      "lat": 27.319878,
+      "lon": -2.9839002,
+      "lang": "fr",
+      "title": "Bordj Flye Sainte Marie"
+    },
+    {
+      "id": "osm:way/516733896",
+      "name": "Minaret d'Agadir",
+      "wilaya": "Tlemcen",
+      "lat": 34.8894295,
+      "lon": -1.3001023,
+      "lang": "ar",
+      "title": "مسجد أغادير"
+    },
+    {
+      "id": "osm:way/570396428",
+      "name": "Tomb of Tin Hinan",
+      "wilaya": "Tamanghasset",
+      "lat": 22.8855292,
+      "lon": 4.8680826,
+      "lang": "fr",
+      "title": "Tombeau de Tin Hinan"
+    },
+    {
+      "id": "osm:way/640548439",
+      "name": "Unnamed heritage site",
+      "wilaya": "El Meniaa",
+      "lat": 30.6148019,
+      "lon": 2.8733355,
+      "lang": "en",
+      "title": "Charles de Foucauld"
+    },
+    {
+      "id": "osm:way/1174556971",
+      "name": "Safir Mosque",
+      "wilaya": "Alger",
+      "lat": 36.7833129,
+      "lon": 3.05753,
+      "lang": "ar",
+      "title": "مسجد_سفير"
+    },
+    {
+      "id": "osm:way/1174562110",
+      "name": "Sidi Mohamed Sharif Mosque",
+      "wilaya": "Alger",
+      "lat": 36.7838998,
+      "lon": 3.058037,
+      "lang": "ar",
+      "title": "جامع_سيدي_محمد_شريف"
+    },
+    {
+      "id": "osm:way/1186845100",
+      "name": "Unnamed heritage site",
+      "wilaya": "Batna",
+      "lat": 35.4902572,
+      "lon": 6.2547821,
+      "lang": "en",
+      "title": "Praetorium"
+    },
+    {
+      "id": "osm:way/1244100281",
+      "name": "Unnamed heritage site",
+      "wilaya": "Relizane",
+      "lat": 35.9190226,
+      "lon": 1.2002424,
+      "lang": "fr",
+      "title": "Ksar el Kaoua"
+    },
+    {
+      "id": "osm:way/1268274982",
+      "name": "Mausoleum of Quintus Lollius Urbicus",
+      "wilaya": "Constantine",
+      "lat": 36.4897736,
+      "lon": 6.4834582,
+      "lang": "ar",
+      "title": "ضريح لوليوس أربيكيوس"
+    },
+    {
+      "id": "osm:way/1321739442",
+      "name": "Unnamed heritage site",
+      "wilaya": "Souk Ahras",
+      "lat": 36.1915906,
+      "lon": 7.6564366,
+      "lang": "ar",
+      "title": "ثيبيرسيكوم"
+    },
+    {
+      "id": "osm:way/1368820139",
+      "name": "CARACALLA'S GATE Tebessa",
+      "wilaya": "Tebessa",
+      "lat": 35.4046979,
+      "lon": 8.1230498,
+      "lang": "ar",
+      "title": "قوس كاراكالا (تبسة)"
+    },
+    {
+      "id": "osm:node/1937168048",
+      "name": "Beni Abbes Museum",
+      "wilaya": "Béni Abbès",
+      "lat": 30.1292333,
+      "lon": -2.1766917,
+      "lang": "en",
+      "title": "Beni Abbes Museum"
+    },
+    {
+      "id": "osm:node/2687110662",
+      "name": "Air Algerie Flight 6289",
+      "wilaya": "Tamanghasset",
+      "lat": 22.8323427,
+      "lon": 5.457637,
+      "lang": "ar",
+      "title": "الخطوط الجوية الجزائرية الرحلة 6289"
+    },
+    {
+      "id": "osm:node/3779761638",
+      "name": "Casbah",
+      "wilaya": "Alger",
+      "lat": 36.7844706,
+      "lon": 3.0578458,
+      "lang": "fr",
+      "title": "Casbah d'Alger"
+    },
+    {
+      "id": "osm:node/3908919079",
+      "name": "Unnamed heritage site",
+      "wilaya": "Ouled Djellal",
+      "lat": 34.386129,
+      "lon": 5.0108688,
+      "lang": "en",
+      "title": "Khaled bin Sinan"
+    },
+    {
+      "id": "osm:node/4593419690",
+      "name": "Musée Lapidaire d'El Kantara",
+      "wilaya": "El Kantara",
+      "lat": 35.2209415,
+      "lon": 5.700887,
+      "lang": "fr",
+      "title": "Musée Lapidaire d'El Kantara"
+    },
+    {
+      "id": "osm:node/4637947041",
+      "name": "Ain El Fouara Statue",
+      "wilaya": "Sétif",
+      "lat": 36.1893905,
+      "lon": 5.4048812,
+      "lang": "ar",
+      "title": "نافورة عين الفوارة"
+    },
+    {
+      "id": "osm:node/4832565326",
+      "name": "Musée archéologique de Cherchell",
+      "wilaya": "Tipaza",
+      "lat": 36.5979931,
+      "lon": 2.2014234,
+      "lang": "en",
+      "title": "Archaeological Museum of Cherchell"
+    },
+    {
+      "id": "osm:node/5089539019",
+      "name": "Fort Lemercier",
+      "wilaya": "Bejaïa",
+      "lat": 36.7663501,
+      "lon": 5.0682968,
+      "lang": "ar",
+      "title": "حصن يما قورايا"
+    },
+    {
+      "id": "osm:node/5413026959",
+      "name": "Unnamed heritage site",
+      "wilaya": "Ouargla",
+      "lat": 31.7136783,
+      "lon": 6.0574992,
+      "lang": "fr",
+      "title": "Berliet T100"
+    },
+    {
+      "id": "osm:node/8454596417",
+      "name": "Beni Rhenane mausoleum",
+      "wilaya": "Aïn Temouchent",
+      "lat": 35.26293,
+      "lon": -1.4309142,
+      "lang": "fr",
+      "title": "Mausolée de Beni-Rhénane"
+    },
+    {
+      "id": "osm:node/11931096136",
+      "name": "Palace of the Dey",
+      "wilaya": "Alger",
+      "lat": 36.7845463,
+      "lon": 3.055111,
+      "lang": "ar",
+      "title": "قصر الداي"
+    },
+    {
+      "id": "osm:node/12433045874",
+      "name": "Unnamed heritage site",
+      "wilaya": "Oran",
+      "lat": 35.7092243,
+      "lon": -0.6650461,
+      "lang": "fr",
+      "title": "Fort de Santa-Cruz (Oran)"
+    },
+    {
+      "id": "osm:node/12471558534",
+      "name": "Battle of Staouéli",
+      "wilaya": "Alger",
+      "lat": 36.7579768,
+      "lon": 2.881601,
+      "lang": "ar",
+      "title": "معركة سطاوالي (1830)"
+    },
+    {
+      "id": "osm:node/12471849708",
+      "name": "Siege of Laghouat",
+      "wilaya": "Laghouat",
+      "lat": 33.8054435,
+      "lon": 2.8788191,
+      "lang": "ar",
+      "title": "حصار الأغواط"
+    },
+    {
+      "id": "osm:node/14380145900",
+      "name": "Monument aux morts",
+      "wilaya": "Oran",
+      "lat": 35.705679,
+      "lon": -0.6382692,
+      "lang": "fr",
+      "title": "Monument aux morts d'Oran#Le monument oranais"
+    }
+  ],
+  "responses": {
+    "fr": {
+      "batchcomplete": "",
+      "query": {
+        "normalized": [
+          {
+            "from": "Monument aux morts d'Oran#Le monument oranais",
+            "to": "Monument aux morts d'Oran"
+          }
+        ],
+        "redirects": [
+          {
+            "from": "Mémorial du martyr (Alger)",
+            "to": "Mémorial du Martyr"
+          },
+          {
+            "from": "Jamaa al-Jdid",
+            "to": "Djamaâ el Djedid"
+          },
+          {
+            "from": "Musée Lapidaire d'El Kantara",
+            "to": "Musée lapidaire d'El Kantara"
+          },
+          {
+            "from": "Porte dorée (Béjaïa)",
+            "to": "Porte de la mer"
+          },
+          {
+            "from": "Bordj de Tamentfoust",
+            "to": "Fort Tamentfoust"
+          },
+          {
+            "from": "Mosquée Ketchaoua",
+            "to": "Mosquée Ketchaoua d'Alger"
+          },
+          {
+            "from": "Chapelle de Santa Cruz",
+            "to": "Sanctuaire de Santa Cruz"
+          },
+          {
+            "from": "Mausolée de Beni-Rhénane",
+            "to": "Mausolée royal de Syphax"
+          }
+        ],
+        "pages": {
+          "3363492": {
+            "pageid": 3363492,
+            "ns": 0,
+            "title": "Achir",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/ARachir.JPG/960px-ARachir.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 480
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/c/c1/ARachir.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 3648,
+              "height": 2736
+            },
+            "pageprops": {
+              "page_image_free": "ARachir.JPG",
+              "wikibase_item": "Q2401317"
+            }
+          },
+          "4641244": {
+            "pageid": 4641244,
+            "ns": 0,
+            "title": "Berliet T100",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Berliet_T100_%28vue_avant_gauche%29_-_Fondation_Marius_Berliet%2C_octobre_2018.jpg/960px-Berliet_T100_%28vue_avant_gauche%29_-_Fondation_Marius_Berliet%2C_octobre_2018.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 480
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/7/76/Berliet_T100_%28vue_avant_gauche%29_-_Fondation_Marius_Berliet%2C_octobre_2018.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 5184,
+              "height": 3888
+            },
+            "pageprops": {
+              "page_image_free": "Berliet_T100_(vue_avant_gauche)_-_Fondation_Marius_Berliet,_octobre_2018.jpg",
+              "wikibase_item": "Q2591493"
+            }
+          },
+          "5063718": {
+            "pageid": 5063718,
+            "ns": 0,
+            "title": "Bordj Flye Sainte Marie",
+            "pageprops": {
+              "wikibase_item": "Q2910763"
+            }
+          },
+          "846904": {
+            "pageid": 846904,
+            "ns": 0,
+            "title": "Casbah d'Alger",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/AlgerCasbah.jpg/960px-AlgerCasbah.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 887
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/d/d4/AlgerCasbah.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 3744,
+              "height": 5188
+            },
+            "pageprops": {
+              "defaultsort": "Casbah Alger",
+              "page_image_free": "AlgerCasbah.jpg",
+              "wikibase-badge-Q17437796": "",
+              "wikibase_item": "Q662102"
+            }
+          },
+          "9444193": {
+            "pageid": 9444193,
+            "ns": 0,
+            "title": "Casbah de Béjaïa",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Fort_au_dessus_du_port_%C3%A0_B%C3%A9ja%C3%AFa_2.jpg/960px-Fort_au_dessus_du_port_%C3%A0_B%C3%A9ja%C3%AFa_2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 219
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Fort_au_dessus_du_port_%C3%A0_B%C3%A9ja%C3%AFa_2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 4320,
+              "height": 1480
+            },
+            "pageprops": {
+              "page_image_free": "Fort_au_dessus_du_port_à_Béjaïa_2.jpg",
+              "wikibase_item": "Q21511925"
+            }
+          },
+          "9394083": {
+            "pageid": 9394083,
+            "ns": 0,
+            "title": "Dar Aziza",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Patio_de_Dar_Aziza.jpg/960px-Patio_de_Dar_Aziza.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 480
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Patio_de_Dar_Aziza.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 4320,
+              "height": 3240
+            },
+            "pageprops": {
+              "page_image_free": "Patio_de_Dar_Aziza.jpg",
+              "wikibase_item": "Q20971021"
+            }
+          },
+          "4167146": {
+            "pageid": 4167146,
+            "ns": 0,
+            "title": "Fort de Santa-Cruz (Oran)",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Fort_Santa_Cruz_Oran1.jpg/960px-Fort_Santa_Cruz_Oran1.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 480
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/7/71/Fort_Santa_Cruz_Oran1.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 3264,
+              "height": 2448
+            },
+            "pageprops": {
+              "page_image_free": "Fort_Santa_Cruz_Oran1.jpg",
+              "wikibase_item": "Q524667"
+            }
+          },
+          "5766208": {
+            "pageid": 5766208,
+            "ns": 0,
+            "title": "Fort l'Empereur",
+            "thumbnail": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Bordj_moulay_hassan_XIXe_si%C3%A8cle.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+              "width": 810,
+              "height": 522
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Bordj_moulay_hassan_XIXe_si%C3%A8cle.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 810,
+              "height": 522
+            },
+            "pageprops": {
+              "page_image_free": "Bordj_moulay_hassan_XIXe_siècle.jpg",
+              "wikibase_item": "Q3078279"
+            }
+          },
+          "3770658": {
+            "pageid": 3770658,
+            "ns": 0,
+            "title": "Grande Mosquée de Tlemcen",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Grande_Mosqu%C3%A9e_de_Tlemcen.jpg/960px-Grande_Mosqu%C3%A9e_de_Tlemcen.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 427
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Grande_Mosqu%C3%A9e_de_Tlemcen.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 2048,
+              "height": 1365
+            },
+            "pageprops": {
+              "page_image_free": "Grande_Mosquée_de_Tlemcen.jpg",
+              "wikibase_item": "Q2989371"
+            }
+          },
+          "5810273": {
+            "pageid": 5810273,
+            "ns": 0,
+            "title": "Grande Poste d'Alger",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/La_Grande_Poste_d%27Alger.jpg/960px-La_Grande_Poste_d%27Alger.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 412
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/c/cd/La_Grande_Poste_d%27Alger.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 5443,
+              "height": 3506
+            },
+            "pageprops": {
+              "page_image_free": "La_Grande_Poste_d'Alger.jpg",
+              "wikibase_item": "Q3115007"
+            }
+          },
+          "6659": {
+            "pageid": 6659,
+            "ns": 0,
+            "title": "Guerre d'Algérie",
+            "thumbnail": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/3/30/Algerian_war_collage_wikipedia.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+              "width": 960,
+              "height": 960
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/3/30/Algerian_war_collage_wikipedia.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 960,
+              "height": 960
+            },
+            "pageprops": {
+              "page_image_free": "Algerian_war_collage_wikipedia.jpg",
+              "wikibase_item": "Q200790"
+            }
+          },
+          "9154003": {
+            "pageid": 9154003,
+            "ns": 0,
+            "title": "Ksar el Kaoua",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Ksar_El_Koua_Ammi_Moussa2012.jpg/960px-Ksar_El_Koua_Ammi_Moussa2012.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 480
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Ksar_El_Koua_Ammi_Moussa2012.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 3264,
+              "height": 2448
+            },
+            "pageprops": {
+              "page_image_free": "Ksar_El_Koua_Ammi_Moussa2012.jpg",
+              "wikibase_item": "Q109258706"
+            }
+          },
+          "3196232": {
+            "pageid": 3196232,
+            "ns": 0,
+            "title": "Medracen",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Mausol%C3%A9e_des_Rois_numides_dit_le_Medracen_-2.JPG/960px-Mausol%C3%A9e_des_Rois_numides_dit_le_Medracen_-2.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 360
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Mausol%C3%A9e_des_Rois_numides_dit_le_Medracen_-2.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 1920,
+              "height": 1080
+            },
+            "pageprops": {
+              "page_image_free": "Mausolée_des_Rois_numides_dit_le_Medracen_-2.JPG",
+              "wikibase_item": "Q1538575"
+            }
+          },
+          "9016288": {
+            "pageid": 9016288,
+            "ns": 0,
+            "title": "Monument aux morts d'Oran",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Monument_aux_morts_d%27Oran_-_2.jpg/960px-Monument_aux_morts_d%27Oran_-_2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 853
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/6/63/Monument_aux_morts_d%27Oran_-_2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 2448,
+              "height": 3264
+            },
+            "pageprops": {
+              "displaytitle": "<i>Monument aux morts d'Oran</i>",
+              "page_image_free": "Monument_aux_morts_d'Oran_-_2.jpg",
+              "wikibase_item": "Q19795235"
+            }
+          },
+          "5774068": {
+            "pageid": 5774068,
+            "ns": 0,
+            "title": "Palais El Mechouar",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Palais_machouar.jpg/960px-Palais_machouar.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 427
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Palais_machouar.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 5130,
+              "height": 3420
+            },
+            "pageprops": {
+              "page_image_free": "Palais_machouar.jpg",
+              "wikibase_item": "Q3360854"
+            }
+          },
+          "13439752": {
+            "pageid": 13439752,
+            "ns": 0,
+            "title": "Palais du Bey (Oran)",
+            "thumbnail": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/a/ab/%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D9%82%D8%A9.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+              "width": 533,
+              "height": 400
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/a/ab/%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D9%82%D8%A9.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 533,
+              "height": 400
+            },
+            "pageprops": {
+              "page_image_free": "الحديقة.jpg",
+              "wikibase_item": "Q12232976"
+            }
+          },
+          "5654984": {
+            "pageid": 5654984,
+            "ns": 0,
+            "title": "Prison de Serkadji",
+            "pageprops": {
+              "wikibase_item": "Q3403985"
+            }
+          },
+          "5667177": {
+            "pageid": 5667177,
+            "ns": 0,
+            "title": "Sidi Lakhdar Ben Khlouf",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Mausol%C3%A9e_de_Sidi_Lakhdar_Benkhlouf_%D8%B6%D8%B1%D9%8A%D8%AD_%D8%B3%D9%8A%D8%AF%D9%8A_%D9%84%D8%AE%D8%B6%D8%B1_%D8%A8%D9%86_%D8%AE%D9%84%D9%88%D9%81_-_panoramio.jpg/960px-Mausol%C3%A9e_de_Sidi_Lakhdar_Benkhlouf_%D8%B6%D8%B1%D9%8A%D8%AD_%D8%B3%D9%8A%D8%AF%D9%8A_%D9%84%D8%AE%D8%B6%D8%B1_%D8%A8%D9%86_%D8%AE%D9%84%D9%88%D9%81_-_panoramio.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 427
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Mausol%C3%A9e_de_Sidi_Lakhdar_Benkhlouf_%D8%B6%D8%B1%D9%8A%D8%AD_%D8%B3%D9%8A%D8%AF%D9%8A_%D9%84%D8%AE%D8%B6%D8%B1_%D8%A8%D9%86_%D8%AE%D9%84%D9%88%D9%81_-_panoramio.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 2500,
+              "height": 1667
+            },
+            "pageprops": {
+              "page_image_free": "Mausolée_de_Sidi_Lakhdar_Benkhlouf_ضريح_سيدي_لخضر_بن_خلوف_-_panoramio.jpg",
+              "wikibase_item": "Q3483249"
+            }
+          },
+          "2978364": {
+            "pageid": 2978364,
+            "ns": 0,
+            "title": "Tombeau de Tin Hinan",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Tin_Hinan_Tomb_05.jpg/960px-Tin_Hinan_Tomb_05.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 427
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/5/54/Tin_Hinan_Tomb_05.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 3875,
+              "height": 2583
+            },
+            "pageprops": {
+              "page_image_free": "Tin_Hinan_Tomb_05.jpg",
+              "wikibase_item": "Q3531165"
+            }
+          },
+          "2892057": {
+            "pageid": 2892057,
+            "ns": 0,
+            "title": "Villa Abd-el-Tif",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Dar_Abdel-Latif%2C_Alger%2CAlgeria_04.jpg/960px-Dar_Abdel-Latif%2C_Alger%2CAlgeria_04.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 427
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Dar_Abdel-Latif%2C_Alger%2CAlgeria_04.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 1024,
+              "height": 683
+            },
+            "pageprops": {
+              "page_image_free": "Dar_Abdel-Latif,_Alger,Algeria_04.jpg",
+              "wikibase_item": "Q3558439"
+            }
+          },
+          "2292428": {
+            "pageid": 2292428,
+            "ns": 0,
+            "title": "Yemma Gouraya",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Yemma_Gouraya.jpg/960px-Yemma_Gouraya.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 480
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Yemma_Gouraya.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 2272,
+              "height": 1704
+            },
+            "pageprops": {
+              "page_image_free": "Yemma_Gouraya.jpg",
+              "wikibase_item": "Q3572154"
+            }
+          },
+          "3868104": {
+            "pageid": 3868104,
+            "ns": 0,
+            "title": "Djamaâ el Djedid",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Alger-Place-des-Martyrs-Casbah_cropped.jpg/960px-Alger-Place-des-Martyrs-Casbah_cropped.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 475
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Alger-Place-des-Martyrs-Casbah_cropped.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 1766,
+              "height": 1312
+            },
+            "pageprops": {
+              "page_image_free": "Alger-Place-des-Martyrs-Casbah_cropped.jpg",
+              "wikibase_item": "Q12192958"
+            }
+          },
+          "7662741": {
+            "pageid": 7662741,
+            "ns": 0,
+            "title": "Fort Tamentfoust",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Bordj_Tamenfoust.JPG/960px-Bordj_Tamenfoust.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 360
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Bordj_Tamenfoust.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 3456,
+              "height": 1944
+            },
+            "pageprops": {
+              "page_image_free": "Bordj_Tamenfoust.JPG",
+              "wikibase_item": "Q16303490"
+            }
+          },
+          "14338416": {
+            "pageid": 14338416,
+            "ns": 0,
+            "title": "Mausolée royal de Syphax",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Royal_Mausoleum_of_Syphax_02.jpg/960px-Royal_Mausoleum_of_Syphax_02.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 480
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/2/24/Royal_Mausoleum_of_Syphax_02.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 3264,
+              "height": 2448
+            },
+            "pageprops": {
+              "page_image_free": "Royal_Mausoleum_of_Syphax_02.jpg",
+              "wikibase_item": "Q65643733"
+            }
+          },
+          "3135223": {
+            "pageid": 3135223,
+            "ns": 0,
+            "title": "Mosquée Ketchaoua d'Alger",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Ketchaoua_Mosque_-_Architectural_and_Cultural_Heritage_of_the_Casbah_of_Algiers_1.jpg/960px-Ketchaoua_Mosque_-_Architectural_and_Cultural_Heritage_of_the_Casbah_of_Algiers_1.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 853
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Ketchaoua_Mosque_-_Architectural_and_Cultural_Heritage_of_the_Casbah_of_Algiers_1.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 3024,
+              "height": 4032
+            },
+            "pageprops": {
+              "page_image_free": "Ketchaoua_Mosque_-_Architectural_and_Cultural_Heritage_of_the_Casbah_of_Algiers_1.jpg",
+              "wikibase_item": "Q2471799"
+            }
+          },
+          "7440374": {
+            "pageid": 7440374,
+            "ns": 0,
+            "title": "Musée lapidaire d'El Kantara",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Mus%C3%A9e_lapidaire_d%27El_Kantara_01.jpg/960px-Mus%C3%A9e_lapidaire_d%27El_Kantara_01.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 421
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/8/86/Mus%C3%A9e_lapidaire_d%27El_Kantara_01.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 3432,
+              "height": 2256
+            },
+            "pageprops": {
+              "defaultsort": "Musee lapidaire d'El Kantara",
+              "page_image_free": "Musée_lapidaire_d'El_Kantara_01.jpg",
+              "wikibase_item": "Q16335740"
+            }
+          },
+          "5071136": {
+            "pageid": 5071136,
+            "ns": 0,
+            "title": "Mémorial du Martyr",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Martyrs_Memorial._Algiers%2C_Algeria.jpg/960px-Martyrs_Memorial._Algiers%2C_Algeria.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 480
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Martyrs_Memorial._Algiers%2C_Algeria.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 4608,
+              "height": 3456
+            },
+            "pageprops": {
+              "defaultsort": "Memorial du Martyr",
+              "page_image_free": "Martyrs_Memorial._Algiers,_Algeria.jpg",
+              "wikibase_item": "Q3056085"
+            }
+          },
+          "7049869": {
+            "pageid": 7049869,
+            "ns": 0,
+            "title": "Porte de la mer",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Porte_sarazzine_-bab_el_bahr_iD06-011.jpg/960px-Porte_sarazzine_-bab_el_bahr_iD06-011.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 424
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Porte_sarazzine_-bab_el_bahr_iD06-011.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 3800,
+              "height": 2517
+            },
+            "pageprops": {
+              "page_image_free": "Porte_sarazzine_-bab_el_bahr_iD06-011.jpg",
+              "wikibase_item": "Q16670750"
+            }
+          },
+          "4190417": {
+            "pageid": 4190417,
+            "ns": 0,
+            "title": "Sanctuaire de Santa Cruz",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/31-4_Chapelle_de_Santa-Cruz_%287%29.jpg/960px-31-4_Chapelle_de_Santa-Cruz_%287%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 494
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/7/75/31-4_Chapelle_de_Santa-Cruz_%287%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 5078,
+              "height": 3919
+            },
+            "pageprops": {
+              "page_image_free": "31-4_Chapelle_de_Santa-Cruz_(7).jpg",
+              "wikibase_item": "Q2957265"
+            }
+          }
+        }
+      }
+    },
+    "ar": {
+      "batchcomplete": "",
+      "query": {
+        "normalized": [
+          {
+            "from": "جامع_سيدي_محمد_شريف",
+            "to": "جامع سيدي محمد شريف"
+          },
+          {
+            "from": "مسجد_سفير",
+            "to": "مسجد سفير"
+          }
+        ],
+        "redirects": [
+          {
+            "from": "خالد بن سنان بن غيث",
+            "to": "خالد بن سنان العبسي"
+          }
+        ],
+        "pages": {
+          "1288865": {
+            "pageid": 1288865,
+            "ns": 0,
+            "title": "الخطوط الجوية الجزائرية الرحلة 6289",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Air_Algerie_Boeing_737-200_Marmet-1.jpg/960px-Air_Algerie_Boeing_737-200_Marmet-1.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 419
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Air_Algerie_Boeing_737-200_Marmet-1.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 1024,
+              "height": 670
+            },
+            "pageprops": {
+              "page_image_free": "Air_Algerie_Boeing_737-200_Marmet-1.jpg",
+              "wikibase_item": "Q3046072"
+            }
+          },
+          "4308024": {
+            "pageid": 4308024,
+            "ns": 0,
+            "title": "ثيبيرسيكوم",
+            "thumbnail": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/7/73/GM_Khamissa_Roman_Theatre01.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+              "width": 500,
+              "height": 310
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/7/73/GM_Khamissa_Roman_Theatre01.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 500,
+              "height": 310
+            },
+            "pageprops": {
+              "page_image_free": "GM_Khamissa_Roman_Theatre01.jpg",
+              "wikibase_item": "Q3426859"
+            }
+          },
+          "7493185": {
+            "pageid": 7493185,
+            "ns": 0,
+            "title": "جامع سيدي محمد شريف",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B3%D9%8A%D8%AF%D9%8A_%D9%85%D8%AD%D9%85%D8%AF_%D8%B4%D8%B1%D9%8A%D9%81.JPG/960px-%D9%85%D8%B3%D8%AC%D8%AF_%D8%B3%D9%8A%D8%AF%D9%8A_%D9%85%D8%AD%D9%85%D8%AF_%D8%B4%D8%B1%D9%8A%D9%81.JPG?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 521
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/b/bc/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B3%D9%8A%D8%AF%D9%8A_%D9%85%D8%AD%D9%85%D8%AF_%D8%B4%D8%B1%D9%8A%D9%81.JPG?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 3496,
+              "height": 2848
+            },
+            "pageprops": {
+              "page_image_free": "مسجد_سيدي_محمد_شريف.JPG",
+              "wikibase_item": "Q91365438"
+            }
+          },
+          "4501489": {
+            "pageid": 4501489,
+            "ns": 0,
+            "title": "حصار الأغواط",
+            "thumbnail": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/2/25/Taking_of_Laghouat_1852.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+              "width": 732,
+              "height": 564
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/2/25/Taking_of_Laghouat_1852.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 732,
+              "height": 564
+            },
+            "pageprops": {
+              "page_image_free": "Taking_of_Laghouat_1852.jpg",
+              "wikibase_item": "Q16931833"
+            }
+          },
+          "6586712": {
+            "pageid": 6586712,
+            "ns": 0,
+            "title": "حصن يما قورايا",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Fort_Gouraya.JPG/960px-Fort_Gouraya.JPG?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 309
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/d/de/Fort_Gouraya.JPG?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 3449,
+              "height": 1664
+            },
+            "pageprops": {
+              "page_image_free": "Fort_Gouraya.JPG",
+              "wikibase_item": "Q17354602"
+            }
+          },
+          "7921690": {
+            "pageid": 7921690,
+            "ns": 0,
+            "title": "ضريح لوليوس أربيكيوس",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Quintus_Lollius_Urbicus_Mausoleum.jpg/960px-Quintus_Lollius_Urbicus_Mausoleum.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 342
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/4/40/Quintus_Lollius_Urbicus_Mausoleum.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 7056,
+              "height": 3776
+            },
+            "pageprops": {
+              "page_image_free": "Quintus_Lollius_Urbicus_Mausoleum.jpg",
+              "wikibase_item": "Q84710269"
+            }
+          },
+          "1293908": {
+            "pageid": 1293908,
+            "ns": 0,
+            "title": "قصر الجازية",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/ar/thumb/3/3b/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%AC%D8%A7%D8%B2%D9%8A%D8%A9_4.JPG/960px-%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%AC%D8%A7%D8%B2%D9%8A%D8%A9_4.JPG?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 853
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/ar/3/3b/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%AC%D8%A7%D8%B2%D9%8A%D8%A9_4.JPG?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 3240,
+              "height": 4320
+            },
+            "pageprops": {
+              "page_image_free": "قصر_الجازية_4.JPG",
+              "wikibase_item": "Q12232982"
+            }
+          },
+          "1287006": {
+            "pageid": 1287006,
+            "ns": 0,
+            "title": "قصر الداي",
+            "thumbnail": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/8/81/Dar_Soltan_Alger.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+              "width": 800,
+              "height": 600
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/8/81/Dar_Soltan_Alger.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 800,
+              "height": 600
+            },
+            "pageprops": {
+              "page_image_free": "Dar_Soltan_Alger.jpg",
+              "wikibase_item": "Q12232990"
+            }
+          },
+          "1292643": {
+            "pageid": 1292643,
+            "ns": 0,
+            "title": "قوس كاراكالا (تبسة)",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Caracalla_tebessa_3.jpg/960px-Caracalla_tebessa_3.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 424
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Caracalla_tebessa_3.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 4928,
+              "height": 3264
+            },
+            "pageprops": {
+              "page_image_free": "Caracalla_tebessa_3.jpg",
+              "wikibase_item": "Q3621773"
+            }
+          },
+          "656863": {
+            "pageid": 656863,
+            "ns": 0,
+            "title": "مسجد أغادير",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Agadir_Mosque_%28Tlemcen%29_01.jpg/960px-Agadir_Mosque_%28Tlemcen%29_01.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 1138
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/2/28/Agadir_Mosque_%28Tlemcen%29_01.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 2268,
+              "height": 4032
+            },
+            "pageprops": {
+              "page_image_free": "Agadir_Mosque_(Tlemcen)_01.jpg",
+              "wikibase_item": "Q6856762"
+            }
+          },
+          "3192864": {
+            "pageid": 3192864,
+            "ns": 0,
+            "title": "مسجد سفير",
+            "thumbnail": {
+              "source": "https://upload.wikimedia.org/wikipedia/ar/c/c0/Entr%C3%A9e_Djamaa_Safir_Casbah_20.JPG?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+              "width": 879,
+              "height": 638
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/ar/c/c0/Entr%C3%A9e_Djamaa_Safir_Casbah_20.JPG?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 879,
+              "height": 638
+            },
+            "pageprops": {
+              "page_image_free": "Entrée_Djamaa_Safir_Casbah_20.JPG",
+              "wikibase_item": "Q25453737"
+            }
+          },
+          "392875": {
+            "pageid": 392875,
+            "ns": 0,
+            "title": "مسجد عبد الله بن سلام",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Mosqu%C3%A9e_Abdallah_Ibn_Salam_%28ancienne_Synagogue_d%27Oran%29_en_2011.JPG/960px-Mosqu%C3%A9e_Abdallah_Ibn_Salam_%28ancienne_Synagogue_d%27Oran%29_en_2011.JPG?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 480
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Mosqu%C3%A9e_Abdallah_Ibn_Salam_%28ancienne_Synagogue_d%27Oran%29_en_2011.JPG?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 4288,
+              "height": 3216
+            },
+            "pageprops": {
+              "page_image_free": "Mosquée_Abdallah_Ibn_Salam_(ancienne_Synagogue_d'Oran)_en_2011.JPG",
+              "wikibase_item": "Q1153491"
+            }
+          },
+          "3342605": {
+            "pageid": 3342605,
+            "ns": 0,
+            "title": "معركة سطاوالي (1830)",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Attaque_d_Alger_par_la_mer_29_Juin_1830_par_Theodore_Gudin.jpg/960px-Attaque_d_Alger_par_la_mer_29_Juin_1830_par_Theodore_Gudin.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 436
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Attaque_d_Alger_par_la_mer_29_Juin_1830_par_Theodore_Gudin.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 1384,
+              "height": 943
+            },
+            "pageprops": {
+              "page_image_free": "Attaque_d_Alger_par_la_mer_29_Juin_1830_par_Theodore_Gudin.jpg",
+              "wikibase_item": "Q2890049"
+            }
+          },
+          "323626": {
+            "pageid": 323626,
+            "ns": 0,
+            "title": "نافورة عين الفوارة",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Ain_El_Fouara_Fountain%2C_S%C3%A9tif%2C_Alg%C3%A9rie.jpg/960px-Ain_El_Fouara_Fountain%2C_S%C3%A9tif%2C_Alg%C3%A9rie.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 569
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Ain_El_Fouara_Fountain%2C_S%C3%A9tif%2C_Alg%C3%A9rie.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 1024,
+              "height": 911
+            },
+            "pageprops": {
+              "page_image_free": "Ain_El_Fouara_Fountain,_Sétif,_Algérie.jpg",
+              "wikibase_item": "Q3076109"
+            }
+          },
+          "256901": {
+            "pageid": 256901,
+            "ns": 0,
+            "title": "خالد بن سنان العبسي",
+            "pageprops": {
+              "wikibase_item": "Q6399400"
+            }
+          }
+        }
+      }
+    },
+    "it": {
+      "batchcomplete": "",
+      "query": {
+        "pages": {
+          "6529458": {
+            "pageid": 6529458,
+            "ns": 0,
+            "title": "Teatro romano di Guelma",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Roman_theater_guelma01.jpg/960px-Roman_theater_guelma01.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 425
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/2/21/Roman_theater_guelma01.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 4912,
+              "height": 3264
+            },
+            "pageprops": {
+              "page_image_free": "Roman_theater_guelma01.jpg",
+              "wikibase_item": "Q101116126"
+            }
+          }
+        }
+      }
+    },
+    "en": {
+      "batchcomplete": "",
+      "query": {
+        "pages": {
+          "41101004": {
+            "pageid": 41101004,
+            "ns": 0,
+            "title": "Arch of Caracalla (Djémila)",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Djemila_%D8%AC%D9%85%D9%8A%D9%84%D8%A9_-_panoramio_%286%29.jpg/960px-Djemila_%D8%AC%D9%85%D9%8A%D9%84%D8%A9_-_panoramio_%286%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 426
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/7/75/Djemila_%D8%AC%D9%85%D9%8A%D9%84%D8%A9_-_panoramio_%286%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 2500,
+              "height": 1666
+            },
+            "pageprops": {
+              "defaultsort": "Arch of Caracalla (Djemila)",
+              "page_image_free": "Djemila_جميلة_-_panoramio_(6).jpg",
+              "wikibase-shortdesc": "3rd-century Roman triumphal arch at Djémila in Algeria (Cuicul)",
+              "wikibase_item": "Q1952148"
+            }
+          },
+          "33018370": {
+            "pageid": 33018370,
+            "ns": 0,
+            "title": "Archaeological Museum of Cherchell",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Cherchell_Mus%C3%A9e.jpg/960px-Cherchell_Mus%C3%A9e.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 427
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/6/69/Cherchell_Mus%C3%A9e.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 1800,
+              "height": 1200
+            },
+            "pageprops": {
+              "page_image_free": "Cherchell_Musée.jpg",
+              "wikibase-shortdesc": "Archaeological museum in Tipaza Province, Algeria",
+              "wikibase_item": "Q4785393"
+            }
+          },
+          "36231456": {
+            "pageid": 36231456,
+            "ns": 0,
+            "title": "Beni Abbes Museum",
+            "pageprops": {
+              "wikibase-shortdesc": "Art museum in Béchar Province, Algeria",
+              "wikibase_item": "Q3329706"
+            }
+          },
+          "2799418": {
+            "pageid": 2799418,
+            "ns": 0,
+            "title": "Charles de Foucauld",
+            "thumbnail": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/6/60/Charles_de_Foucauld.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+              "width": 200,
+              "height": 268
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/6/60/Charles_de_Foucauld.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 200,
+              "height": 268
+            },
+            "pageprops": {
+              "defaultsort": "Foucauld, Charles De",
+              "page_image_free": "Charles_de_Foucauld.jpg",
+              "wikibase-shortdesc": "French explorer, geographer, linguist and Catholic saint (1858–1916)",
+              "wikibase_item": "Q51880"
+            }
+          },
+          "18561602": {
+            "pageid": 18561602,
+            "ns": 0,
+            "title": "Khaled bin Sinan",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Vue_exterieure_de_la_mosqu%C3%A9e_de_sidi_khaled.tif/lossy-page1-960px-Vue_exterieure_de_la_mosqu%C3%A9e_de_sidi_khaled.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 336
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/2/28/Vue_exterieure_de_la_mosqu%C3%A9e_de_sidi_khaled.tif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 981,
+              "height": 515
+            },
+            "pageprops": {
+              "page_image_free": "Vue_exterieure_de_la_mosquée_de_sidi_khaled.tif",
+              "wikibase-shortdesc": "Semi-legendary monotheist in pre-Islamic Arabia",
+              "wikibase_item": "Q6399400"
+            }
+          },
+          "81411167": {
+            "pageid": 81411167,
+            "ns": 0,
+            "title": "Ksar Draa",
+            "pageprops": {
+              "wikibase-shortdesc": "Abandoned fort in Algeria",
+              "wikibase_item": "Q136723083"
+            }
+          },
+          "56232551": {
+            "pageid": 56232551,
+            "ns": 0,
+            "title": "Mansourah Mosque",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Mosqu%C3%A9e_de_Mansourah%2C_Tlemcen%2C_2024.jpg/960px-Mosqu%C3%A9e_de_Mansourah%2C_Tlemcen%2C_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 960
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/1/14/Mosqu%C3%A9e_de_Mansourah%2C_Tlemcen%2C_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 4000,
+              "height": 6000
+            },
+            "pageprops": {
+              "page_image_free": "Mosquée_de_Mansourah,_Tlemcen,_2024.jpg",
+              "wikibase-shortdesc": "Former mosque in Tlemcen, Algeria",
+              "wikibase_item": "Q12242783"
+            }
+          },
+          "32955392": {
+            "pageid": 32955392,
+            "ns": 0,
+            "title": "National Museum of Fine Arts of Algiers",
+            "thumbnail": {
+              "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Une_fontaine_en_plein_centre_du_jardin_d%27essai_%C3%A0_Alger_1.JPG/960px-Une_fontaine_en_plein_centre_du_jardin_d%27essai_%C3%A0_Alger_1.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "width": 640,
+              "height": 361
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/4/46/Une_fontaine_en_plein_centre_du_jardin_d%27essai_%C3%A0_Alger_1.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 4032,
+              "height": 2272
+            },
+            "pageprops": {
+              "page_image_free": "Une_fontaine_en_plein_centre_du_jardin_d'essai_à_Alger_1.JPG",
+              "wikibase-shortdesc": "Museum in Algiers, Algeria",
+              "wikibase_item": "Q2912600"
+            }
+          },
+          "3243480": {
+            "pageid": 3243480,
+            "ns": 0,
+            "title": "Praetorium",
+            "pageprops": {
+              "displaytitle": "<i>Praetorium</i>",
+              "wikibase-shortdesc": "Roman military headquarters structure",
+              "wikibase_item": "Q1309666"
+            }
+          },
+          "66933041": {
+            "pageid": 66933041,
+            "ns": 0,
+            "title": "Villa Susini",
+            "thumbnail": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Villa_Susini.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+              "width": 550,
+              "height": 412
+            },
+            "original": {
+              "source": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Villa_Susini.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+              "width": 550,
+              "height": 412
+            },
+            "pageprops": {
+              "defaultsort": "Ferme Gauthier",
+              "page_image_free": "Villa_Susini.png",
+              "wikibase-shortdesc": "Torture center in Algiers during the Algeria War",
+              "wikibase_item": "Q1195633"
+            }
+          }
+        }
+      }
+    }
+  }
+}

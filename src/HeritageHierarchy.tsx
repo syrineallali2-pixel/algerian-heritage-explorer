@@ -1,5 +1,6 @@
 import { memo, useEffect, useMemo, useRef, useState } from "react";
 import type { KeyboardEvent } from "react";
+import { HeritagePhoto } from "./HeritagePhoto";
 
 type Site = {
   id: string;
@@ -731,6 +732,9 @@ function HeritageHierarchy({
                   : `${activeNode.kind.toUpperCase()} IN FOCUS`}
             </p>
             <h3 className="hierarchy-detail-title">{activeNode.label}</h3>
+            {activeNode.site && selectedNode?.site && activeNode.id === selectedNode.id && (
+              <HeritagePhoto key={selectedNode.site.id} recordId={selectedNode.site.id} alt={selectedNode.site.name || selectedNode.label} />
+            )}
             <p className="hierarchy-detail-count">
               <strong>{activeNode.value.toLocaleString("en")}</strong>
               <span>{activeNode.value === 1 ? "catalogue record" : "catalogue records"}</span>

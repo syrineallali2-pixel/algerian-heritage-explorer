@@ -1,0 +1,100 @@
+[
+  {
+    "recordId": "ministry:10-5",
+    "file": "Ksar de Taghit Bechar 01.jpg",
+    "alt": "Ksar de Taghit in Béchar",
+    "matchMethod": "commons_exact_site_name_wilaya_visual_review",
+    "verificationBasis": "Exact site name and wilaya in file title; visually checked against the ksar record."
+  },
+  {
+    "recordId": "ministry:15-12",
+    "file": "Grande mosquee Tlemcen (angle).jpg",
+    "alt": "Great Mosque in Tlemcen",
+    "matchMethod": "commons_exact_site_name_wilaya_visual_review",
+    "verificationBasis": "Tlemcen and Great Mosque in file title; visually checked as a mosque matching the Ministry record."
+  },
+  {
+    "recordId": "ministry:15-17",
+    "file": "Kobbas de Sidi Abdallah Ben Mansour et de Sidi Ben Ali à Ain El Hout.jpg",
+    "alt": "Kobbas of Sidi Abdallah Ben Mansour and Sidi Ben Ali at Aïn El Hout",
+    "matchMethod": "commons_exact_site_name_visual_review",
+    "verificationBasis": "Full catalogue place name appears in the file title; image visually depicts the tomb structures."
+  },
+  {
+    "recordId": "ministry:32-22",
+    "file": "Ksar Ben Idriss (Ouargla, Algeria).jpg",
+    "alt": "Ksar Ben Idriss in Ouargla",
+    "matchMethod": "commons_exact_site_name_wilaya_visual_review",
+    "verificationBasis": "Exact site name and Ouargla/Algeria in file title; image visually depicts the ksar ruins."
+  },
+  {
+    "recordId": "ministry:5-70",
+    "file": "Rocher Fromentin.jpg",
+    "alt": "Rocher Fromentin in Laghouat",
+    "matchMethod": "commons_exact_site_name_visual_review",
+    "verificationBasis": "Exact catalogue name in file title; image visually depicts the rocky heritage landscape."
+  },
+  {
+    "recordId": "osm:node/11341868569",
+    "file": "Porte de Mascula (Timgad).jpg",
+    "alt": "Mascula Gate at Timgad in Batna",
+    "matchMethod": "commons_exact_site_name_coordinate_review",
+    "verificationBasis": "Timgad/Mascula in file title and Commons GPS is within the same archaeological site as the OSM point."
+  },
+  {
+    "recordId": "osm:way/518138602",
+    "file": "El Mechouar قلعة المشور 01.jpg",
+    "alt": "El Mechouar Palace in Tlemcen",
+    "matchMethod": "commons_exact_site_name_wilaya_visual_review",
+    "verificationBasis": "El Mechouar and Tlemcen match the Palais du Sultan record; image visually depicts the palace courtyard."
+  },
+  {
+    "recordId": "osm:way/327666118",
+    "file": "Casbah de Béjaïa.jpg",
+    "alt": "Casbah of Béjaïa",
+    "matchMethod": "osm_exact_commons_category_visual_review",
+    "verificationBasis": "Commons category is attached to this OSM feature; image visually shows the Béjaïa Casbah entrance."
+  },
+  {
+    "recordId": "osm:way/370342095",
+    "file": "Alger Memorial-du-Martyr 2018.jpg",
+    "alt": "Maqam Echahid, the Martyrs' Memorial in Algiers",
+    "matchMethod": "osm_exact_commons_category_visual_review",
+    "verificationBasis": "Commons category is attached to this OSM feature; image visually depicts the Algiers memorial."
+  },
+  {
+    "recordId": "osm:node/4637947041",
+    "file": "Ain El Fouara Fountain, Sétif, Algérie.jpg",
+    "alt": "Ain El Fouara Fountain in Sétif",
+    "matchMethod": "osm_exact_commons_category_visual_review",
+    "verificationBasis": "Commons category and file title identify Ain El Fouara; image visually depicts its fountain statue."
+  },
+  {
+    "recordId": "osm:node/10103792650",
+    "file": "Abdalmumin ben ali nedroma statue.jpg",
+    "alt": "Statue of Abd al-Moumen ibn Ali in Tlemcen",
+    "matchMethod": "osm_exact_image_tag_coordinate_review",
+    "verificationBasis": "Direct OSM image tag; Commons GPS matches the catalogue point to within a few metres; image depicts the named statue."
+  },
+  {
+    "recordId": "osm:node/12466182381",
+    "file": "Statue d'Ahmed Medeghri.jpg",
+    "alt": "Statue of Ahmed Medeghri in Saïda",
+    "matchMethod": "osm_exact_commons_file_coordinate_review",
+    "verificationBasis": "Direct OSM Wikimedia file tag; Commons GPS is within about 15 metres of the catalogue point; image depicts the named statue."
+  },
+  {
+    "recordId": "osm:node/11931096136",
+    "file": "Dar Soltan Alger.jpg",
+    "alt": "Palace of the Dey in Algiers",
+    "matchMethod": "osm_exact_wikidata_qid_p18_visual_review",
+    "verificationBasis": "The OSM feature's exact Wikidata QID has this P18 image; image visually depicts the palace complex."
+  },
+  {
+    "recordId": "osm:node/9248254171",
+    "file": "Mers-el-Kebir fortress and harbor, 1943-1944 (80-G-K-00637).jpg",
+    "alt": "Mers el-Kébir fortress and harbor in a 1943–1944 archival photograph",
+    "matchMethod": "commons_exact_site_name_visual_review",
+    "verificationBasis": "Exact Mers el-Kébir fortress in file title; image visually depicts the fort and harbor."
+  }
+]

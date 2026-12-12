@@ -25,6 +25,8 @@ import ScrollEffects from "./ScrollEffects";
 import FoodGallery from "./FoodGallery";
 import ClothingPage from "./ClothingPage";
 import AlgeriaChatbot from "./AlgeriaChatbot";
+import { HeritagePhoto } from "./HeritagePhoto";
+import { hasDisplayableName } from "./heritageMapName";
 
 type Site = {
   id: string;
@@ -289,7 +291,7 @@ export default function App() {
     [filtered],
   );
 
-  const mapSites = filtered.filter((site) => site.lat !== null && site.lon !== null);
+  const mapSites = filtered.filter((site) => site.lat !== null && site.lon !== null && hasDisplayableName(site));
   const maxWilaya = Math.max(1, ...wilayaCounts.map((item) => item[1]));
   const total = data?.summary.records ?? 2456;
 
@@ -526,7 +528,7 @@ export default function App() {
             <div className="reveal reveal-scale grid overflow-hidden rounded-[28px] border border-[#193c38]/10 bg-[#173b37] shadow-[0_25px_80px_rgba(20,57,52,.16)] lg:grid-cols-[1fr_310px]">
               <div className="relative min-h-[560px] overflow-hidden">
                 <div className="absolute left-6 top-6 z-[500] rounded-full border border-white/20 bg-[#0e2d2a]/85 px-4 py-2 text-xs text-white/70 shadow-xl backdrop-blur">
-                  <strong className="text-white">{format(mapSites.length)}</strong> visible map
+                  <strong className="text-white">{format(mapSites.length)}</strong> visible named map
                   points
                 </div>
                 <HeritageMap
@@ -995,6 +997,7 @@ export default function App() {
             >
               {CATEGORY_META[selected.category]?.label ?? selected.category}
             </span>
+            <HeritagePhoto key={selected.id} recordId={selected.id} alt={selected.name} />
             <h3 className="mt-5 pr-8 font-serif text-3xl leading-tight">{selected.name}</h3>
             {selected.nameAr && (
               <p className="mt-2 text-xl text-[#193c38]/55" dir="rtl">

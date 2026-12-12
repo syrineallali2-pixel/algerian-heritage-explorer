@@ -1,0 +1,1837 @@
+{
+  "batchcomplete": "",
+  "query": {
+    "pages": {
+      "72931242": {
+        "pageid": 72931242,
+        "ns": 6,
+        "title": "File:El Maaden.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/El_Maaden.jpg/500px-El_Maaden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 375,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/El_Maaden.jpg/1280px-El_Maaden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/El_Maaden.jpg/500px-El_Maaden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 375,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/El_Maaden.jpg/1280px-El_Maaden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/El_Maaden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:El_Maaden.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/72931242",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-09-22 01:16:35",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "El Maaden",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Steel|Mines in Algeria|Images from Wiki Loves Monuments 2018|Self-published work|Cultural heritage monuments in Algeria with known IDs|Uploaded via Campaign:wlm-dz|Images from Wiki Loves Monuments 2018 in Algeria|Images from Wiki Loves Monuments missing SDC depicts|Images from Wiki Loves Monuments missing SDC location of creation|Unidentified cultural heritage monuments in Algeria|El Kalaa Beach, Marsa Ben M'Hidi|Unidentified ocean",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "This might not be a very common site, even for locals !\n<p>This was formally a steel mine, shut down and forgotten this mine was a very famous insource for steel and gold ! Situated on a cliff with a sea view ... on of the most interesting places I’ve visited\n</p>\nBider - tlemcen - Algeria",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2018-09-13",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Moustafakehli&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Moustafakehli (page does not exist)\">Moustafakehli</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "35633760": {
+        "pageid": 35633760,
+        "ns": 6,
+        "title": "File:El Mechouar قلعة المشور 01.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_01.jpg/500px-El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 281,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_01.jpg/1280px-El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_01.jpg/500px-El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 281,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_01.jpg/1280px-El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_01.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/35633760",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-09-25 11:08:44",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "El Mechouar قلعة المشور 01",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Samsung Galaxy Camera EK-GC100|El Mechouar Palace|Self-published work|Images from Wiki Loves Monuments 2014|Images from Wiki Loves Monuments 2014 in Algeria|Uploaded via Campaign:wlm-dz|Algeria photographs taken on 2013-06-10|Images from Wiki Loves Monuments missing SDC depicts|Images from Wiki Loves Monuments missing SDC location of creation",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Le palais El Mechouar fait partie de la citadelle éponyme édifiée en 1145 à l'emplacement où le roi almoravide Youssef Ibn Tachfin installe[Quand ?] sa tente lors du siège d'Agadir (ancien nom de Tlemcen). La citadelle, de forme rectangulaire, mesurant 200 m de long et 150 m de large, est transformée en palais par le roi abdalwadide Yaghmoracen Ibn Zyan10,11. Le palais-citadelle devient alors la résidence officielle des zianides12.\n<p>Après la prise de Tlemcen en 1337 le sultan mérinide Abu al-Hasan ben Uthman fait du palais sa résidence et sa base opérationnelle dans sa tentative d'unification du Maghreb. C'est là et à cet effet qu'il signe en 1339 une alliance économique et militaire avec le vicomte de Narbonne, ambassadeur du roi Jacques III de Majorque13. Sa défaite à Kairouan en 1348 met fin à la présence de la dynastie mérinide au Mechouar et permet la restauration du royaume zianide de Tlemcen.\n</p><p>La citadelle et le palais sont agrandis et embellis au cours des siècles par les différentes dynasties qui l'ont occupé : almoravide, almohade, zianide et ottomane. Une mosquée est édifiée au début du xive siècle par le prince zianide Abou Hammou Moussa Ier14.\n</p><p>Le corsaire ottoman Arudj Barberousse s’empare de la citadelle en 1516 après que les habitants de Tlemcen lui demandent de l’aide pour chasser leur roi, Abu Hammu III, qui avait fait allégeance aux Espagnols. Arudj devient le nouveau souverain de Tlemcen jusqu’en 1518. L’ancien roi tlemcénien fait appel aux Espagnols qui assiègent Arudj dans la citadelle d’El Mechouar pendant six mois. Arudj réussit à s’enfuir mais les Espagnols le capturent et le décapitent12. Après la victoire de Hassan Agha, khalîfa de Khayr ad-Din Barberousse, sur les troupes de Charles Quint débarquées à Alger en 1541, le roi de Tlemcen, Moulay Mohammed, dénonce son allégeance aux Espagnols et livre El Mechouar aux Ottomans. C'est alors le déclin du royaume zianide12.\n</p><p>L'article 9 du Traité de Tafna, signé en 1837, permet à l'émir Abdelkader d'occuper le Mechouar15. L'armée française reprend la citadelle en 184210.\n</p><p>Au début de la colonisation française, l'armée française transforme la citadelle en caserne16. Au cours de cette période, la mosquée est transformée en église1 et le site est en partie altéré et dégradé par l'ajout de bâtiments militaires ou administratifs17.\n</p><p>Le 1er décembre 1962, le capitaine Moine, de l'armée française, remet solennellement les clés du palais Mechouar à Fodil Sid Lakhdar, représentant alors la préfecture de Tlemcen18 . À l'indépendance, la citadelle devient une école de cadets militaires. L'écrivain Yasmina Khadra y effectue sa scolarité à partir de 196419. L'école est fermée en 1986 et le site est rendu à la ville.\n</p>\nAprès des travaux de réhabilitation commencés en 2010, le site accueille le public et abrite des associations culturelles ou artisanales et des administrations.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2013-06-10 10:03:38",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Frs_Wld_El3lmA&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Frs Wld El3lmA (page does not exist)\">Frs Wld El3lmA</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "35633758": {
+        "pageid": 35633758,
+        "ns": 6,
+        "title": "File:El Mechouar قلعة المشور 02.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_02.jpg/500px-El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 281,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_02.jpg/1280px-El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_02.jpg/500px-El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 281,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_02.jpg/1280px-El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_02.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/35633758",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-09-25 11:08:44",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "El Mechouar قلعة المشور 02",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Samsung Galaxy Camera EK-GC100|El Mechouar Palace|Self-published work|Images from Wiki Loves Monuments 2014|Images from Wiki Loves Monuments 2014 in Algeria|Uploaded via Campaign:wlm-dz|Algeria photographs taken on 2013-06-10|Images from Wiki Loves Monuments missing SDC depicts|Images from Wiki Loves Monuments missing SDC location of creation|Zellij in Algeria",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Le palais El Mechouar fait partie de la citadelle éponyme édifiée en 1145 à l'emplacement où le roi almoravide Youssef Ibn Tachfin installe[Quand ?] sa tente lors du siège d'Agadir (ancien nom de Tlemcen). La citadelle, de forme rectangulaire, mesurant 200 m de long et 150 m de large, est transformée en palais par le roi abdalwadide Yaghmoracen Ibn Zyan10,11. Le palais-citadelle devient alors la résidence officielle des zianides12.\n<p>Après la prise de Tlemcen en 1337 le sultan mérinide Abu al-Hasan ben Uthman fait du palais sa résidence et sa base opérationnelle dans sa tentative d'unification du Maghreb. C'est là et à cet effet qu'il signe en 1339 une alliance économique et militaire avec le vicomte de Narbonne, ambassadeur du roi Jacques III de Majorque13. Sa défaite à Kairouan en 1348 met fin à la présence de la dynastie mérinide au Mechouar et permet la restauration du royaume zianide de Tlemcen.\n</p><p>La citadelle et le palais sont agrandis et embellis au cours des siècles par les différentes dynasties qui l'ont occupé : almoravide, almohade, zianide et ottomane. Une mosquée est édifiée au début du xive siècle par le prince zianide Abou Hammou Moussa Ier14.\n</p><p>Le corsaire ottoman Arudj Barberousse s’empare de la citadelle en 1516 après que les habitants de Tlemcen lui demandent de l’aide pour chasser leur roi, Abu Hammu III, qui avait fait allégeance aux Espagnols. Arudj devient le nouveau souverain de Tlemcen jusqu’en 1518. L’ancien roi tlemcénien fait appel aux Espagnols qui assiègent Arudj dans la citadelle d’El Mechouar pendant six mois. Arudj réussit à s’enfuir mais les Espagnols le capturent et le décapitent12. Après la victoire de Hassan Agha, khalîfa de Khayr ad-Din Barberousse, sur les troupes de Charles Quint débarquées à Alger en 1541, le roi de Tlemcen, Moulay Mohammed, dénonce son allégeance aux Espagnols et livre El Mechouar aux Ottomans. C'est alors le déclin du royaume zianide12.\n</p><p>L'article 9 du Traité de Tafna, signé en 1837, permet à l'émir Abdelkader d'occuper le Mechouar15. L'armée française reprend la citadelle en 184210.\n</p><p>Au début de la colonisation française, l'armée française transforme la citadelle en caserne16. Au cours de cette période, la mosquée est transformée en église1 et le site est en partie altéré et dégradé par l'ajout de bâtiments militaires ou administratifs17.\n</p><p>Le 1er décembre 1962, le capitaine Moine, de l'armée française, remet solennellement les clés du palais Mechouar à Fodil Sid Lakhdar, représentant alors la préfecture de Tlemcen18 . À l'indépendance, la citadelle devient une école de cadets militaires. L'écrivain Yasmina Khadra y effectue sa scolarité à partir de 196419. L'école est fermée en 1986 et le site est rendu à la ville.\n</p>\nAprès des travaux de réhabilitation commencés en 2010, le site accueille le public et abrite des associations culturelles ou artisanales et des administrations.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2013-06-10 10:03:38",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Frs_Wld_El3lmA&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Frs Wld El3lmA (page does not exist)\">Frs Wld El3lmA</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "35633759": {
+        "pageid": 35633759,
+        "ns": 6,
+        "title": "File:El Mechouar قلعة المشور 03.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_03.jpg/500px-El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 375,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_03.jpg/1280px-El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_03.jpg/500px-El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 375,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_03.jpg/1280px-El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_03.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/35633759",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-09-25 11:08:44",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "El Mechouar قلعة المشور 03",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Samsung Galaxy Camera EK-GC100|Zellij|El Mechouar Palace|Self-published work|Images from Wiki Loves Monuments 2014|Images from Wiki Loves Monuments 2014 in Algeria|Uploaded via Campaign:wlm-dz|Algeria photographs taken on 2013-06-10|Images from Wiki Loves Monuments missing SDC depicts|Images from Wiki Loves Monuments missing SDC location of creation|Zellij in Algeria",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Le palais El Mechouar fait partie de la citadelle éponyme édifiée en 1145 à l'emplacement où le roi almoravide Youssef Ibn Tachfin installe[Quand ?] sa tente lors du siège d'Agadir (ancien nom de Tlemcen). La citadelle, de forme rectangulaire, mesurant 200 m de long et 150 m de large, est transformée en palais par le roi abdalwadide Yaghmoracen Ibn Zyan10,11. Le palais-citadelle devient alors la résidence officielle des zianides12.\n<p>Après la prise de Tlemcen en 1337 le sultan mérinide Abu al-Hasan ben Uthman fait du palais sa résidence et sa base opérationnelle dans sa tentative d'unification du Maghreb. C'est là et à cet effet qu'il signe en 1339 une alliance économique et militaire avec le vicomte de Narbonne, ambassadeur du roi Jacques III de Majorque13. Sa défaite à Kairouan en 1348 met fin à la présence de la dynastie mérinide au Mechouar et permet la restauration du royaume zianide de Tlemcen.\n</p><p>La citadelle et le palais sont agrandis et embellis au cours des siècles par les différentes dynasties qui l'ont occupé : almoravide, almohade, zianide et ottomane. Une mosquée est édifiée au début du xive siècle par le prince zianide Abou Hammou Moussa Ier14.\n</p><p>Le corsaire ottoman Arudj Barberousse s’empare de la citadelle en 1516 après que les habitants de Tlemcen lui demandent de l’aide pour chasser leur roi, Abu Hammu III, qui avait fait allégeance aux Espagnols. Arudj devient le nouveau souverain de Tlemcen jusqu’en 1518. L’ancien roi tlemcénien fait appel aux Espagnols qui assiègent Arudj dans la citadelle d’El Mechouar pendant six mois. Arudj réussit à s’enfuir mais les Espagnols le capturent et le décapitent12. Après la victoire de Hassan Agha, khalîfa de Khayr ad-Din Barberousse, sur les troupes de Charles Quint débarquées à Alger en 1541, le roi de Tlemcen, Moulay Mohammed, dénonce son allégeance aux Espagnols et livre El Mechouar aux Ottomans. C'est alors le déclin du royaume zianide12.\n</p><p>L'article 9 du Traité de Tafna, signé en 1837, permet à l'émir Abdelkader d'occuper le Mechouar15. L'armée française reprend la citadelle en 184210.\n</p><p>Au début de la colonisation française, l'armée française transforme la citadelle en caserne16. Au cours de cette période, la mosquée est transformée en église1 et le site est en partie altéré et dégradé par l'ajout de bâtiments militaires ou administratifs17.\n</p><p>Le 1er décembre 1962, le capitaine Moine, de l'armée française, remet solennellement les clés du palais Mechouar à Fodil Sid Lakhdar, représentant alors la préfecture de Tlemcen18 . À l'indépendance, la citadelle devient une école de cadets militaires. L'écrivain Yasmina Khadra y effectue sa scolarité à partir de 196419. L'école est fermée en 1986 et le site est rendu à la ville.\n</p>\nAprès des travaux de réhabilitation commencés en 2010, le site accueille le public et abrite des associations culturelles ou artisanales et des administrations.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2013-06-10 10:03:38",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Frs_Wld_El3lmA&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Frs Wld El3lmA (page does not exist)\">Frs Wld El3lmA</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "35633766": {
+        "pageid": 35633766,
+        "ns": 6,
+        "title": "File:El Mechouar قلعة المشور 04.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_04.jpg/500px-El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 281,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_04.jpg/1280px-El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_04.jpg/500px-El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 281,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_04.jpg/1280px-El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:El_Mechouar_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%B1_04.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/35633766",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-09-25 11:08:48",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "El Mechouar قلعة المشور 04",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Samsung Galaxy Camera EK-GC100|El Mechouar Palace|Self-published work|Images from Wiki Loves Monuments 2014|Images from Wiki Loves Monuments 2014 in Algeria|Uploaded via Campaign:wlm-dz|Algeria photographs taken on 2013-06-10|Images from Wiki Loves Monuments missing SDC depicts|Images from Wiki Loves Monuments missing SDC location of creation",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Le palais El Mechouar fait partie de la citadelle éponyme édifiée en 1145 à l'emplacement où le roi almoravide Youssef Ibn Tachfin installe[Quand ?] sa tente lors du siège d'Agadir (ancien nom de Tlemcen). La citadelle, de forme rectangulaire, mesurant 200 m de long et 150 m de large, est transformée en palais par le roi abdalwadide Yaghmoracen Ibn Zyan10,11. Le palais-citadelle devient alors la résidence officielle des zianides12.\n<p>Après la prise de Tlemcen en 1337 le sultan mérinide Abu al-Hasan ben Uthman fait du palais sa résidence et sa base opérationnelle dans sa tentative d'unification du Maghreb. C'est là et à cet effet qu'il signe en 1339 une alliance économique et militaire avec le vicomte de Narbonne, ambassadeur du roi Jacques III de Majorque13. Sa défaite à Kairouan en 1348 met fin à la présence de la dynastie mérinide au Mechouar et permet la restauration du royaume zianide de Tlemcen.\n</p><p>La citadelle et le palais sont agrandis et embellis au cours des siècles par les différentes dynasties qui l'ont occupé : almoravide, almohade, zianide et ottomane. Une mosquée est édifiée au début du xive siècle par le prince zianide Abou Hammou Moussa Ier14.\n</p><p>Le corsaire ottoman Arudj Barberousse s’empare de la citadelle en 1516 après que les habitants de Tlemcen lui demandent de l’aide pour chasser leur roi, Abu Hammu III, qui avait fait allégeance aux Espagnols. Arudj devient le nouveau souverain de Tlemcen jusqu’en 1518. L’ancien roi tlemcénien fait appel aux Espagnols qui assiègent Arudj dans la citadelle d’El Mechouar pendant six mois. Arudj réussit à s’enfuir mais les Espagnols le capturent et le décapitent12. Après la victoire de Hassan Agha, khalîfa de Khayr ad-Din Barberousse, sur les troupes de Charles Quint débarquées à Alger en 1541, le roi de Tlemcen, Moulay Mohammed, dénonce son allégeance aux Espagnols et livre El Mechouar aux Ottomans. C'est alors le déclin du royaume zianide12.\n</p><p>L'article 9 du Traité de Tafna, signé en 1837, permet à l'émir Abdelkader d'occuper le Mechouar15. L'armée française reprend la citadelle en 184210.\n</p><p>Au début de la colonisation française, l'armée française transforme la citadelle en caserne16. Au cours de cette période, la mosquée est transformée en église1 et le site est en partie altéré et dégradé par l'ajout de bâtiments militaires ou administratifs17.\n</p><p>Le 1er décembre 1962, le capitaine Moine, de l'armée française, remet solennellement les clés du palais Mechouar à Fodil Sid Lakhdar, représentant alors la préfecture de Tlemcen18 . À l'indépendance, la citadelle devient une école de cadets militaires. L'écrivain Yasmina Khadra y effectue sa scolarité à partir de 196419. L'école est fermée en 1986 et le site est rendu à la ville.\n</p>\nAprès des travaux de réhabilitation commencés en 2010, le site accueille le public et abrite des associations culturelles ou artisanales et des administrations.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2013-06-10 10:03:38",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Frs_Wld_El3lmA&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Frs Wld El3lmA (page does not exist)\">Frs Wld El3lmA</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "35564135": {
+        "pageid": 35564135,
+        "ns": 6,
+        "title": "File:Grande Mosque Tlemcen (2).jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Grande_Mosque_Tlemcen_%282%29.jpg/500px-Grande_Mosque_Tlemcen_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 375,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Grande_Mosque_Tlemcen_%282%29.jpg/1280px-Grande_Mosque_Tlemcen_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Grande_Mosque_Tlemcen_%282%29.jpg/500px-Grande_Mosque_Tlemcen_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 375,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Grande_Mosque_Tlemcen_%282%29.jpg/1280px-Grande_Mosque_Tlemcen_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Grande_Mosque_Tlemcen_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Grande_Mosque_Tlemcen_(2).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/35564135",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-09-22 15:26:48",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Grande Mosque Tlemcen (2)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Tlemcen|Self-published work|Taken with Samsung GT-I9100|Urban squares in Algeria|Images from Wiki Loves Monuments 2014|Cultural heritage monuments in Algeria with known IDs|Images from Wiki Loves Monuments 2014 in Algeria|Uploaded via Campaign:wlm-dz|Algeria photographs taken on 2014-09-20|Images from Wiki Loves Monuments missing SDC depicts|Images from Wiki Loves Monuments missing SDC location of creation",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Grande mosquée et dépendance : Minaret de la Mosquée,",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2014-09-20 15:34:16",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Bachounda&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Bachounda (page does not exist)\">Bachounda</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "2504759": {
+        "pageid": 2504759,
+        "ns": 6,
+        "title": "File:Grande mosquee Tlemcen (angle).jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Grande_mosquee_Tlemcen_%28angle%29.jpg/500px-Grande_mosquee_Tlemcen_%28angle%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 375,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Grande_mosquee_Tlemcen_%28angle%29.jpg/1280px-Grande_mosquee_Tlemcen_%28angle%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Grande_mosquee_Tlemcen_%28angle%29.jpg/500px-Grande_mosquee_Tlemcen_%28angle%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 375,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Grande_mosquee_Tlemcen_%28angle%29.jpg/1280px-Grande_mosquee_Tlemcen_%28angle%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Grande_mosquee_Tlemcen_%28angle%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Grande_mosquee_Tlemcen_(angle).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/2504759",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2007-08-02 21:26:07",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Grande mosquee Tlemcen (angle)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Panasonic Lumix DMC-FX01|Great Mosque of Tlemcen|FoP-Algeria|May 2007 Algeria photographs",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Vue d'angle de la Grande Mosquée (Tlemcen)",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2007-05-28",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "own work of author",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Noureddine Gori",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "cc-by-sa",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.5",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.5",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.5",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.5",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "28084784": {
+        "pageid": 28084784,
+        "ns": 6,
+        "title": "File:Kobbas de Sidi Abdallah Ben Mansour et de Sidi Ben Ali à Ain El Hout.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Kobbas_de_Sidi_Abdallah_Ben_Mansour_et_de_Sidi_Ben_Ali_%C3%A0_Ain_El_Hout.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 500,
+            "thumbheight": 670,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Kobbas_de_Sidi_Abdallah_Ben_Mansour_et_de_Sidi_Ben_Ali_%C3%A0_Ain_El_Hout.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 670
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Kobbas_de_Sidi_Abdallah_Ben_Mansour_et_de_Sidi_Ben_Ali_%C3%A0_Ain_El_Hout.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kobbas_de_Sidi_Abdallah_Ben_Mansour_et_de_Sidi_Ben_Ali_%C3%A0_Ain_El_Hout.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/28084784",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-09-05 19:56:07",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kobbas de Sidi Abdallah Ben Mansour et de Sidi Ben Ali à Ain El Hout",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Mausoleums in Tlemcen Province|Religious buildings in Tlemcen",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Classé parmi les sites et monuments historiques en (L.1900), Conformément à l'article 62 de l'ordonnance N° 67-281 du 20/12/1967",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2013-09-05 20:49:03",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:%D8%A7%D9%84%D9%82%D9%84%D9%85_%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:القلم التراثي (page does not exist)\">القلم التراثي</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "71163305": {
+        "pageid": 71163305,
+        "ns": 6,
+        "title": "File:Ksar Ben Idriss (Ouargla, Algeria).jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Ksar_Ben_Idriss_%28Ouargla%2C_Algeria%29.jpg/500px-Ksar_Ben_Idriss_%28Ouargla%2C_Algeria%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 375,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Ksar_Ben_Idriss_%28Ouargla%2C_Algeria%29.jpg/1280px-Ksar_Ben_Idriss_%28Ouargla%2C_Algeria%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Ksar_Ben_Idriss_%28Ouargla%2C_Algeria%29.jpg/500px-Ksar_Ben_Idriss_%28Ouargla%2C_Algeria%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 375,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Ksar_Ben_Idriss_%28Ouargla%2C_Algeria%29.jpg/1280px-Ksar_Ben_Idriss_%28Ouargla%2C_Algeria%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Ksar_Ben_Idriss_%28Ouargla%2C_Algeria%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ksar_Ben_Idriss_(Ouargla,_Algeria).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/71163305",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-07-28 13:00:52",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Ksar Ben Idriss (Ouargla, Algeria)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Shadows|Ouargla|Archaeological sites in Algeria|Self-published work|Ruins in Algeria",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "The Palace of Ben Idris Fu, the continent of Pamnell, is among the palaces of Warqala, which includes 18 archaeological landmarks.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2009-09-25",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:%D8%A7%D8%B3%D9%85%D8%A7%D8%B9%D9%8A%D9%84_%D9%8A%D8%A7%D8%B3%D9%8A%D9%86_%D8%B4%D9%86%D9%8A%D9%86&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:اسماعيل ياسين شنين (page does not exist)\">اسماعيل ياسين شنين</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "73140971": {
+        "pageid": 73140971,
+        "ns": 6,
+        "title": "File:Ksar de Taghit Bechar 01.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Ksar_de_Taghit_Bechar_01.jpg/500px-Ksar_de_Taghit_Bechar_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 331,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Ksar_de_Taghit_Bechar_01.jpg/1280px-Ksar_de_Taghit_Bechar_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Ksar_de_Taghit_Bechar_01.jpg/500px-Ksar_de_Taghit_Bechar_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 331,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Ksar_de_Taghit_Bechar_01.jpg/1280px-Ksar_de_Taghit_Bechar_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Ksar_de_Taghit_Bechar_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ksar_de_Taghit_Bechar_01.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/73140971",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-09-27 20:51:33",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Ksar de Taghit Bechar 01",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Media lacking a description|Béchar Province|Images from Wiki Loves Monuments 2018|Ksour in Algeria|Self-published work|Uploaded via Campaign:wlm-dz|Images from Wiki Loves Monuments 2018 in Algeria|Algeria photographs taken on 2014-12-31|Images from Wiki Loves Monuments missing SDC depicts|Images from Wiki Loves Monuments missing SDC location of creation|Unidentified cultural heritage monuments in Algeria",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "DateTimeOriginal": {
+                "value": "2014-12-31 17:51:25",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:BRAHIM_DJELLOUL_Mustapha&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:BRAHIM DJELLOUL Mustapha (page does not exist)\">BRAHIM DJELLOUL Mustapha</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "73140973": {
+        "pageid": 73140973,
+        "ns": 6,
+        "title": "File:Ksar de Taghit Bechar 02.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Ksar_de_Taghit_Bechar_02.jpg/500px-Ksar_de_Taghit_Bechar_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 331,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Ksar_de_Taghit_Bechar_02.jpg/1280px-Ksar_de_Taghit_Bechar_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Ksar_de_Taghit_Bechar_02.jpg/500px-Ksar_de_Taghit_Bechar_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 331,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Ksar_de_Taghit_Bechar_02.jpg/1280px-Ksar_de_Taghit_Bechar_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Ksar_de_Taghit_Bechar_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ksar_de_Taghit_Bechar_02.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/73140973",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-09-27 20:51:34",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Ksar de Taghit Bechar 02",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Media lacking a description|Béchar Province|Images from Wiki Loves Monuments 2018|Ksour in Algeria|Self-published work|Uploaded via Campaign:wlm-dz|Images from Wiki Loves Monuments 2018 in Algeria|Algeria photographs taken on 2014-12-31|Images from Wiki Loves Monuments missing SDC depicts|Images from Wiki Loves Monuments missing SDC location of creation|Unidentified cultural heritage monuments in Algeria",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "DateTimeOriginal": {
+                "value": "2014-12-31 17:55:14",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:BRAHIM_DJELLOUL_Mustapha&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:BRAHIM DJELLOUL Mustapha (page does not exist)\">BRAHIM DJELLOUL Mustapha</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "73140972": {
+        "pageid": 73140972,
+        "ns": 6,
+        "title": "File:Ksar de Taghit Bechar 03.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Ksar_de_Taghit_Bechar_03.jpg/500px-Ksar_de_Taghit_Bechar_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 755,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Ksar_de_Taghit_Bechar_03.jpg/1280px-Ksar_de_Taghit_Bechar_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Ksar_de_Taghit_Bechar_03.jpg/500px-Ksar_de_Taghit_Bechar_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 755,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Ksar_de_Taghit_Bechar_03.jpg/1280px-Ksar_de_Taghit_Bechar_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Ksar_de_Taghit_Bechar_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ksar_de_Taghit_Bechar_03.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/73140972",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-09-27 20:51:34",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Ksar de Taghit Bechar 03",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Media lacking a description|Béchar Province|Images from Wiki Loves Monuments 2018|Self-published work|Uploaded via Campaign:wlm-dz|Images from Wiki Loves Monuments 2018 in Algeria|Algeria photographs taken on 2014-12-31|Images from Wiki Loves Monuments missing SDC depicts|Images from Wiki Loves Monuments missing SDC location of creation|Unidentified cultural heritage monuments in Algeria",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "DateTimeOriginal": {
+                "value": "2014-12-31 17:54:08",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:BRAHIM_DJELLOUL_Mustapha&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:BRAHIM DJELLOUL Mustapha (page does not exist)\">BRAHIM DJELLOUL Mustapha</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "90952529": {
+        "pageid": 90952529,
+        "ns": 6,
+        "title": "File:Le fort de JIJEL.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Le_fort_de_JIJEL.jpg/500px-Le_fort_de_JIJEL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 375,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Le_fort_de_JIJEL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Le_fort_de_JIJEL.jpg/500px-Le_fort_de_JIJEL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 375,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Le_fort_de_JIJEL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Le_fort_de_JIJEL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Le_fort_de_JIJEL.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/90952529",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-06-04 22:08:51",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Le fort de JIJEL",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Grand Phare (Jijel)|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Le fort Duquesne de la ville de jijel",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2020-06-04",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Rabhi_katia&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Rabhi katia (page does not exist)\">Rabhi katia</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "70704119": {
+        "pageid": 70704119,
+        "ns": 6,
+        "title": "File:Mers-el-Kebir fortress and harbor, 1943-1944 (80-G-K-00637).jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Mers-el-Kebir_fortress_and_harbor%2C_1943-1944_%2880-G-K-00637%29.jpg/500px-Mers-el-Kebir_fortress_and_harbor%2C_1943-1944_%2880-G-K-00637%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 388,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Mers-el-Kebir_fortress_and_harbor%2C_1943-1944_%2880-G-K-00637%29.jpg/1280px-Mers-el-Kebir_fortress_and_harbor%2C_1943-1944_%2880-G-K-00637%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Mers-el-Kebir_fortress_and_harbor%2C_1943-1944_%2880-G-K-00637%29.jpg/500px-Mers-el-Kebir_fortress_and_harbor%2C_1943-1944_%2880-G-K-00637%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 388,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Mers-el-Kebir_fortress_and_harbor%2C_1943-1944_%2880-G-K-00637%29.jpg/1280px-Mers-el-Kebir_fortress_and_harbor%2C_1943-1944_%2880-G-K-00637%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Mers-el-Kebir_fortress_and_harbor%2C_1943-1944_%2880-G-K-00637%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Mers-el-Kebir_fortress_and_harbor,_1943-1944_(80-G-K-00637).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/70704119",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-07-10 00:23:41",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Mers-el-Kebir fortress and harbor, 1943-1944 (80-G-K-00637)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Naval History and Heritage Command|PD US Navy|CC-PD-Mark|Flickr images reviewed by FlickreviewR 2|Photographs from the U.S. Navy Museum|World War II color photographs in Algeria|Army images uploaded by Hiàn|Mers El Kebir Fort",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "80-G-K-637 (Color):  Mers-el-Kebir, Algeria.  Photographed from a blimp of squadron ZP-14, looking across the fortress and harbor, with the city of Oran in the left distance, circa 1943-1944.  Note the barrage balloons over the harbor, with shipping below.  Official U.S. Navy Photograph, now in the collections of the National Archives.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-06-22 10:33",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/127906254@N06/19030842036/\">80-G-K-00637</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/127906254@N06\">National Museum of the U.S. Navy</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "35369595": {
+        "pageid": 35369595,
+        "ns": 6,
+        "title": "File:Porte de Mascula (Timgad).jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Porte_de_Mascula_%28Timgad%29.jpg/500px-Porte_de_Mascula_%28Timgad%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 410,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Porte_de_Mascula_%28Timgad%29.jpg/1280px-Porte_de_Mascula_%28Timgad%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Porte_de_Mascula_%28Timgad%29.jpg/500px-Porte_de_Mascula_%28Timgad%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 410,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Porte_de_Mascula_%28Timgad%29.jpg/1280px-Porte_de_Mascula_%28Timgad%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Porte_de_Mascula_%28Timgad%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Porte_de_Mascula_(Timgad).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/35369595",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-09-14 19:03:00",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Porte de Mascula (Timgad)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Files by User:Vikoula5|Images from Wiki Loves Monuments 2014|Cultural heritage monuments in Algeria with known IDs|Wiki Loves Monuments 2014 expeditions to Batna Province|Images from Wiki Loves Monuments 2014 in Algeria|Uploaded via Campaign:wlm-dz|Files with coordinates missing SDC location of creation|Algeria photographs taken on 2014-09-12|Images from Wiki Loves Monuments missing SDC creator|Images from Wiki Loves Monuments missing SDC depicts|Images from Wiki Loves Monuments missing SDC location of creation|2014 in Timgad|Mascula Door",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "35.484829",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "6.468716",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Territoires et monuments de l'antique <a href=\"//commons.wikimedia.org/wiki/Timgad\" title=\"Timgad\">Thamugadi</a>.,",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2014-09-12 15:02:42",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Credits to <b>Reda Kerbush</b> / Wikimedia Commons",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "17167632": {
+        "pageid": 17167632,
+        "ns": 6,
+        "title": "File:Punic.JPG",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Punic.JPG/500px-Punic.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 375,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Punic.JPG/1280px-Punic.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Punic.JPG/500px-Punic.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 375,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Punic.JPG/1280px-Punic.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Punic.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Punic.JPG",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/17167632",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2011-10-29 15:16:26",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Punic",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|Tipaza|License migration redundant|Self-published work|Boats in Algeria|FoP-Algeria",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Caveau punique du port de Tipaza.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2011",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Yelles\" title=\"User:Yelles\">Yelles</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "29688154": {
+        "pageid": 29688154,
+        "ns": 6,
+        "title": "File:Rocher Fromentin.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Rocher_Fromentin.jpg/500px-Rocher_Fromentin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 667,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Rocher_Fromentin.jpg/1280px-Rocher_Fromentin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Rocher_Fromentin.jpg/500px-Rocher_Fromentin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 667,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Rocher_Fromentin.jpg/1280px-Rocher_Fromentin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Rocher_Fromentin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Rocher_Fromentin.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/29688154",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-11-17 17:35:00",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Rocher Fromentin",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Mountains of Algeria|Amour Range|Taken with Panasonic Lumix DMC-FZ38|Laghouat Province|Self-published work|Uploaded via Campaign:wlm-dz|Screes in Algeria",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Rocher Fromentin Site Naturel (Laghouat),",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2011-01-03 12:13:36",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Ramushamulus&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Ramushamulus (page does not exist)\">Ramushamulus</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "104282107": {
+        "pageid": 104282107,
+        "ns": 6,
+        "title": "File:Vue du fort de Mers El-Kébir.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Vue_du_fort_de_Mers_El-K%C3%A9bir.jpg/500px-Vue_du_fort_de_Mers_El-K%C3%A9bir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 331,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Vue_du_fort_de_Mers_El-K%C3%A9bir.jpg/1280px-Vue_du_fort_de_Mers_El-K%C3%A9bir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Vue_du_fort_de_Mers_El-K%C3%A9bir.jpg/500px-Vue_du_fort_de_Mers_El-K%C3%A9bir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 331,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Vue_du_fort_de_Mers_El-K%C3%A9bir.jpg/1280px-Vue_du_fort_de_Mers_El-K%C3%A9bir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Vue_du_fort_de_Mers_El-K%C3%A9bir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Vue_du_fort_de_Mers_El-K%C3%A9bir.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/104282107",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-04-24 14:51:11",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\n<div style=\"font-size:0.9em;display:inline-block;\">French:  <div style=\"display:inline-block\" dir=\"ltr\" lang=\"fr\"><i>Vue du fort de Mers El-Kébir <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"https://www.wikidata.org/wiki/Q106612924#P1476\" title=\"Edit this at Wikidata\"><img alt=\"Edit this at Wikidata\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span></i></div></div><div style=\"display: none;\">title QS:P1476,fr:\"Vue du fort de Mers El-Kébir <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"https://www.wikidata.org/wiki/Q106612924#P1476\" title=\"Edit this at Wikidata\"><img alt=\"Edit this at Wikidata\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>\"</div><div style=\"display: none;\">label QS:Lfr,\"Vue du fort de Mers El-Kébir <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"https://www.wikidata.org/wiki/Q106612924#P1476\" title=\"Edit this at Wikidata\"><img alt=\"Edit this at Wikidata\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>\"</div></div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Paintings of Algeria|1847 paintings|Algeria in the 1840s|Pierre-Émile Berthélemy|PD-old-100-expired|PD-Art (PD-old-auto-expired)|Artworks with Wikidata item|Artworks with known accession number|CC-PD-Mark|Artworks with accession number from Wikidata|Oran Province in art|Paintings in the Musée national de la Marine de Paris|Artworks digital representation of 2D work|Historical images of Mers El Kebir|Mers El Kebir Fort|Ships in Mers El Kebir",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<bdi><a href=\"https://www.wikidata.org/wiki/Q21294568\" class=\"extiw\" title=\"d:Q21294568\"><span title=\"French painter and printmaker (1818-1894)\">Pierre-Émile Berthélemy</span></a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "Vue du fort de Mers El-Kébir",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1847 <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"https://www.wikidata.org/wiki/Q106612924#P571\" title=\"Edit this at Wikidata\"><img alt=\"Edit this at Wikidata\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "Musée national de la Marine",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}
