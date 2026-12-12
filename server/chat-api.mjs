@@ -140,6 +140,15 @@ function sendJson(res, status, value) {
   res.statusCode = status; res.setHeader("Content-Type", "application/json; charset=utf-8"); res.setHeader("Cache-Control", "no-store"); res.end(JSON.stringify(value));
 }
 async function readBody(req) {
+  if (req.body !== undefined) {
+    if (typeof req.body === "string") {
+      if (Buffer.byteLength(req.body, "utf8") > 48 * 1024) throw Object.assign(new Error("Request too large."), { statusCode: 413 });
+      try { return JSON.parse(req.body); } catch { throw Object.assign(new Error("Invalid JSON request."), { statusCode: 400 }); }
+    }
+    if (!req.body || typeof req.body !== "object" || Array.isArray(req.body)) throw Object.assign(new Error("Invalid JSON request."), { statusCode: 400 });
+    if (Buffer.byteLength(JSON.stringify(req.body), "utf8") > 48 * 1024) throw Object.assign(new Error("Request too large."), { statusCode: 413 });
+    return req.body;
+  }
   let raw = "";
   for await (const part of req) {
     raw += part.toString("utf8");
@@ -391,7 +400,7 @@ export async function handleChatRequest(req, res, apiKey = process.env.GEMINI_AP
     clearProviderProgressTimer();
     providerProgressTimer = setTimeout(() => emit(res, "status", { stage, message }), PROGRESS_DELAY_MS);
   };
-  const timeout = setTimeout(() => controller.abort(), 120000);
+  const timeout = setTimeout(() => controller.abort(), Math.max(5000, Math.min(55000, Number(process.env.ATHAR_GEMINI_TIMEOUT_MS) || 55000)));
   try {
     const headers = { "Content-Type": "application/json", "x-goog-api-key": apiKey, "Accept": "text/event-stream" };
     for (let modelIndex = 0; modelIndex < models.length; modelIndex += 1) {

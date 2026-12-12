@@ -1,0 +1,12 @@
+{
+  "functions": {
+    "api/chat.mjs": {
+      "maxDuration": 60,
+      "supportsCancellation": true,
+      "includeFiles": "public/data/*.json"
+    },
+    "api/chat/metrics.mjs": {
+      "maxDuration": 10
+    }
+  }
+}
