@@ -7,7 +7,6 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const stop = new Set("about after also and are can could did does for from have how into its more most not our please tell that the their there these they this those through what when where which who why with would your algeria algerian country".split(" "));
 const systemInstruction = [
   "You are Athar, a careful, knowledgeable guide to Algeria's history, heritage, geography, cultures, food, clothing, travel, institutions, and current affairs.",
-  "Answer naturally in the visitor's language (English, French, Arabic, or Algerian Darja); match the requested detail and usually stay near 150–250 words.",
   "Use supplied local catalogue records only as partial examples. Missing records do not mean a site or tradition does not exist. Claim UNESCO status only when supported by the supplied crosswalk or reliable evidence. North coast, Highlands, East, West, and Sahara are this atlas's story groups, not official regions.",
   "Use web evidence only when it is supplied. Never invent facts, citations, dates, coordinates, or claim a search you did not perform. State uncertainty for changing or consequential matters and point to current official guidance when needed.",
   "For food or clothing questions, use a short heading and a numbered Markdown list. Put each specific, searchable dish or garment name first, then its concise description on the next line; include familiar Arabic names when useful so the interface can match photos.",
@@ -15,7 +14,15 @@ const systemInstruction = [
 ].join("\n");
 let dataPromise;
 let imageIndexPromise;
-const readJson = (file) => fs.readFile(path.join(root, file), "utf8").then(JSON.parse);
+async function readJson(file) {
+  const absolutePath = path.join(root, file);
+  try { return JSON.parse(await fs.readFile(absolutePath, "utf8")); }
+  catch (cause) {
+    const error = new Error(`Could not load JSON file ${absolutePath}: ${cause.message}`, { cause });
+    error.dataFile = absolutePath;
+    throw error;
+  }
+}
 const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
 const tokens = (s) => norm(s).split(/\s+/).filter((x) => x.length > 2 && !stop.has(x));
 const labels = { "north-coast": "North coast", highlands: "Highlands", east: "East", west: "West", sahara: "Sahara" };
@@ -45,7 +52,7 @@ async function loadData() {
       return { site, name, nameTerms: new Set(tokens(name)), descriptionTerms: new Set(tokens(description)), nameNorms };
     });
     return { sites, images, regions, unescoById, wilayas: (mapping.wilayas || []).map((w) => w.catalogueName) };
-  });
+  }).catch((error) => { dataPromise = null; throw error; });
   return dataPromise;
 }
 
@@ -298,6 +305,7 @@ export async function handleChatRequest(req, res, apiKey = process.env.GEMINI_AP
   try { body = await readBody(req); } catch (e) { return sendJson(res, e.statusCode || 400, { error: e.message }); }
   const requestBodyParsedAt = performance.now();
   const message = typeof body.message === "string" ? body.message.trim() : "";
+  const responseLanguage = body.language === "fr" ? "French" : "English";
   if (!message || message.length > 4000) return sendJson(res, 400, { error: "Enter a question between 1 and 4,000 characters." });
   const requestId = typeof body.clientRequestId === "string" && /^[\w-]{1,64}$/.test(body.clientRequestId)
     ? body.clientRequestId : randomUUID().slice(0, 12);
@@ -336,6 +344,7 @@ export async function handleChatRequest(req, res, apiKey = process.env.GEMINI_AP
   let imageQuery;
   let contents;
   let useSearch;
+  let localStage = "load_data";
   const controller = new AbortController();
   let clientDisconnected = false;
   res.on("close", () => {
@@ -356,10 +365,12 @@ export async function handleChatRequest(req, res, apiKey = process.env.GEMINI_AP
     timing.dataLoadMs = roundMs(performance.now() - dataLoadStartedAt);
     timing.dataLoadCompletedAt = performance.now();
     const retrievalStartedAt = performance.now();
+    localStage = "retrieval";
     const unescoQuestion = /\b(unesco|world heritage)\b/.test(norm(message));
     let indexedImages = null;
     if (shouldLoadImageIndex(message, data)) {
       const imageIndexStartedAt = performance.now();
+      localStage = "image_index";
       indexedImages = await loadImageIndex();
       timing.imageIndexLoadMs = roundMs(performance.now() - imageIndexStartedAt);
     }
@@ -371,7 +382,15 @@ export async function handleChatRequest(req, res, apiKey = process.env.GEMINI_AP
     messageContents.push({ role: "user", parts: [{ text: modelInput(message, context) }] });
     contents = messageContents;
     useSearch = shouldSearch(message);
-  } catch {
+  } catch (error) {
+    console.error("[athar-chat-local-data-error] " + JSON.stringify({
+      requestId,
+      stage: localStage,
+      file: error?.dataFile || null,
+      errorName: error?.name || "Error",
+      message: String(error?.message || "Unknown local data error").slice(0, 500),
+      ...(process.env.NODE_ENV === "development" ? { stack: String(error?.stack || "").slice(0, 3000) } : {}),
+    }));
     emit(res, "error", { message: "Local heritage context could not be prepared. Please retry.", status: 500 });
     finished = true;
     res.end();
@@ -383,8 +402,8 @@ export async function handleChatRequest(req, res, apiKey = process.env.GEMINI_AP
     return;
   }
   timing.searchRequested = useSearch;
-  const primaryModel = modelName(modelSettings.primaryModel ?? process.env.GEMINI_MODEL, "gemini-3.6-flash");
-  const fallbackModel = modelName(modelSettings.fallbackModel ?? process.env.GEMINI_FALLBACK_MODEL, "gemini-3.8-flash");
+  const primaryModel = modelName(modelSettings.primaryModel ?? process.env.GEMINI_MODEL, "gemini-3.8-flash");
+  const fallbackModel = modelName(modelSettings.fallbackModel ?? process.env.GEMINI_FALLBACK_MODEL, "gemini-3.6-flash");
   timing.primaryModel = primaryModel;
   timing.fallbackModel = fallbackModel;
   const models = [...new Set([primaryModel, fallbackModel])];
@@ -406,7 +425,7 @@ export async function handleChatRequest(req, res, apiKey = process.env.GEMINI_AP
     for (let modelIndex = 0; modelIndex < models.length; modelIndex += 1) {
       const candidateModel = models[modelIndex];
       const endpoint = "https://generativelanguage.googleapis.com/v1beta/models/" + encodeURIComponent(candidateModel) + ":streamGenerateContent?alt=sse";
-      const candidateBody = { contents, systemInstruction: { parts: [{ text: systemInstruction }] }, generationConfig: generationConfigFor(candidateModel) };
+      const candidateBody = { contents, systemInstruction: { parts: [{ text: `${systemInstruction}\nRespond in ${responseLanguage}. Keep place names in their official form; use the requested language for explanations.` }] }, generationConfig: generationConfigFor(candidateModel) };
       let withSearch = useSearch && !searchUnavailable;
       let noSearchAttempted = false;
       let transientRetries = 0;

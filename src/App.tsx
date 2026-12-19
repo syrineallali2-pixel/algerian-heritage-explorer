@@ -27,6 +27,9 @@ import ClothingPage from "./ClothingPage";
 import AlgeriaChatbot from "./AlgeriaChatbot";
 import { HeritagePhoto } from "./HeritagePhoto";
 import { hasDisplayableName } from "./heritageMapName";
+import SaidaStories from "./SaidaStories";
+import { useTranslation } from "react-i18next";
+import i18n from "./i18n";
 
 type Site = {
   id: string;
@@ -175,6 +178,7 @@ const Icon = ({
 const format = (n: number) => new Intl.NumberFormat("en").format(n);
 
 export default function App() {
+  const { t } = useTranslation();
   const [data, setData] = useState<HeritageData | null>(null);
   const [category, setCategory] = useState("all");
   const [wilaya, setWilaya] = useState("all");
@@ -342,33 +346,36 @@ export default function App() {
           </a>
           <nav className="hidden items-center gap-8 text-xs uppercase tracking-[.16em] text-white/65 md:flex">
             <a className="nav-link" href="#gallery">
-              Gallery
+              {t("nav.gallery")}
             </a>
             <a className="nav-link" href="#clothing">
-              Clothing
+              {t("nav.clothing")}
             </a>
             <a className="nav-link" href="#explore">
-              Explore
+              {t("nav.explore")}
             </a>
             <a className="nav-link" href="#regional-journey">
-              Regions
+              {t("nav.regions")}
             </a>
             <a className="nav-link" href="#distribution">
-              Insights
+              {t("nav.insights")}
             </a>
             <a className="nav-link" href="#journey">
-              Timeline
+              {t("nav.timeline")}
             </a>
             <a className="nav-link" href="#method">
-              Method
+              {t("nav.method")}
             </a>
           </nav>
+          <div className="flex items-center rounded-full border border-white/15 p-0.5 text-[10px]" role="group" aria-label={t("language.label")}>
+            {(["en", "fr"] as const).map((language) => <button key={language} type="button" aria-pressed={i18n.language === language} onClick={() => void i18n.changeLanguage(language)} className={`rounded-full px-2.5 py-1.5 transition ${i18n.language === language ? "bg-[#e7aa4d] font-bold text-[#173b37]" : "text-white/60 hover:text-white"}`}>{language.toUpperCase()}</button>)}
+          </div>
           <button
             onClick={() => setSearchOpen(true)}
             className="flex items-center gap-2 rounded-full border border-white/15 px-4 py-2 text-xs text-white/75 transition hover:border-[#e7aa4d]/70 hover:text-white"
           >
             <Icon name="search" size={15} />
-            <span className="hidden sm:inline">Search collection</span>
+            <span className="hidden sm:inline">{t("nav.search")}</span>
           </button>
         </div>
       </header>
@@ -404,6 +411,7 @@ export default function App() {
           dataError={dataError}
         />
         <HeritageGallery />
+        <SaidaStories />
 
         <section
           id="home"
@@ -972,6 +980,7 @@ export default function App() {
       </footer>
 
       <AlgeriaChatbot
+        language={i18n.language === "fr" ? "fr" : "en"}
         wilayas={wilayas}
         onSelectHeritage={selectChatHeritage}
         onSelectWilaya={selectChatWilaya}
@@ -1039,14 +1048,14 @@ export default function App() {
           </button>
           <div className="mx-auto max-w-3xl">
             <p className="text-[10px] uppercase tracking-[.25em] text-[#e7aa4d]">
-              Search {format(total)} records
+              {t("search.count", { count: format(total) })}
             </p>
             <div className="mt-5 flex items-center border-b border-white/20 pb-4">
               <input
                 autoFocus
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Type a site, monument or wilaya…"
+                placeholder={t("search.placeholder")}
                 className="w-full bg-transparent font-serif text-3xl outline-none placeholder:text-white/20 md:text-5xl"
               />
               <Icon name="search" size={30} />
@@ -1078,7 +1087,7 @@ export default function App() {
                 </button>
               ))}
               {query && searchResults.length === 0 && (
-                <p className="py-8 text-white/40">No matching heritage records found.</p>
+                <p className="py-8 text-white/40">{t("search.empty")}</p>
               )}
             </div>
           </div>
