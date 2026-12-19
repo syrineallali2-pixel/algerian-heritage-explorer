@@ -1,1 +1,8 @@
-{}
+{
+  "title": "ATHAR",
+  "description": "Explore Algeria's heritage with ATHAR.",
+  "language": "en",
+  "icons": {
+    "icon": "/athar-favicon.png"
+  }
+}

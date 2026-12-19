@@ -333,16 +333,8 @@ export default function App() {
 
       <header className="fixed inset-x-0 top-0 z-40 border-b border-white/10 bg-[#143934]/90 text-white backdrop-blur-xl">
         <div className="mx-auto flex h-[72px] max-w-[1440px] items-center justify-between px-5 lg:px-10">
-          <a href="#home" className="group flex items-center gap-3">
-            <span className="grid h-9 w-9 place-items-center rounded-full border border-[#e7aa4d]/70 text-[#e7aa4d] transition group-hover:rotate-12">
-              A
-            </span>
-            <span>
-              <strong className="block font-serif text-lg leading-none tracking-wide">ATHAR</strong>
-              <small className="text-[9px] uppercase tracking-[.28em] text-white/50">
-                Algerian heritage atlas
-              </small>
-            </span>
+          <a href="#home" className="group flex items-center gap-3" aria-label="ATHAR home">
+            <img src="/athar-logo.png" alt="ATHAR — Algerian Heritage Atlas" className="h-12 w-auto max-w-[180px] object-contain transition duration-300 group-hover:scale-[1.03]" />
           </a>
           <nav className="hidden items-center gap-8 text-xs uppercase tracking-[.16em] text-white/65 md:flex">
             <a className="nav-link" href="#gallery">
