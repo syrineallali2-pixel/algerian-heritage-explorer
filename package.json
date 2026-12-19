@@ -6,16 +6,18 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "test": "node --experimental-strip-types --test tests/heritage-map-name.test.ts tests/chat-latency.test.mjs",
+    "test": "node --experimental-strip-types --test tests/heritage-map-name.test.ts tests/chat-latency.test.mjs tests/i18n.test.mjs",
     "benchmark:chat": "node scripts/chat-benchmark.mjs",
     "preview": "vite preview",
     "start": "node server.mjs",
     "format": "oxfmt"
   },
   "dependencies": {
+    "i18next": "^27.2.12",
     "leaflet": "^1.9.4",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
+    "react-i18next": "^18.0.3",
     "react-leaflet": "^5.0.0",
     "recharts": "^3.11.3"
   },

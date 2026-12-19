@@ -1,0 +1,10 @@
+{
+  "brand": "Atlas du patrimoine algérien",
+  "nav": { "gallery": "Galerie", "clothing": "Tenues", "explore": "Explorer", "regions": "Régions", "insights": "Analyses", "timeline": "Chronologie", "method": "Méthode", "search": "Rechercher dans le catalogue" },
+  "language": { "label": "Langue", "english": "Anglais", "french": "Français" },
+  "search": { "placeholder": "Saisissez un site, un monument ou une wilaya…", "count": "Rechercher parmi {{count}} notices", "empty": "Aucun élément patrimonial correspondant." },
+  "filters": { "all": "Toutes et tous", "category": "Catégorie", "wilaya": "Wilaya", "period": "Période", "reset": "Réinitialiser les filtres" },
+  "detail": { "wilaya": "Wilaya", "period": "Période", "noDescription": "Aucune description complémentaire n'est disponible dans la source des données.", "source": "Consulter la source d'origine", "close": "Fermer les détails" },
+  "chat": { "title": "Demander à ATHAR", "subtitle": "Histoire · culture · lieux · vie", "guide": "Votre guide de l'Algérie", "welcome": "Que souhaitez-vous découvrir ?", "intro": "Posez votre question en français, anglais, arabe ou darja. Les réponses peuvent consulter des sources récentes et vous orienter dans l'atlas.", "placeholder": "Posez une question sur l'Algérie…", "question": "Votre question sur l'Algérie", "send": "Envoyer la question", "new": "Nouvelle discussion", "close": "Fermer la discussion", "clear": "Effacer cette conversation", "copy": "Copier", "copied": "Copié", "regenerate": "Régénérer la réponse", "connecting": "Connexion à Gemini…", "preparing": "Préparation du contexte patrimonial…", "finishing": "Finalisation de la réponse…", "suggestions": ["Quels sont les sites algériens inscrits au patrimoine mondial ?", "Présentez-moi des plats traditionnels algériens", "Comment Timgad est-elle devenue une ville romaine ?"] },
+  "common": { "unspecified": "Non précisé", "records": "notices patrimoniales", "loading": "Chargement des données patrimoniales…", "error": "Impossible de charger les données patrimoniales." }
+}

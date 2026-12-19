@@ -1,0 +1,10 @@
+{
+  "brand": "Algerian heritage atlas",
+  "nav": { "gallery": "Gallery", "clothing": "Clothing", "explore": "Explore", "regions": "Regions", "insights": "Insights", "timeline": "Timeline", "method": "Method", "search": "Search collection" },
+  "language": { "label": "Language", "english": "English", "french": "French" },
+  "search": { "placeholder": "Type a site, monument or wilaya…", "count": "Search {{count}} records", "empty": "No matching heritage records found." },
+  "filters": { "all": "All", "category": "Category", "wilaya": "Wilaya", "period": "Period", "reset": "Reset filters" },
+  "detail": { "wilaya": "Wilaya", "period": "Period", "noDescription": "This record has no additional description in the source dataset.", "source": "Open original source", "close": "Close details" },
+  "chat": { "title": "Ask Algeria", "subtitle": "History · culture · places · life", "guide": "Your guide to Algeria", "welcome": "What would you like to discover?", "intro": "Ask in English, français, العربية or Darja. Answers can search current sources and connect you to the atlas.", "placeholder": "Ask anything about Algeria…", "question": "Your question about Algeria", "send": "Send question", "new": "New chat", "close": "Close chat", "clear": "Clear this session's conversation", "copy": "Copy", "copied": "Copied", "regenerate": "Regenerate", "connecting": "Connecting to Gemini…", "preparing": "Preparing relevant heritage context…", "finishing": "Finishing your answer…", "suggestions": ["What are Algeria's World Heritage sites?", "Show me traditional Algerian dishes", "How did Timgad become a Roman city?"] },
+  "common": { "unspecified": "Unspecified", "records": "heritage records", "loading": "Loading heritage data…", "error": "Heritage data could not be loaded." }
+}

@@ -1,4 +1,5 @@
 import { memo, useCallback, useEffect, useRef, useState, type ReactNode } from "react";
+import { useTranslation } from "react-i18next";
 
 type Source = { url: string; title: string; institution: string; consultedDate: string };
 type ChatImage = { imageUrl: string; sourceUrl: string; title: string; creator: string; license: string; sourceName: string; topic: string };
@@ -377,7 +378,8 @@ function ChatMessage({ item, last, busy, copied, onCopy, onRetry, onHeritage, on
   </article>;
 }
 
-function AlgeriaChatbot({ wilayas, onSelectHeritage, onSelectWilaya }: { wilayas: string[]; onSelectHeritage: (id: string) => void; onSelectWilaya: (name: string) => void }) {
+function AlgeriaChatbot({ language, wilayas, onSelectHeritage, onSelectWilaya }: { language: "en" | "fr"; wilayas: string[]; onSelectHeritage: (id: string) => void; onSelectWilaya: (name: string) => void }) {
+  const { t } = useTranslation();
   const [open, setOpen] = useState(false);
   const [messages, setMessages] = useState<Message[]>(loadSession);
   const [input, setInput] = useState("");
@@ -450,7 +452,7 @@ function AlgeriaChatbot({ wilayas, onSelectHeritage, onSelectWilaya }: { wilayas
       });
     };
     try {
-      const response = await fetch("/api/chat", { method: "POST", headers: { "Content-Type": "application/json", Accept: "text/event-stream" }, body: JSON.stringify({ clientRequestId: requestId, message: question.trim(), history: history.slice(-8).map(({ role, text }) => ({ role, text })) }), signal: requestAborter.signal });
+      const response = await fetch("/api/chat", { method: "POST", headers: { "Content-Type": "application/json", Accept: "text/event-stream" }, body: JSON.stringify({ clientRequestId: requestId, message: question.trim(), language, history: history.slice(-8).map(({ role, text }) => ({ role, text })) }), signal: requestAborter.signal });
       responseHeadersAt = performance.now();
       if (!response.ok) { const value = await response.json().catch(() => ({})); throw new Error(value.error || "The chat service could not answer this message."); }
       if (!response.body) throw new Error("This browser could not open the answer stream.");
@@ -571,15 +573,15 @@ function AlgeriaChatbot({ wilayas, onSelectHeritage, onSelectWilaya }: { wilayas
   for (let i = messages.length - 1; i >= 0; i -= 1) if (messages[i].role === "assistant") { lastAssistant = messages[i].id; break; }
 
   return <div className="fixed bottom-5 right-5 z-[60] font-sans">
-    {open && <section aria-label="Ask Algeria chatbot" className="mb-3 flex h-[min(700px,calc(100dvh-6.5rem))] w-[calc(100vw-2rem)] max-w-[440px] flex-col overflow-hidden rounded-[24px] border border-[#193c38]/10 bg-[#f7f3eb] text-[#193c38] shadow-[0_24px_80px_rgba(8,32,29,.28)] sm:w-[440px]">
+    {open && <section aria-label={t("chat.title")} className="mb-3 flex h-[min(700px,calc(100dvh-6.5rem))] w-[calc(100vw-2rem)] max-w-[440px] flex-col overflow-hidden rounded-[24px] border border-[#193c38]/10 bg-[#f7f3eb] text-[#193c38] shadow-[0_24px_80px_rgba(8,32,29,.28)] sm:w-[440px]">
       <header className="flex items-center justify-between gap-3 bg-[#143934] px-4 py-3.5 text-white">
-        <div className="flex items-center gap-3"><span className="grid h-10 w-10 place-items-center rounded-full border border-[#e7aa4d]/60 text-[#e7aa4d]">{icon("spark")}</span><div><h2 className="font-serif text-lg">Ask Algeria</h2><p className="text-[9px] uppercase tracking-[.15em] text-white/50">History · culture · places · life</p></div></div>
-        <div className="flex items-center gap-1"><button type="button" onClick={clear} className="rounded-full px-2.5 py-2 text-[10px] text-white/65 hover:bg-white/10" aria-label="Clear this session's conversation">New chat</button><button type="button" onClick={() => setOpen(false)} className="grid h-9 w-9 place-items-center rounded-full text-white/65 hover:bg-white/10" aria-label="Close chat">{icon("close", 17)}</button></div>
+        <div className="flex items-center gap-3"><span className="grid h-10 w-10 place-items-center rounded-full border border-[#e7aa4d]/60 text-[#e7aa4d]">{icon("spark")}</span><div><h2 className="font-serif text-lg">{t("chat.title")}</h2><p className="text-[9px] uppercase tracking-[.15em] text-white/50">{t("chat.subtitle")}</p></div></div>
+        <div className="flex items-center gap-1"><button type="button" onClick={clear} className="rounded-full px-2.5 py-2 text-[10px] text-white/65 hover:bg-white/10" aria-label={t("chat.clear")}>{t("chat.new")}</button><button type="button" onClick={() => setOpen(false)} className="grid h-9 w-9 place-items-center rounded-full text-white/65 hover:bg-white/10" aria-label={t("chat.close")}>{icon("close", 17)}</button></div>
       </header>
       <div ref={scrollBox} className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-4 py-4">
         {!messages.length ? <div>
-          <div className="mb-4 rounded-2xl bg-white/65 p-4"><p className="text-[9px] font-semibold uppercase tracking-[.2em] text-[#b86248]">Your guide to Algeria</p><h3 className="mt-2 font-serif text-[22px] leading-tight">What would you like to discover?</h3><p className="mt-2 text-[11px] leading-5 text-[#193c38]/60">Ask in English, français, العربية or Darja. Answers can search current sources and connect you to the atlas.</p></div>
-          <div className="space-y-2">{suggestions.map((s) => <button key={s} type="button" onClick={() => void ask(s, [], [{ id: id(), role: "user", text: s }])} className="group flex w-full items-center justify-between gap-2 rounded-xl border border-[#193c38]/10 bg-white/65 px-3.5 py-3 text-left text-[11px] leading-4 hover:bg-white"><span>{s}</span><span className="text-[#b86248] group-hover:translate-x-0.5">{icon("next", 14)}</span></button>)}</div>
+          <div className="mb-4 rounded-2xl bg-white/65 p-4"><p className="text-[9px] font-semibold uppercase tracking-[.2em] text-[#b86248]">{t("chat.guide")}</p><h3 className="mt-2 font-serif text-[22px] leading-tight">{t("chat.welcome")}</h3><p className="mt-2 text-[11px] leading-5 text-[#193c38]/60">{t("chat.intro")}</p></div>
+          <div className="space-y-2">{(t("chat.suggestions", { returnObjects: true }) as string[]).map((s) => <button key={s} type="button" onClick={() => void ask(s, [], [{ id: id(), role: "user", text: s }])} className="group flex w-full items-center justify-between gap-2 rounded-xl border border-[#193c38]/10 bg-white/65 px-3.5 py-3 text-left text-[11px] leading-4 hover:bg-white"><span>{s}</span><span className="text-[#b86248] group-hover:translate-x-0.5">{icon("next", 14)}</span></button>)}</div>
           <div className="mt-5"><p className="mb-2 text-[9px] font-semibold uppercase tracking-[.18em] text-[#193c38]/45">Explore a story region</p><div className="flex flex-wrap gap-1.5">{regions.map((r) => <button key={r.id} type="button" onClick={() => { window.dispatchEvent(new CustomEvent("athar:select-region", { detail: { regionId: r.id } })); setOpen(false); }} className="rounded-full bg-[#e7aa4d]/16 px-2.5 py-1.5 text-[10px] text-[#80551d] hover:bg-[#e7aa4d]/28">{r.name}</button>)}</div></div>
           {!!wilayas.length && <label className="mt-4 block"><span className="mb-1.5 block text-[9px] font-semibold uppercase tracking-[.18em] text-[#193c38]/45">Jump to a wilaya on the map</span><select defaultValue="" onChange={(e) => e.target.value && pickWilaya(e.target.value)} className="w-full rounded-xl border border-[#193c38]/10 bg-white/75 px-3 py-2.5 text-[11px] text-[#193c38]"><option value="" disabled>Select a wilaya…</option>{wilayas.map((w) => <option key={w} value={w}>{w}</option>)}</select></label>}
         </div> : <div className="space-y-5">{messages.map((m, i) => {
@@ -591,8 +593,8 @@ function AlgeriaChatbot({ wilayas, onSelectHeritage, onSelectWilaya }: { wilayas
       </div>
       {error && <p role="status" className="mx-4 mb-2 rounded-lg bg-[#a44836]/8 px-3 py-2 text-[10px] leading-4 text-[#8e3c2e]">{error}</p>}
       <form onSubmit={(e) => { e.preventDefault(); submit(); }} className="border-t border-[#193c38]/10 bg-white/55 p-3"><div className="flex items-end gap-2 rounded-2xl border border-[#193c38]/12 bg-white px-3 py-2 focus-within:border-[#b86248]/45">
-        <textarea value={input} onChange={(e) => setInput(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); submit(); } }} rows={1} maxLength={4000} placeholder="Ask anything about Algeria…" aria-label="Your question about Algeria" className="max-h-28 min-h-8 flex-1 resize-y bg-transparent py-1.5 text-[12px] leading-5 outline-none" disabled={busy} />
-        <button type="submit" disabled={!input.trim() || busy} aria-label="Send question" className="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-[#e7aa4d] text-[#173b37] hover:bg-[#f2c176] disabled:opacity-45">{icon("send", 16)}</button>
+        <textarea value={input} onChange={(e) => setInput(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); submit(); } }} rows={1} maxLength={4000} placeholder={t("chat.placeholder")} aria-label={t("chat.question")} className="max-h-28 min-h-8 flex-1 resize-y bg-transparent py-1.5 text-[12px] leading-5 outline-none" disabled={busy} />
+        <button type="submit" disabled={!input.trim() || busy} aria-label={t("chat.send")} className="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-[#e7aa4d] text-[#173b37] hover:bg-[#f2c176] disabled:opacity-45">{icon("send", 16)}</button>
       </div><p className="mt-2 text-center text-[9px] text-[#193c38]/40">Grounded answers · Sources linked · History kept for this browser session</p></form>
     </section>}
     <button type="button" onClick={() => setOpen((x) => !x)} className="ml-auto flex items-center gap-2.5 rounded-full border border-[#f2c176]/50 bg-[#143934] px-4 py-3 text-white shadow-[0_8px_30px_rgba(8,32,29,.25)] transition hover:-translate-y-0.5 hover:bg-[#1a4942]" aria-expanded={open} aria-label={open ? "Close Ask Algeria chat" : "Ask Algeria"}>{icon(open ? "close" : "spark", 17)}<span className="text-xs font-semibold tracking-wide">Ask Algeria</span></button>
